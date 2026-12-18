@@ -1,6 +1,6 @@
 {
   "id": "cosmic-odyssey",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-14",
   "category": "太空探索",
   "categoryIcon": "🚀",
@@ -8,7 +8,13 @@
   "heroBg": "linear-gradient(135deg, #C4B5FD 0%, #93C5FD 100%)",
   "title": "浩瀚宇宙漫游",
   "subtitle": "从太阳系行星到人类登月与韦伯望远镜，5 关丈量星辰大海。",
-  "art": { "bg1": "#4F46E5", "bg2": "#9333EA", "icon": "🪐", "motif": "stars" },
+  "art": {
+    "bg1": "#4F46E5",
+    "bg2": "#9333EA",
+    "icon": "🪐",
+    "motif": "stars",
+    "imageUrl": "images/cosmic-odyssey/cover.png"
+  },
   "puzzles": [
     {
       "id": "space-1-tot",
@@ -16,8 +22,20 @@
       "title": "岩石行星 vs 气态/冰巨星",
       "prompt": "太阳系八大行星中，哪些有坚硬的岩石表面，哪些主要是气体或冰？",
       "buckets": [
-        { "id": "rocky", "title": "类地岩石行星", "sub": "内太阳系 · 有固态地表", "icon": "🪨", "color": "var(--orange)" },
-        { "id": "giant", "title": "气态 / 冰巨星", "sub": "外太阳系 · 体积庞大", "icon": "🪐", "color": "var(--purple)" }
+        {
+          "id": "rocky",
+          "title": "类地岩石行星",
+          "sub": "内太阳系 · 有固态地表",
+          "icon": "🪨",
+          "color": "var(--orange)"
+        },
+        {
+          "id": "giant",
+          "title": "气态 / 冰巨星",
+          "sub": "外太阳系 · 体积庞大",
+          "icon": "🪐",
+          "color": "var(--purple)"
+        }
       ],
       "items": [
         {
@@ -25,28 +43,52 @@
           "clue": "太阳系表面温度最高的行星，云层富含硫酸",
           "answer": "rocky",
           "explain": "金星是类地岩石行星，因失控的二氧化碳温室效应，地表温度高达 460°C 以上。",
-          "art": { "bg1": "#FBBF24", "bg2": "#F97316", "icon": "☀️", "motif": "stars" }
+          "art": {
+            "bg1": "#FBBF24",
+            "bg2": "#F97316",
+            "icon": "☀️",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/venus.jpg"
+          }
         },
         {
           "title": "土星",
           "clue": "拥有壮观的冰晶光环，平均密度比水还小",
           "answer": "giant",
           "explain": "土星是主要由氢和氦组成的气态巨星，平均密度仅约 0.69 g/cm³。",
-          "art": { "bg1": "#FDE68A", "bg2": "#818CF8", "icon": "🪐", "motif": "stars" }
+          "art": {
+            "bg1": "#FDE68A",
+            "bg2": "#818CF8",
+            "icon": "🪐",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/saturn.png"
+          }
         },
         {
           "title": "火星",
           "clue": "地表富含氧化铁呈现锈红色，拥有奥林帕斯山",
           "answer": "rocky",
           "explain": "火星是岩石行星，其奥林帕斯火山高约 21.9 公里，是珠峰的两倍多。",
-          "art": { "bg1": "#EF4444", "bg2": "#F97316", "icon": "🔴", "motif": "stars" }
+          "art": {
+            "bg1": "#EF4444",
+            "bg2": "#F97316",
+            "icon": "🔴",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/mars.png"
+          }
         },
         {
           "title": "海王星",
           "clue": "太阳系风速最快的冰巨星，呈深邃蔚蓝色",
           "answer": "giant",
           "explain": "海王星是冰巨星，大气层中甲烷吸收红光呈现蓝色，风速可达每小时 2000 公里。",
-          "art": { "bg1": "#2563EB", "bg2": "#1E3A8A", "icon": "🔵", "motif": "stars" }
+          "art": {
+            "bg1": "#2563EB",
+            "bg2": "#1E3A8A",
+            "icon": "🔵",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/neptune.png"
+          }
         }
       ],
       "fact": {
@@ -59,13 +101,76 @@
       "type": "chrono",
       "title": "人类航天史时间轴",
       "prompt": "把这些人类迈向深空的里程碑按年份排好顺序。",
-      "anchorIds": ["sputnik", "jwst"],
+      "anchorIds": [
+        "sputnik",
+        "jwst"
+      ],
       "events": [
-        { "id": "sputnik", "year": 1957, "title": "人类首颗人造卫星“斯普特尼克 1 号”升空", "color": "var(--blue)", "art": { "bg1": "#38BDF8", "bg2": "#1D4ED8", "icon": "🛰️", "motif": "stars" } },
-        { "id": "apollo11", "year": 1969, "title": "阿波罗 11 号实现人类首次载人登月", "color": "var(--yellow)", "art": { "bg1": "#FDE047", "bg2": "#64748B", "icon": "🌕", "motif": "stars" } },
-        { "id": "voyager1", "year": 1977, "title": "“旅行者 1 号”发射，携带金唱片飞向星际", "color": "var(--orange)", "art": { "bg1": "#FDBA74", "bg2": "#7C3AED", "icon": "💿", "motif": "stars" } },
-        { "id": "hubble", "year": 1990, "title": "哈勃空间望远镜进入近地轨道", "color": "var(--purple)", "art": { "bg1": "#C4B5FD", "bg2": "#4F46E5", "icon": "🔭", "motif": "stars" } },
-        { "id": "jwst", "year": 2021, "title": "詹姆斯·韦伯太空望远镜发射升空", "color": "var(--green)", "art": { "bg1": "#86EFAC", "bg2": "#0F172A", "icon": "✨", "motif": "stars" } }
+        {
+          "id": "sputnik",
+          "year": 1957,
+          "title": "人类首颗人造卫星“斯普特尼克 1 号”升空",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#38BDF8",
+            "bg2": "#1D4ED8",
+            "icon": "🛰️",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/sputnik.jpg"
+          }
+        },
+        {
+          "id": "apollo11",
+          "year": 1969,
+          "title": "阿波罗 11 号实现人类首次载人登月",
+          "color": "var(--yellow)",
+          "art": {
+            "bg1": "#FDE047",
+            "bg2": "#64748B",
+            "icon": "🌕",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/apollo11.jpg"
+          }
+        },
+        {
+          "id": "voyager1",
+          "year": 1977,
+          "title": "“旅行者 1 号”发射，携带金唱片飞向星际",
+          "color": "var(--orange)",
+          "art": {
+            "bg1": "#FDBA74",
+            "bg2": "#7C3AED",
+            "icon": "💿",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/voyager1.png"
+          }
+        },
+        {
+          "id": "hubble",
+          "year": 1990,
+          "title": "哈勃空间望远镜进入近地轨道",
+          "color": "var(--purple)",
+          "art": {
+            "bg1": "#C4B5FD",
+            "bg2": "#4F46E5",
+            "icon": "🔭",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/hubble.jpg"
+          }
+        },
+        {
+          "id": "jwst",
+          "year": 2021,
+          "title": "詹姆斯·韦伯太空望远镜发射升空",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#86EFAC",
+            "bg2": "#0F172A",
+            "icon": "✨",
+            "motif": "stars",
+            "imageUrl": "images/cosmic-odyssey/jwst.png"
+          }
+        }
       ],
       "fact": {
         "title": "旅行者 1 号发回一条信号需要超过 22 小时",
@@ -80,15 +185,59 @@
       "rounds": [
         {
           "question": "哪颗行星的“一天”（自转一周）更长？",
-          "left": { "title": "金星的一天", "sub": "极慢的逆向自转", "metric": "243 个地球日", "art": { "bg1": "#F59E0B", "bg2": "#FDE047", "icon": "🌟", "motif": "stars" } },
-          "right": { "title": "金星的一年", "sub": "绕太阳公转一周", "metric": "225 个地球日", "art": { "bg1": "#818CF8", "bg2": "#4F46E5", "icon": "🔄", "motif": "stars" } },
+          "left": {
+            "title": "金星的一天",
+            "sub": "极慢的逆向自转",
+            "metric": "243 个地球日",
+            "art": {
+              "bg1": "#F59E0B",
+              "bg2": "#FDE047",
+              "icon": "🌟",
+              "motif": "stars",
+              "imageUrl": "images/cosmic-odyssey/venus-day.jpg"
+            }
+          },
+          "right": {
+            "title": "金星的一年",
+            "sub": "绕太阳公转一周",
+            "metric": "225 个地球日",
+            "art": {
+              "bg1": "#818CF8",
+              "bg2": "#4F46E5",
+              "icon": "🔄",
+              "motif": "stars",
+              "imageUrl": "images/cosmic-odyssey/venus-orbit.png"
+            }
+          },
           "winner": "left",
           "explain": "金星自转极慢，它自转一圈（243 地球日）竟然比绕太阳公转一圈（225 地球日）还要久！"
         },
         {
           "question": "哪一个表面温度更高？",
-          "left": { "title": "水星向阳面", "sub": "离太阳最近的行星", "metric": "约 430°C", "art": { "bg1": "#94A3B8", "bg2": "#F97316", "icon": "☄️", "motif": "stars" } },
-          "right": { "title": "金星地表", "sub": "离太阳第二近", "metric": "约 465°C", "art": { "bg1": "#FB7185", "bg2": "#F59E0B", "icon": "🔥", "motif": "stars" } },
+          "left": {
+            "title": "水星向阳面",
+            "sub": "离太阳最近的行星",
+            "metric": "约 430°C",
+            "art": {
+              "bg1": "#94A3B8",
+              "bg2": "#F97316",
+              "icon": "☄️",
+              "motif": "stars",
+              "imageUrl": "images/cosmic-odyssey/mercury.jpg"
+            }
+          },
+          "right": {
+            "title": "金星地表",
+            "sub": "离太阳第二近",
+            "metric": "约 465°C",
+            "art": {
+              "bg1": "#FB7185",
+              "bg2": "#F59E0B",
+              "icon": "🔥",
+              "motif": "stars",
+              "imageUrl": "images/cosmic-odyssey/venus-surface.jpg"
+            }
+          },
           "winner": "right",
           "explain": "水星几乎没有大气层保不住热量，而金星浓厚的二氧化碳大气像超级棉被一样把温度锁在 465°C。"
         }
@@ -105,9 +254,33 @@
       "prompt": "每次选中 3 个属于同一类别的太空词汇。",
       "groupSize": 3,
       "groups": [
-        { "title": "太阳系著名卫星", "color": "var(--blue)", "items": ["木卫二", "土卫六", "月球"] },
-        { "title": "人类航天器/探测任务", "color": "var(--yellow)", "items": ["阿波罗号", "嫦娥号", "好奇号"] },
-        { "title": "致密天体与恒星终点", "color": "var(--purple)", "items": ["黑洞", "中子星", "白矮星"] }
+        {
+          "title": "太阳系著名卫星",
+          "color": "var(--blue)",
+          "items": [
+            "木卫二",
+            "土卫六",
+            "月球"
+          ]
+        },
+        {
+          "title": "人类航天器/探测任务",
+          "color": "var(--yellow)",
+          "items": [
+            "阿波罗号",
+            "嫦娥号",
+            "好奇号"
+          ]
+        },
+        {
+          "title": "致密天体与恒星终点",
+          "color": "var(--purple)",
+          "items": [
+            "黑洞",
+            "中子星",
+            "白矮星"
+          ]
+        }
       ],
       "fact": {
         "title": "土卫六（泰坦）是唯一拥有浓密大气层的卫星",
@@ -119,15 +292,46 @@
       "type": "hindsight",
       "title": "时空侦探：悬浮在阳光里的“暗淡蓝点”",
       "prompt": "猜出这张著名太空回眸照片拍摄的年份和拍摄位置！",
-      "sceneArt": { "bg1": "#090A0F", "bg2": "#1E293B", "icon": "🌍", "motif": "stars" },
+      "sceneArt": {
+        "bg1": "#090A0F",
+        "bg2": "#1E293B",
+        "icon": "🌍",
+        "motif": "stars",
+        "imageUrl": "images/cosmic-odyssey/hindsight-pale-blue-dot.png"
+      },
       "sceneCaption": "漆黑宇宙中一道柔和的散射阳光里，一颗仅有 0.12 像素大小的淡蓝色光点静静悬浮……",
-      "clues": ["由天文学家卡尔·萨根提议调转相机拍摄", "距离地球约 60 亿公里", "照片主角正是我们居住的地球"],
-      "yearRange": { "min": 1965, "max": 2020, "step": 1, "answer": 1990 },
+      "clues": [
+        "由天文学家卡尔·萨根提议调转相机拍摄",
+        "距离地球约 60 亿公里",
+        "照片主角正是我们居住的地球"
+      ],
+      "yearRange": {
+        "min": 1965,
+        "max": 2020,
+        "step": 1,
+        "answer": 1990
+      },
       "regions": [
-        { "id": "neptune", "label": "海王星轨道外侧（太阳系边缘）", "icon": "🌌" },
-        { "id": "moon", "label": "月球轨道附近", "icon": "🌕" },
-        { "id": "mars", "label": "火星地表", "icon": "🔴" },
-        { "id": "leo", "label": "国际空间站近地轨道", "icon": "🛰️" }
+        {
+          "id": "neptune",
+          "label": "海王星轨道外侧（太阳系边缘）",
+          "icon": "🌌"
+        },
+        {
+          "id": "moon",
+          "label": "月球轨道附近",
+          "icon": "🌕"
+        },
+        {
+          "id": "mars",
+          "label": "火星地表",
+          "icon": "🔴"
+        },
+        {
+          "id": "leo",
+          "label": "国际空间站近地轨道",
+          "icon": "🛰️"
+        }
       ],
       "answerRegion": "neptune",
       "fact": {

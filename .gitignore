@@ -1,6 +1,9 @@
-# 默认忽略所有应用代码与本地文件，仅向 GitHub 同步题库数据
+# 默认忽略所有应用代码与本地文件，仅向 GitHub 同步题库与配图
 *
 !data/
 !data/catalog.json
 !data/packs/
 !data/packs/*.json
+!data/images/
+!data/images/*/
+!data/images/*/*

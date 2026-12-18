@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T03:19:40Z",
+  "generatedAt": "2026-12-18T04:50:03Z",
   "latestAppVersion": "1.0.0",
   "packs": [
     {
       "id": "coffee-journey",
       "title": "咖啡的环球旅行",
       "category": "美食文化",
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-17",
       "puzzleCount": 5,
       "file": "packs/coffee-journey.json"
@@ -16,7 +16,7 @@
       "id": "ocean-wonders",
       "title": "蔚蓝深海奇观",
       "category": "海洋自然",
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-16",
       "puzzleCount": 5,
       "file": "packs/ocean-wonders.json"
@@ -25,7 +25,7 @@
       "id": "ancient-world",
       "title": "古代文明密码",
       "category": "古代历史",
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-15",
       "puzzleCount": 5,
       "file": "packs/ancient-world.json"
@@ -34,7 +34,7 @@
       "id": "cosmic-odyssey",
       "title": "浩瀚宇宙漫游",
       "category": "太空探索",
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-14",
       "puzzleCount": 5,
       "file": "packs/cosmic-odyssey.json"
