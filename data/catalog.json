@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T10:17:21Z",
+  "generatedAt": "2026-12-18T12:44:52Z",
   "latestAppVersion": "1.0.2",
   "imageBaseUrl": "https://records-55j.pages.dev/api/images/spark",
   "packs": [
@@ -19,7 +19,7 @@
         "motif": "dots",
         "imageUrl": "images/ai-llm-basics/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -46,7 +46,7 @@
         "motif": "pyramids",
         "imageUrl": "images/ancient-egypt-pyramids/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -73,7 +73,7 @@
         "motif": "waves",
         "imageUrl": "images/cognitive-biases-top/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -100,7 +100,7 @@
         "motif": "waves",
         "imageUrl": "images/coral-reefs/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -127,7 +127,7 @@
         "motif": "waves",
         "imageUrl": "images/dna-double-helix/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -154,7 +154,7 @@
         "motif": "dots",
         "imageUrl": "images/fibonacci-golden/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -181,7 +181,7 @@
         "motif": "waves",
         "imageUrl": "images/human-brain-map/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -208,7 +208,7 @@
         "motif": "waves",
         "imageUrl": "images/impressionism-light/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -235,7 +235,7 @@
         "motif": "waves",
         "imageUrl": "images/map-projections/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -262,7 +262,7 @@
         "motif": "dots",
         "imageUrl": "images/prime-numbers-mystery/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -289,7 +289,7 @@
         "motif": "dots",
         "imageUrl": "images/semiconductor-chips/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -316,7 +316,7 @@
         "motif": "stars",
         "imageUrl": "images/solar-system-tour/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -343,7 +343,7 @@
         "motif": "pyramids",
         "imageUrl": "images/system1-system2/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -370,7 +370,7 @@
         "motif": "waves",
         "imageUrl": "images/tea-civilization/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -397,7 +397,7 @@
         "motif": "stars",
         "imageUrl": "images/van-gogh-starry/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [
@@ -424,7 +424,7 @@
         "motif": "pyramids",
         "imageUrl": "images/world-capitals-quiz/cover.jpg"
       },
-      "version": 1,
+      "version": 2,
       "releaseDate": "2026-12-18",
       "puzzleCount": 5,
       "puzzleIds": [

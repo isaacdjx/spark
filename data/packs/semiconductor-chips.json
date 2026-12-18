@@ -1,6 +1,6 @@
 {
   "id": "semiconductor-chips",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "前沿科技",
   "categoryIcon": "💾",
@@ -47,7 +47,8 @@
             "bg1": "#2563EB",
             "bg2": "#1D4ED8",
             "icon": "🔦",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/semiconductor-chips/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#0D9488",
             "bg2": "#0F766E",
             "icon": "✂️",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/semiconductor-chips/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#3B82F6",
             "bg2": "#1E40AF",
             "icon": "⚡",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/semiconductor-chips/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#14B8A6",
             "bg2": "#115E59",
             "icon": "📦",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/semiconductor-chips/tot-4.jpg"
           }
         }
       ],
@@ -112,7 +116,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#2563EB",
             "icon": "⚡",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/semiconductor-chips/chrono-1.jpg"
           }
         },
         {
@@ -125,7 +130,8 @@
             "bg1": "#0D9488",
             "bg2": "#115E59",
             "icon": "🔌",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/semiconductor-chips/chrono-2.jpg"
           }
         },
         {
@@ -138,7 +144,8 @@
             "bg1": "#3B82F6",
             "bg2": "#1D4ED8",
             "icon": "📈",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/semiconductor-chips/chrono-3.jpg"
           }
         },
         {
@@ -151,7 +158,8 @@
             "bg1": "#0284C7",
             "bg2": "#0369A1",
             "icon": "💾",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/semiconductor-chips/chrono-4.jpg"
           }
         },
         {
@@ -164,7 +172,8 @@
             "bg1": "#2563EB",
             "bg2": "#0D9488",
             "icon": "🚀",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/semiconductor-chips/chrono-5.jpg"
           }
         }
       ],
@@ -189,7 +198,8 @@
               "bg1": "#2563EB",
               "bg2": "#4F46E5",
               "icon": "🔦",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/semiconductor-chips/ko-1-l.jpg"
             }
           },
           "right": {
@@ -200,7 +210,8 @@
               "bg1": "#64748B",
               "bg2": "#334155",
               "icon": "🧬",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/semiconductor-chips/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -216,7 +227,8 @@
               "bg1": "#60A5FA",
               "bg2": "#2563EB",
               "icon": "⚪",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/semiconductor-chips/ko-2-l.jpg"
             }
           },
           "right": {
@@ -227,7 +239,8 @@
               "bg1": "#0284C7",
               "bg2": "#0D9488",
               "icon": "💿",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/semiconductor-chips/ko-2-r.jpg"
             }
           },
           "winner": "right",
@@ -288,7 +301,8 @@
         "bg1": "#1E3A8A",
         "bg2": "#0284C7",
         "icon": "⚡",
-        "motif": "dots"
+        "motif": "dots",
+        "imageUrl": "images/semiconductor-chips/hindsight.jpg"
       },
       "sceneCaption": "一块巴掌大小、由锗晶体与金箔弹簧触点搭成的简陋装置，正式撬开了信息时代的大门。",
       "clues": [
@@ -328,8 +342,7 @@
       "fact": {
         "title": "Transistor（晶体管）名字的由来",
         "body": "该词由“Transfer（传输）”与“Resistor（电阻）”拼接而成，由贝尔实验室工程师约翰·皮尔斯于1948年定名，概括了它调控电流传输的特性。"
-      },
-      "imageUrl": "images/semiconductor-chips/hindsight.jpg"
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "coral-reefs",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "海洋自然",
   "categoryIcon": "🪸",
@@ -47,7 +47,8 @@
             "bg1": "#0369A1",
             "bg2": "#38BDF8",
             "icon": "🦠",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/coral-reefs/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#9F1239",
             "bg2": "#FB7185",
             "icon": "✴️",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/coral-reefs/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#0F766E",
             "bg2": "#2DD4BF",
             "icon": "🐠",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/coral-reefs/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#B91C1C",
             "bg2": "#F97316",
             "icon": "🌡️",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/coral-reefs/tot-4.jpg"
           }
         }
       ],
@@ -111,7 +115,8 @@
             "bg1": "#0C4A6E",
             "bg2": "#0284C7",
             "icon": "⛵",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/coral-reefs/chrono-1.jpg"
           }
         },
         {
@@ -123,7 +128,8 @@
             "bg1": "#4C1D95",
             "bg2": "#8B5CF6",
             "icon": "🧭",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/coral-reefs/chrono-2.jpg"
           }
         },
         {
@@ -135,7 +141,8 @@
             "bg1": "#065F46",
             "bg2": "#10B981",
             "icon": "🛡️",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/coral-reefs/chrono-3.jpg"
           }
         },
         {
@@ -147,7 +154,8 @@
             "bg1": "#92400E",
             "bg2": "#F59E0B",
             "icon": "🏛️",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/coral-reefs/chrono-4.jpg"
           }
         },
         {
@@ -159,7 +167,8 @@
             "bg1": "#881337",
             "bg2": "#F43F5E",
             "icon": "🤍",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/coral-reefs/chrono-5.jpg"
           }
         }
       ],
@@ -184,7 +193,8 @@
               "bg1": "#0369A1",
               "bg2": "#06B6D4",
               "icon": "🪸",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/coral-reefs/ko-1-l.jpg"
             }
           },
           "right": {
@@ -195,7 +205,8 @@
               "bg1": "#0F766E",
               "bg2": "#14B8A6",
               "icon": "🏝️",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/coral-reefs/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -211,7 +222,8 @@
               "bg1": "#1E3A8A",
               "bg2": "#3B82F6",
               "icon": "🗺️",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/coral-reefs/ko-2-l.jpg"
             }
           },
           "right": {
@@ -222,7 +234,8 @@
               "bg1": "#0E7490",
               "bg2": "#22D3EE",
               "icon": "🐟",
-              "motif": "stars"
+              "motif": "stars",
+              "imageUrl": "images/coral-reefs/ko-2-r.jpg"
             }
           },
           "winner": "right",

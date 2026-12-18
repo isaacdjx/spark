@@ -1,6 +1,6 @@
 {
   "id": "map-projections",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "地理奇观",
   "categoryIcon": "🌍",
@@ -47,7 +47,8 @@
             "bg1": "#1D4ED8",
             "bg2": "#93C5FD",
             "icon": "⚓",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/map-projections/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#047857",
             "bg2": "#6EE7B7",
             "icon": "📐",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/map-projections/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#0369A1",
             "bg2": "#7DD3FC",
             "icon": "✈️",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/map-projections/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#065F46",
             "bg2": "#34D399",
             "icon": "🌐",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/map-projections/tot-4.jpg"
           }
         }
       ],
@@ -112,7 +116,8 @@
             "bg1": "#78350F",
             "bg2": "#FBBF24",
             "icon": "📜",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/map-projections/chrono-1.jpg"
           }
         },
         {
@@ -124,7 +129,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#60A5FA",
             "icon": "🧭",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/map-projections/chrono-2.jpg"
           }
         },
         {
@@ -136,7 +142,8 @@
             "bg1": "#065F46",
             "bg2": "#34D399",
             "icon": "🌐",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/map-projections/chrono-3.jpg"
           }
         },
         {
@@ -148,7 +155,8 @@
             "bg1": "#5B21B6",
             "bg2": "#C4B5FD",
             "icon": "🗺️",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/map-projections/chrono-4.jpg"
           }
         },
         {
@@ -160,7 +168,8 @@
             "bg1": "#065F46",
             "bg2": "#6EE7B7",
             "icon": "📍",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/map-projections/chrono-5.jpg"
           }
         }
       ],
@@ -185,7 +194,8 @@
               "bg1": "#D97706",
               "bg2": "#FDE68A",
               "icon": "🦁",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/map-projections/ko-1-l.jpg"
             }
           },
           "right": {
@@ -196,7 +206,8 @@
               "bg1": "#0284C7",
               "bg2": "#BAE6FD",
               "icon": "🧊",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/map-projections/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -212,7 +223,8 @@
               "bg1": "#1E40AF",
               "bg2": "#93C5FD",
               "icon": "❄️",
-              "motif": "stars"
+              "motif": "stars",
+              "imageUrl": "images/map-projections/ko-2-l.jpg"
             }
           },
           "right": {
@@ -223,7 +235,8 @@
               "bg1": "#047857",
               "bg2": "#6EE7B7",
               "icon": "🌴",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/map-projections/ko-2-r.jpg"
             }
           },
           "winner": "right",
@@ -284,7 +297,8 @@
         "bg1": "#1E3A8A",
         "bg2": "#10B981",
         "icon": "🗺️",
-        "motif": "waves"
+        "motif": "waves",
+        "imageUrl": "images/map-projections/hindsight.jpg"
       },
       "sceneCaption": "一张为大航海时代水手绘制的巨幅挂图，意外重塑了人类四百多年的世界空间认知",
       "clues": [
@@ -324,8 +338,7 @@
       "fact": {
         "title": "墨卡托为何在德国画图",
         "body": "墨卡托本名赫拉杜斯·克雷默，1552年因宗教动荡离开低地国家移居德国杜伊斯堡。1569年他在当地发表《供航海者使用的新增订世界全图》，奠定了现代航海制图的基石。"
-      },
-      "imageUrl": "images/map-projections/hindsight.jpg"
+      }
     }
   ]
 }

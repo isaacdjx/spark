@@ -1,6 +1,6 @@
 {
   "id": "human-brain-map",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "生命科学",
   "categoryIcon": "🧠",
@@ -47,7 +47,8 @@
             "bg1": "#10B981",
             "bg2": "#047857",
             "icon": "🎯",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/human-brain-map/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#0D9488",
             "bg2": "#115E59",
             "icon": "🌊",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/human-brain-map/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#22C55E",
             "bg2": "#15803D",
             "icon": "👁️",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/human-brain-map/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#14B8A6",
             "bg2": "#0F766E",
             "icon": "🚨",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/human-brain-map/tot-4.jpg"
           }
         }
       ],
@@ -112,7 +116,8 @@
             "bg1": "#059669",
             "bg2": "#065F46",
             "icon": "🗣️",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/human-brain-map/chrono-1.jpg"
           }
         },
         {
@@ -125,7 +130,8 @@
             "bg1": "#0D9488",
             "bg2": "#115E59",
             "icon": "🔬",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/human-brain-map/chrono-2.jpg"
           }
         },
         {
@@ -138,7 +144,8 @@
             "bg1": "#10B981",
             "bg2": "#047857",
             "icon": "〰️",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/human-brain-map/chrono-3.jpg"
           }
         },
         {
@@ -151,7 +158,8 @@
             "bg1": "#14B8A6",
             "bg2": "#0F766E",
             "icon": "🧲",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/human-brain-map/chrono-4.jpg"
           }
         },
         {
@@ -164,7 +172,8 @@
             "bg1": "#22C55E",
             "bg2": "#15803D",
             "icon": "🗺️",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/human-brain-map/chrono-5.jpg"
           }
         }
       ],
@@ -189,7 +198,8 @@
               "bg1": "#6EE7B7",
               "bg2": "#059669",
               "icon": "⚖️",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/human-brain-map/ko-1-l.jpg"
             }
           },
           "right": {
@@ -200,7 +210,8 @@
               "bg1": "#10B981",
               "bg2": "#047857",
               "icon": "🔋",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/human-brain-map/ko-1-r.jpg"
             }
           },
           "winner": "right",
@@ -216,7 +227,8 @@
               "bg1": "#0D9488",
               "bg2": "#065F46",
               "icon": "⚡",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/human-brain-map/ko-2-l.jpg"
             }
           },
           "right": {
@@ -227,7 +239,8 @@
               "bg1": "#34D399",
               "bg2": "#059669",
               "icon": "🐌",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/human-brain-map/ko-2-r.jpg"
             }
           },
           "winner": "left",

@@ -1,6 +1,6 @@
 {
   "id": "solar-system-tour",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "太空探索",
   "categoryIcon": "🪐",
@@ -47,7 +47,8 @@
             "bg1": "#F59E0B",
             "bg2": "#B45309",
             "icon": "🟡",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/solar-system-tour/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#2563EB",
             "bg2": "#1E3A8A",
             "icon": "🔵",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/solar-system-tour/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#DC2626",
             "bg2": "#991B1B",
             "icon": "🔴",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/solar-system-tour/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#D97706",
             "bg2": "#78350F",
             "icon": "🪐",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/solar-system-tour/tot-4.jpg"
           }
         }
       ],
@@ -112,7 +116,8 @@
             "bg1": "#4F46E5",
             "bg2": "#312E81",
             "icon": "🔭",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/solar-system-tour/chrono-1.jpg"
           }
         },
         {
@@ -125,7 +130,8 @@
             "bg1": "#06B6D4",
             "bg2": "#0E7490",
             "icon": "🧊",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/solar-system-tour/chrono-2.jpg"
           }
         },
         {
@@ -138,7 +144,8 @@
             "bg1": "#2563EB",
             "bg2": "#1D4ED8",
             "icon": "📐",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/solar-system-tour/chrono-3.jpg"
           }
         },
         {
@@ -151,7 +158,8 @@
             "bg1": "#7C3AED",
             "bg2": "#4C1D95",
             "icon": "🛰️",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/solar-system-tour/chrono-4.jpg"
           }
         },
         {
@@ -164,7 +172,8 @@
             "bg1": "#6366F1",
             "bg2": "#3730A3",
             "icon": "🪐",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/solar-system-tour/chrono-5.jpg"
           }
         }
       ],
@@ -189,7 +198,8 @@
               "bg1": "#2563EB",
               "bg2": "#059669",
               "icon": "🌍",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/solar-system-tour/ko-1-l.jpg"
             }
           },
           "right": {
@@ -200,7 +210,8 @@
               "bg1": "#D97706",
               "bg2": "#92400E",
               "icon": "🟠",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/solar-system-tour/ko-1-r.jpg"
             }
           },
           "winner": "right",
@@ -216,7 +227,8 @@
               "bg1": "#DC2626",
               "bg2": "#7F1D1D",
               "icon": "🌋",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/solar-system-tour/ko-2-l.jpg"
             }
           },
           "right": {
@@ -227,7 +239,8 @@
               "bg1": "#3B82F6",
               "bg2": "#1E3A8A",
               "icon": "🏔️",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/solar-system-tour/ko-2-r.jpg"
             }
           },
           "winner": "left",

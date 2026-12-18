@@ -1,6 +1,6 @@
 {
   "id": "impressionism-light",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "艺术建筑",
   "categoryIcon": "🎨",
@@ -47,7 +47,8 @@
             "bg1": "#C2410C",
             "bg2": "#FB923C",
             "icon": "🖌️",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/impressionism-light/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#92400E",
             "bg2": "#D97706",
             "icon": "🖼️",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/impressionism-light/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#B91C1C",
             "bg2": "#F97316",
             "icon": "🌾",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/impressionism-light/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#78350F",
             "bg2": "#B45309",
             "icon": "🏺",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/impressionism-light/tot-4.jpg"
           }
         }
       ],
@@ -111,7 +115,8 @@
             "bg1": "#92400E",
             "bg2": "#F59E0B",
             "icon": "🧺",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/impressionism-light/chrono-1.jpg"
           }
         },
         {
@@ -123,7 +128,8 @@
             "bg1": "#B91C1C",
             "bg2": "#F97316",
             "icon": "🌅",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/impressionism-light/chrono-2.jpg"
           }
         },
         {
@@ -135,7 +141,8 @@
             "bg1": "#991B1B",
             "bg2": "#EF4444",
             "icon": "🖼️",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/impressionism-light/chrono-3.jpg"
           }
         },
         {
@@ -147,7 +154,8 @@
             "bg1": "#6B21A8",
             "bg2": "#A855F7",
             "icon": "🎭",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/impressionism-light/chrono-4.jpg"
           }
         },
         {
@@ -159,7 +167,8 @@
             "bg1": "#0F766E",
             "bg2": "#2DD4BF",
             "icon": "🪷",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/impressionism-light/chrono-5.jpg"
           }
         }
       ],
@@ -184,7 +193,8 @@
               "bg1": "#B91C1C",
               "bg2": "#F97316",
               "icon": "🪷",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/impressionism-light/ko-1-l.jpg"
             }
           },
           "right": {
@@ -195,7 +205,8 @@
               "bg1": "#9A3412",
               "bg2": "#FB923C",
               "icon": "💃",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/impressionism-light/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -211,7 +222,8 @@
               "bg1": "#991B1B",
               "bg2": "#EF4444",
               "icon": "🏛️",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/impressionism-light/ko-2-l.jpg"
             }
           },
           "right": {
@@ -222,7 +234,8 @@
               "bg1": "#C2410C",
               "bg2": "#F59E0B",
               "icon": "⛪",
-              "motif": "stars"
+              "motif": "stars",
+              "imageUrl": "images/impressionism-light/ko-2-r.jpg"
             }
           },
           "winner": "right",
@@ -283,7 +296,8 @@
         "bg1": "#991B1B",
         "bg2": "#EA580C",
         "icon": "🌅",
-        "motif": "stars"
+        "motif": "stars",
+        "imageUrl": "images/impressionism-light/hindsight.jpg"
       },
       "sceneCaption": "一场借用摄影师工作室举办的独立画展，宣告现代艺术破壳而出",
       "clues": [
@@ -323,8 +337,7 @@
       "fact": {
         "title": "从群嘲到镇馆之宝",
         "body": "1874年首展时不少观众边笑边看，画作几乎无人问津；如今奥赛博物馆与橘园美术馆里的印象派真迹已成为全球艺术迷的朝圣地。"
-      },
-      "imageUrl": "images/impressionism-light/hindsight.jpg"
+      }
     }
   ]
 }

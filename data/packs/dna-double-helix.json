@@ -1,6 +1,6 @@
 {
   "id": "dna-double-helix",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "生命科学",
   "categoryIcon": "🧬",
@@ -47,7 +47,8 @@
             "bg1": "#15803D",
             "bg2": "#22C55E",
             "icon": "🔑",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/dna-double-helix/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#0F766E",
             "bg2": "#14B8A6",
             "icon": "✉️",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/dna-double-helix/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#166534",
             "bg2": "#4ADE80",
             "icon": "🪜",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/dna-double-helix/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#115E59",
             "bg2": "#2DD4BF",
             "icon": "⏳",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/dna-double-helix/tot-4.jpg"
           }
         }
       ],
@@ -111,7 +115,8 @@
             "bg1": "#14532D",
             "bg2": "#16A34A",
             "icon": "🌱",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/dna-double-helix/chrono-1.jpg"
           }
         },
         {
@@ -123,7 +128,8 @@
             "bg1": "#0F766E",
             "bg2": "#14B8A6",
             "icon": "🧬",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/dna-double-helix/chrono-2.jpg"
           }
         },
         {
@@ -135,7 +141,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#3B82F6",
             "icon": "🧪",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/dna-double-helix/chrono-3.jpg"
           }
         },
         {
@@ -147,7 +154,8 @@
             "bg1": "#312E81",
             "bg2": "#6366F1",
             "icon": "📖",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/dna-double-helix/chrono-4.jpg"
           }
         },
         {
@@ -159,7 +167,8 @@
             "bg1": "#15803D",
             "bg2": "#22C55E",
             "icon": "✂️",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/dna-double-helix/chrono-5.jpg"
           }
         }
       ],
@@ -184,7 +193,8 @@
               "bg1": "#15803D",
               "bg2": "#22C55E",
               "icon": "🧑",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/dna-double-helix/ko-1-l.jpg"
             }
           },
           "right": {
@@ -195,7 +205,8 @@
               "bg1": "#0F766E",
               "bg2": "#14B8A6",
               "icon": "🦠",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/dna-double-helix/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -211,7 +222,8 @@
               "bg1": "#166534",
               "bg2": "#16A34A",
               "icon": "✖️",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/dna-double-helix/ko-2-l.jpg"
             }
           },
           "right": {
@@ -222,7 +234,8 @@
               "bg1": "#047857",
               "bg2": "#10B981",
               "icon": "🧬",
-              "motif": "stars"
+              "motif": "stars",
+              "imageUrl": "images/dna-double-helix/ko-2-r.jpg"
             }
           },
           "winner": "right",

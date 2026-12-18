@@ -1,6 +1,6 @@
 {
   "id": "prime-numbers-mystery",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "数理逻辑",
   "categoryIcon": "📐",
@@ -47,7 +47,8 @@
             "bg1": "#1D4ED8",
             "bg2": "#3B82F6",
             "icon": "🎭",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/prime-numbers-mystery/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#6D28D9",
             "bg2": "#8B5CF6",
             "icon": "✨",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/prime-numbers-mystery/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#0369A1",
             "bg2": "#0EA5E9",
             "icon": "🔍",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/prime-numbers-mystery/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#7C3AED",
             "bg2": "#A78BFA",
             "icon": "👑",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/prime-numbers-mystery/tot-4.jpg"
           }
         }
       ],
@@ -112,7 +116,8 @@
             "bg1": "#4C1D95",
             "bg2": "#7C3AED",
             "icon": "📜",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/prime-numbers-mystery/chrono-1.jpg"
           }
         },
         {
@@ -125,7 +130,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#3B82F6",
             "icon": "🧮",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/prime-numbers-mystery/chrono-2.jpg"
           }
         },
         {
@@ -137,7 +143,8 @@
             "bg1": "#831843",
             "bg2": "#EC4899",
             "icon": "✉️",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/prime-numbers-mystery/chrono-3.jpg"
           }
         },
         {
@@ -149,7 +156,8 @@
             "bg1": "#064E3B",
             "bg2": "#10B981",
             "icon": "📈",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/prime-numbers-mystery/chrono-4.jpg"
           }
         },
         {
@@ -161,7 +169,8 @@
             "bg1": "#78350F",
             "bg2": "#F59E0B",
             "icon": "🔐",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/prime-numbers-mystery/chrono-5.jpg"
           }
         }
       ],
@@ -186,7 +195,8 @@
               "bg1": "#5B21B6",
               "bg2": "#8B5CF6",
               "icon": "📊",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/prime-numbers-mystery/ko-1-l.jpg"
             }
           },
           "right": {
@@ -197,7 +207,8 @@
               "bg1": "#1E40AF",
               "bg2": "#3B82F6",
               "icon": "📉",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/prime-numbers-mystery/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -213,7 +224,8 @@
               "bg1": "#6D28D9",
               "bg2": "#A855F7",
               "icon": "🔢",
-              "motif": "stars"
+              "motif": "stars",
+              "imageUrl": "images/prime-numbers-mystery/ko-2-l.jpg"
             }
           },
           "right": {
@@ -224,7 +236,8 @@
               "bg1": "#0F766E",
               "bg2": "#14B8A6",
               "icon": "👯",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/prime-numbers-mystery/ko-2-r.jpg"
             }
           },
           "winner": "left",

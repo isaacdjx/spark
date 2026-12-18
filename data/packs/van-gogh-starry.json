@@ -1,6 +1,6 @@
 {
   "id": "van-gogh-starry",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "艺术建筑",
   "categoryIcon": "🌻",
@@ -59,7 +59,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#60A5FA",
             "icon": "🌌",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/van-gogh-starry/tot-2.jpg"
           }
         },
         {
@@ -71,7 +72,8 @@
             "bg1": "#B91C1C",
             "bg2": "#15803D",
             "icon": "🎱",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/van-gogh-starry/tot-3.jpg"
           }
         },
         {
@@ -83,7 +85,8 @@
             "bg1": "#4338CA",
             "bg2": "#34D399",
             "icon": "🪻",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/van-gogh-starry/tot-4.jpg"
           }
         }
       ],
@@ -111,7 +114,8 @@
             "bg1": "#334155",
             "bg2": "#94A3B8",
             "icon": "🏠",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/van-gogh-starry/chrono-1.jpg"
           }
         },
         {
@@ -123,7 +127,8 @@
             "bg1": "#451A03",
             "bg2": "#B45309",
             "icon": "🥔",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/van-gogh-starry/chrono-2.jpg"
           }
         },
         {
@@ -135,7 +140,8 @@
             "bg1": "#4C1D95",
             "bg2": "#A78BFA",
             "icon": "🎨",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/van-gogh-starry/chrono-3.jpg"
           }
         },
         {
@@ -147,7 +153,8 @@
             "bg1": "#B45309",
             "bg2": "#FDE047",
             "icon": "🌻",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/van-gogh-starry/chrono-4.jpg"
           }
         },
         {
@@ -159,7 +166,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#60A5FA",
             "icon": "🌌",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/van-gogh-starry/chrono-5.jpg"
           }
         }
       ],
@@ -184,7 +192,8 @@
               "bg1": "#1E3A8A",
               "bg2": "#3B82F6",
               "icon": "🌌",
-              "motif": "stars"
+              "motif": "stars",
+              "imageUrl": "images/van-gogh-starry/ko-1-l.jpg"
             }
           },
           "right": {
@@ -195,7 +204,8 @@
               "bg1": "#D97706",
               "bg2": "#FDE047",
               "icon": "🌻",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/van-gogh-starry/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -211,7 +221,8 @@
               "bg1": "#EA580C",
               "bg2": "#FDBA74",
               "icon": "🏛️",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/van-gogh-starry/ko-2-l.jpg"
             }
           },
           "right": {
@@ -222,7 +233,8 @@
               "bg1": "#047857",
               "bg2": "#6EE7B7",
               "icon": "🌲",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/van-gogh-starry/ko-2-r.jpg"
             }
           },
           "winner": "left",

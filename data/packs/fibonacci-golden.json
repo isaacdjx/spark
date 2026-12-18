@@ -1,6 +1,6 @@
 {
   "id": "fibonacci-golden",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "数理逻辑",
   "categoryIcon": "🐚",
@@ -47,7 +47,8 @@
             "bg1": "#6D28D9",
             "bg2": "#C4B5FD",
             "icon": "🌼",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/fibonacci-golden/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#BE185D",
             "bg2": "#F9A8D4",
             "icon": "🚀",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/fibonacci-golden/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#7C3AED",
             "bg2": "#FDE047",
             "icon": "🌻",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/fibonacci-golden/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#9D174D",
             "bg2": "#FDA4AF",
             "icon": "♟️",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/fibonacci-golden/tot-4.jpg"
           }
         }
       ],
@@ -112,7 +116,8 @@
             "bg1": "#075985",
             "bg2": "#7DD3FC",
             "icon": "📐",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/fibonacci-golden/chrono-1.jpg"
           }
         },
         {
@@ -124,7 +129,8 @@
             "bg1": "#4C1D95",
             "bg2": "#C4B5FD",
             "icon": "🐇",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/fibonacci-golden/chrono-2.jpg"
           }
         },
         {
@@ -136,7 +142,8 @@
             "bg1": "#92400E",
             "bg2": "#FDE68A",
             "icon": "📖",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/fibonacci-golden/chrono-3.jpg"
           }
         },
         {
@@ -148,7 +155,8 @@
             "bg1": "#065F46",
             "bg2": "#6EE7B7",
             "icon": "🔭",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/fibonacci-golden/chrono-4.jpg"
           }
         },
         {
@@ -160,7 +168,8 @@
             "bg1": "#831843",
             "bg2": "#F9A8D4",
             "icon": "➗",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/fibonacci-golden/chrono-5.jpg"
           }
         }
       ],
@@ -185,7 +194,8 @@
               "bg1": "#7C3AED",
               "bg2": "#DDD6FE",
               "icon": "🌻",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/fibonacci-golden/ko-1-l.jpg"
             }
           },
           "right": {
@@ -196,7 +206,8 @@
               "bg1": "#D97706",
               "bg2": "#FDE68A",
               "icon": "⬟",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/fibonacci-golden/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -212,7 +223,8 @@
               "bg1": "#6D28D9",
               "bg2": "#A78BFA",
               "icon": "φ",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/fibonacci-golden/ko-2-l.jpg"
             }
           },
           "right": {
@@ -223,7 +235,8 @@
               "bg1": "#047857",
               "bg2": "#6EE7B7",
               "icon": "📈",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/fibonacci-golden/ko-2-r.jpg"
             }
           },
           "winner": "right",
@@ -284,7 +297,8 @@
         "bg1": "#4C1D95",
         "bg2": "#F59E0B",
         "icon": "🐇",
-        "motif": "dots"
+        "motif": "dots",
+        "imageUrl": "images/fibonacci-golden/hindsight.jpg"
       },
       "sceneCaption": "一本向欧洲推广阿拉伯数字的商业算术手册，顺手写下了一道流传八百年的兔子谜题",
       "clues": [
@@ -324,8 +338,7 @@
       "fact": {
         "title": "数百年后才得名",
         "body": "1202年意大利比萨的列奥纳多在《计算之书》写下兔子问题时，并未给这个数列命名；直到19世纪，法国数学家爱德华·卢卡斯才正式将其定名为“斐波那契数列”。"
-      },
-      "imageUrl": "images/fibonacci-golden/hindsight.jpg"
+      }
     }
   ]
 }

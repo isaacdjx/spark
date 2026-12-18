@@ -1,6 +1,6 @@
 {
   "id": "world-capitals-quiz",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "地理奇观",
   "categoryIcon": "🗺️",
@@ -47,7 +47,8 @@
             "bg1": "#047857",
             "bg2": "#10B981",
             "icon": "🦘",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/world-capitals-quiz/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#B45309",
             "bg2": "#F59E0B",
             "icon": "🕌",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/world-capitals-quiz/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#065F46",
             "bg2": "#34D399",
             "icon": "🍁",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/world-capitals-quiz/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#92400E",
             "bg2": "#FBBF24",
             "icon": "🏖️",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/world-capitals-quiz/tot-4.jpg"
           }
         }
       ],
@@ -111,7 +115,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#3B82F6",
             "icon": "🏛️",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/world-capitals-quiz/chrono-1.jpg"
           }
         },
         {
@@ -123,7 +128,8 @@
             "bg1": "#991B1B",
             "bg2": "#EF4444",
             "icon": "🍁",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/world-capitals-quiz/chrono-2.jpg"
           }
         },
         {
@@ -135,7 +141,8 @@
             "bg1": "#92400E",
             "bg2": "#F59E0B",
             "icon": "🌙",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/world-capitals-quiz/chrono-3.jpg"
           }
         },
         {
@@ -147,7 +154,8 @@
             "bg1": "#065F46",
             "bg2": "#10B981",
             "icon": "✈️",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/world-capitals-quiz/chrono-4.jpg"
           }
         },
         {
@@ -159,7 +167,8 @@
             "bg1": "#115E59",
             "bg2": "#14B8A6",
             "icon": "🏙️",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/world-capitals-quiz/chrono-5.jpg"
           }
         }
       ],
@@ -184,7 +193,8 @@
               "bg1": "#065F46",
               "bg2": "#10B981",
               "icon": "🏔️",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/world-capitals-quiz/ko-1-l.jpg"
             }
           },
           "right": {
@@ -195,7 +205,8 @@
               "bg1": "#15803D",
               "bg2": "#4ADE80",
               "icon": "⛰️",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/world-capitals-quiz/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -211,7 +222,8 @@
               "bg1": "#047857",
               "bg2": "#34D399",
               "icon": "🌳",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/world-capitals-quiz/ko-2-l.jpg"
             }
           },
           "right": {
@@ -222,7 +234,8 @@
               "bg1": "#0F766E",
               "bg2": "#2DD4BF",
               "icon": "🏙️",
-              "motif": "stars"
+              "motif": "stars",
+              "imageUrl": "images/world-capitals-quiz/ko-2-r.jpg"
             }
           },
           "winner": "left",

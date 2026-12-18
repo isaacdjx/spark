@@ -1,6 +1,6 @@
 {
   "id": "cognitive-biases-top",
-  "version": 1,
+  "version": 2,
   "releaseDate": "2026-12-18",
   "category": "人文百科",
   "categoryIcon": "🧠",
@@ -47,7 +47,8 @@
             "bg1": "#B45309",
             "bg2": "#F59E0B",
             "icon": "⚓",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/cognitive-biases-top/tot-1.jpg"
           }
         },
         {
@@ -59,7 +60,8 @@
             "bg1": "#6D28D9",
             "bg2": "#A78BFA",
             "icon": "⛰️",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/cognitive-biases-top/tot-2.jpg"
           }
         },
         {
@@ -71,7 +73,8 @@
             "bg1": "#C2410C",
             "bg2": "#FB923C",
             "icon": "🎟️",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/cognitive-biases-top/tot-3.jpg"
           }
         },
         {
@@ -83,7 +86,8 @@
             "bg1": "#4338CA",
             "bg2": "#818CF8",
             "icon": "🔮",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/cognitive-biases-top/tot-4.jpg"
           }
         }
       ],
@@ -111,7 +115,8 @@
             "bg1": "#92400E",
             "bg2": "#F59E0B",
             "icon": "🌟",
-            "motif": "stars"
+            "motif": "stars",
+            "imageUrl": "images/cognitive-biases-top/chrono-1.jpg"
           }
         },
         {
@@ -123,7 +128,8 @@
             "bg1": "#1E3A8A",
             "bg2": "#3B82F6",
             "icon": "⚡",
-            "motif": "waves"
+            "motif": "waves",
+            "imageUrl": "images/cognitive-biases-top/chrono-2.jpg"
           }
         },
         {
@@ -135,7 +141,8 @@
             "bg1": "#4C1D95",
             "bg2": "#8B5CF6",
             "icon": "📑",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/cognitive-biases-top/chrono-3.jpg"
           }
         },
         {
@@ -147,7 +154,8 @@
             "bg1": "#831843",
             "bg2": "#EC4899",
             "icon": "📊",
-            "motif": "pyramids"
+            "motif": "pyramids",
+            "imageUrl": "images/cognitive-biases-top/chrono-4.jpg"
           }
         },
         {
@@ -159,7 +167,8 @@
             "bg1": "#065F46",
             "bg2": "#10B981",
             "icon": "📘",
-            "motif": "dots"
+            "motif": "dots",
+            "imageUrl": "images/cognitive-biases-top/chrono-5.jpg"
           }
         }
       ],
@@ -184,7 +193,8 @@
               "bg1": "#991B1B",
               "bg2": "#EF4444",
               "icon": "💸",
-              "motif": "waves"
+              "motif": "waves",
+              "imageUrl": "images/cognitive-biases-top/ko-1-l.jpg"
             }
           },
           "right": {
@@ -195,7 +205,8 @@
               "bg1": "#166534",
               "bg2": "#22C55E",
               "icon": "💰",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/cognitive-biases-top/ko-1-r.jpg"
             }
           },
           "winner": "left",
@@ -211,7 +222,8 @@
               "bg1": "#B45309",
               "bg2": "#F59E0B",
               "icon": "⚡",
-              "motif": "pyramids"
+              "motif": "pyramids",
+              "imageUrl": "images/cognitive-biases-top/ko-2-l.jpg"
             }
           },
           "right": {
@@ -222,7 +234,8 @@
               "bg1": "#1D4ED8",
               "bg2": "#60A5FA",
               "icon": "👥",
-              "motif": "dots"
+              "motif": "dots",
+              "imageUrl": "images/cognitive-biases-top/ko-2-r.jpg"
             }
           },
           "winner": "right",
