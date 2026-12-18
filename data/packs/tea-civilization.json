@@ -1,0 +1,331 @@
+{
+  "id": "tea-civilization",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "美食文化",
+  "categoryIcon": "🍵",
+  "color": "var(--green)",
+  "heroBg": "linear-gradient(135deg, #D9F99D 0%, #86EFAC 100%)",
+  "title": "一片茶叶的千年旅程",
+  "subtitle": "从西南山谷的野生茶树，到风靡全球六大洲的东方树叶",
+  "art": {
+    "bg1": "#166534",
+    "bg2": "#22C55E",
+    "icon": "🍵",
+    "motif": "waves"
+  },
+  "puzzles": [
+    {
+      "id": "tea-civilization-1-tot",
+      "type": "thisOrThat",
+      "title": "绿茶还是红茶？",
+      "prompt": "判断下列中国名茶属于「不发酵的绿茶」还是「全发酵的红茶」",
+      "buckets": [
+        {
+          "id": "green",
+          "title": "绿茶（不发酵）",
+          "sub": "高温杀青，保留鲜爽翠绿",
+          "icon": "🍃",
+          "color": "#16A34A"
+        },
+        {
+          "id": "black",
+          "title": "红茶（全发酵）",
+          "sub": "充分氧化，汤色红亮醇甜",
+          "icon": "🫖",
+          "color": "#DC2626"
+        }
+      ],
+      "items": [
+        {
+          "title": "安吉白茶",
+          "clue": "名字里带「白茶」，其实是浙江湖州的珍稀变种",
+          "answer": "green",
+          "explain": "安吉白茶虽然名字叫白茶，但按加工工艺属于不发酵的绿茶；它因春季低温下叶片返白、氨基酸含量高而得名。",
+          "art": {
+            "bg1": "#15803D",
+            "bg2": "#4ADE80",
+            "icon": "🌱",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "正山小种",
+          "clue": "诞生于武夷山桐木关，被公认为世界红茶鼻祖",
+          "answer": "black",
+          "explain": "正山小种创制于明末清初的福建武夷山，经萎凋、揉捻、发酵与松烟熏焙制成，是世界上最早的红茶。",
+          "art": {
+            "bg1": "#991B1B",
+            "bg2": "#EF4444",
+            "icon": "🔥",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "祁门红茶",
+          "clue": "以独特的「祁门香」闻名，位列世界三大高香红茶",
+          "answer": "black",
+          "explain": "祁门红茶产自安徽祁门，属于全发酵红茶，自带花果与蜜糖交织的「祁门香」。",
+          "art": {
+            "bg1": "#B91C1C",
+            "bg2": "#F87171",
+            "icon": "🌺",
+            "motif": "stars"
+          }
+        },
+        {
+          "title": "洞庭碧螺春",
+          "clue": "产自苏州太湖洞庭山，卷曲成螺、满披白毫",
+          "answer": "green",
+          "explain": "洞庭碧螺春是中国传统名优绿茶，采用杀青、揉捻、搓团显毫工艺，保留了浓郁的花果清香。",
+          "art": {
+            "bg1": "#047857",
+            "bg2": "#34D399",
+            "icon": "🌿",
+            "motif": "waves"
+          }
+        }
+      ],
+      "fact": {
+        "title": "同一棵茶树，六种风味",
+        "body": "绿茶、白茶、黄茶、乌龙茶、红茶、黑茶都源自同一种植物——茶树（Camellia sinensis），决定它们风味迥异的核心在于「发酵（氧化）程度」与制茶工艺。"
+      }
+    },
+    {
+      "id": "tea-civilization-2-chrono",
+      "type": "chrono",
+      "title": "世界茶史里程碑",
+      "prompt": "将茶叶从中国走向世界的 5 个关键节点按时间排序",
+      "anchorIds": [
+        "e1",
+        "e5"
+      ],
+      "events": [
+        {
+          "id": "e1",
+          "year": 780,
+          "approx": true,
+          "title": "陆羽《茶经》正式刊行，奠定中国茶文化经典",
+          "color": "#16A34A",
+          "art": {
+            "bg1": "#14532D",
+            "bg2": "#22C55E",
+            "icon": "📖",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "e2",
+          "year": 1191,
+          "title": "日本僧人荣西自宋归国，将茶种与点茶法带回日本",
+          "color": "#0D9488",
+          "art": {
+            "bg1": "#115E59",
+            "bg2": "#14B8A6",
+            "icon": "⛩️",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "e3",
+          "year": 1610,
+          "title": "荷兰东印度公司首次将中国茶叶运抵欧洲",
+          "color": "#2563EB",
+          "art": {
+            "bg1": "#1E3A8A",
+            "bg2": "#3B82F6",
+            "icon": "⛵",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "e4",
+          "year": 1773,
+          "title": "北美爆发「波士顿倾茶事件」，点燃独立革命导火索",
+          "color": "#DC2626",
+          "art": {
+            "bg1": "#7F1D1D",
+            "bg2": "#EF4444",
+            "icon": "📦",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e5",
+          "year": 1908,
+          "title": "美国茶商托马斯·沙利文意外发明现代茶包",
+          "color": "#D97706",
+          "art": {
+            "bg1": "#78350F",
+            "bg2": "#F59E0B",
+            "icon": "🏷️",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "「Tea」与「Cha」的语言地图",
+        "body": "世界各国对「茶」的称呼几乎只有两大源头：经陆上丝绸之路传播的地区多读作 Cha（如俄语、波斯语、日语），经闽南泉州与厦门海路传入欧洲的地区则源自闽南语读音 Tea。"
+      }
+    },
+    {
+      "id": "tea-civilization-3-knockout",
+      "type": "knockout",
+      "title": "全球茶界数据大对决",
+      "prompt": "对比两组真实的茶叶世界数据，选出数值更高的一项",
+      "rounds": [
+        {
+          "question": "哪一个国家的年茶叶总产量更高？",
+          "left": {
+            "title": "中国年产茶量",
+            "sub": "全球最大产茶国",
+            "metric": "超 330 万吨/年",
+            "art": {
+              "bg1": "#166534",
+              "bg2": "#22C55E",
+              "icon": "🏔️",
+              "motif": "pyramids"
+            }
+          },
+          "right": {
+            "title": "印度年产茶量",
+            "sub": "阿萨姆与大吉岭产地",
+            "metric": "约 135 万吨/年",
+            "art": {
+              "bg1": "#B45309",
+              "bg2": "#F59E0B",
+              "icon": "🐘",
+              "motif": "dots"
+            }
+          },
+          "winner": "left",
+          "explain": "中国是全球第一产茶大国，年产量超过 330 万吨，占全球总产量近一半；印度位居第二，年产约 135 万吨。"
+        },
+        {
+          "question": "哪一个国家的人均年茶叶消费量更高？",
+          "left": {
+            "title": "土耳其人均年饮茶量",
+            "sub": "郁金香杯里的国民饮品",
+            "metric": "约 3.16 千克/人",
+            "art": {
+              "bg1": "#991B1B",
+              "bg2": "#EF4444",
+              "icon": "🌷",
+              "motif": "waves"
+            }
+          },
+          "right": {
+            "title": "英国人均年饮茶量",
+            "sub": "下午茶文化代表",
+            "metric": "约 1.94 千克/人",
+            "art": {
+              "bg1": "#1E40AF",
+              "bg2": "#3B82F6",
+              "icon": "☕",
+              "motif": "stars"
+            }
+          },
+          "winner": "left",
+          "explain": "出乎很多人意料，全球人均喝茶最多的国家并非中国或英国，而是土耳其（人均年消费超 3 千克），英国位列其后。"
+        }
+      ],
+      "fact": {
+        "title": "土耳其的郁金香茶杯",
+        "body": "在土耳其，人们习惯用双层茶壶（Çaydanlık）煮出浓红茶，再倒入细腰透明的郁金香形玻璃杯中，全天随时畅饮。"
+      }
+    },
+    {
+      "id": "tea-civilization-4-links",
+      "type": "links",
+      "title": "茶艺密码九宫格",
+      "prompt": "将 9 个与茶相关的词汇分成 3 组，每组 3 个",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "乌龙茶（青茶）名品",
+          "color": "#16A34A",
+          "items": [
+            "安溪铁观音",
+            "武夷大红袍",
+            "凤凰单丛"
+          ]
+        },
+        {
+          "title": "中国古代饮茶方式",
+          "color": "#D97706",
+          "items": [
+            "唐代煎茶",
+            "宋代点茶",
+            "明清泡茶"
+          ]
+        },
+        {
+          "title": "世界特色茶饮文化",
+          "color": "#7C3AED",
+          "items": [
+            "日本抹茶道",
+            "印度玛萨拉茶",
+            "摩洛哥薄荷茶"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "宋代点茶与现代拉花",
+        "body": "宋人喝茶并非直接冲泡茶叶，而是将茶饼研成细末，用茶筅快速击拂出绵密洁白的泡沫，甚至在茶汤表面「茶百戏」作画，堪称千年前的咖啡拉花。"
+      }
+    },
+    {
+      "id": "tea-civilization-5-hindsight",
+      "type": "hindsight",
+      "title": "倾倒入海的 342 箱中国茶",
+      "prompt": "根据线索，判断这一历史转折发生的年份与地区",
+      "sceneArt": {
+        "bg1": "#14532D",
+        "bg2": "#0D9488",
+        "icon": "⛵",
+        "motif": "waves",
+        "imageUrl": "images/tea-civilization/hindsight.jpg"
+      },
+      "sceneCaption": "冬夜港口边，342 箱来自中国的茶叶被倾倒入海，改写了大西洋两岸的历史",
+      "clues": [
+        "数十名抗议者借着夜色登上停泊在港口的三艘商船，砸开木箱，将 342 箱中国茶叶全部倾倒入海。",
+        "事件起因是英国议会颁布《茶叶法案》，赋予东印度公司茶叶贸易垄断权并维持征税，引发「无代表不纳税」的抗议。",
+        "这场围绕一片树叶的冲突直接激化了殖民地与宗主国的矛盾，成为美国独立战争的重要导火索。"
+      ],
+      "yearRange": {
+        "min": 1700,
+        "max": 1850,
+        "step": 1,
+        "answer": 1773
+      },
+      "regions": [
+        {
+          "id": "asia",
+          "label": "亚洲",
+          "icon": "🏯"
+        },
+        {
+          "id": "europe",
+          "label": "欧洲",
+          "icon": "🏰"
+        },
+        {
+          "id": "north-america",
+          "label": "北美",
+          "icon": "🗽"
+        },
+        {
+          "id": "africa",
+          "label": "非洲",
+          "icon": "🌍"
+        }
+      ],
+      "answerRegion": "north-america",
+      "fact": {
+        "title": "改变咖啡与茶命运的一夜",
+        "body": "1773 年波士顿倾茶事件后，喝茶在北美一度被视为效忠英国的象征，反而推动咖啡取代茶叶成为美国人的日常首选饮品。"
+      }
+    }
+  ],
+  "imageUrl": "images/tea-civilization/cover.jpg"
+}

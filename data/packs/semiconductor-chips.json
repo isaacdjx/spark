@@ -1,0 +1,335 @@
+{
+  "id": "semiconductor-chips",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "前沿科技",
+  "categoryIcon": "💾",
+  "color": "var(--blue)",
+  "heroBg": "linear-gradient(135deg, #BFDBFE 0%, #99F6E4 100%)",
+  "title": "一粒沙如何变成3纳米芯片",
+  "subtitle": "从高纯度石英砂到极紫外光刻机，拆解人类最精密的微观制造奇迹。",
+  "art": {
+    "bg1": "#2563EB",
+    "bg2": "#0D9488",
+    "icon": "💾",
+    "motif": "dots",
+    "imageUrl": "images/semiconductor-chips/cover.jpg"
+  },
+  "puzzles": [
+    {
+      "id": "semiconductor-chips-1-tot",
+      "type": "thisOrThat",
+      "title": "前道还是后道？",
+      "prompt": "判断这些芯片制造工序属于前道晶圆制造还是后道封装测试",
+      "buckets": [
+        {
+          "id": "frontend",
+          "title": "前道晶圆制造",
+          "sub": "光刻·刻蚀·薄膜沉积",
+          "icon": "🔬",
+          "color": "var(--blue)"
+        },
+        {
+          "id": "backend",
+          "title": "后道封装测试",
+          "sub": "切割·键合·良率筛查",
+          "icon": "📦",
+          "color": "var(--teal)"
+        }
+      ],
+      "items": [
+        {
+          "title": "EUV极紫外光刻",
+          "clue": "利用13.5纳米波长极紫外光，将纳米级电路图案精准投影到光刻胶上。",
+          "answer": "frontend",
+          "explain": "光刻是前道晶圆制造最核心的工艺，直接决定芯片晶体管的微缩能力。",
+          "art": {
+            "bg1": "#2563EB",
+            "bg2": "#1D4ED8",
+            "icon": "🔦",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "晶圆切割（Dicing）",
+          "clue": "用金刚石刀片或激光把整片圆形硅晶圆切分成数百颗独立的裸芯片。",
+          "answer": "backend",
+          "explain": "晶圆完成电路制造后转入后道工序，第一步便是切割分离为单颗裸片（Die）。",
+          "art": {
+            "bg1": "#0D9488",
+            "bg2": "#0F766E",
+            "icon": "✂️",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "离子注入（掺杂）",
+          "clue": "将硼、磷等杂质离子加速打入硅晶格，精准改变局部导电类型与浓度。",
+          "answer": "frontend",
+          "explain": "离子注入属于前道工艺，用来在硅片内构筑晶体管的源极、漏极与导电沟道。",
+          "art": {
+            "bg1": "#3B82F6",
+            "bg2": "#1E40AF",
+            "icon": "⚡",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "倒装芯片封装",
+          "clue": "将裸芯片翻转并通过微凸点焊接到基板上，提供保护壳、散热与电气引脚。",
+          "answer": "backend",
+          "explain": "封装与最终测试属于后道工艺，让脆弱的硅片能够稳定焊接并运行在电子设备中。",
+          "art": {
+            "bg1": "#14B8A6",
+            "bg2": "#115E59",
+            "icon": "📦",
+            "motif": "dots"
+          }
+        }
+      ],
+      "fact": {
+        "title": "电子级多晶硅的“11个9”纯度",
+        "body": "普通石英砂经还原与精馏提纯为芯片级单晶硅后，纯度需达到99.999999999%（11N），即每1000亿个硅原子里杂质原子不超过1个。"
+      }
+    },
+    {
+      "id": "semiconductor-chips-2-chrono",
+      "type": "chrono",
+      "title": "芯片进化时间轴",
+      "prompt": "按时间先后排列半导体史上的五个里程碑",
+      "anchorIds": [
+        "e1",
+        "e5"
+      ],
+      "events": [
+        {
+          "id": "e1",
+          "year": 1947,
+          "approx": false,
+          "title": "贝尔实验室发明首枚点接触晶体管",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#1E3A8A",
+            "bg2": "#2563EB",
+            "icon": "⚡",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e2",
+          "year": 1958,
+          "approx": false,
+          "title": "杰克·基尔比演示首块集成电路",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#0D9488",
+            "bg2": "#115E59",
+            "icon": "🔌",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e3",
+          "year": 1965,
+          "approx": false,
+          "title": "戈登·摩尔提出“摩尔定律”预测",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#3B82F6",
+            "bg2": "#1D4ED8",
+            "icon": "📈",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "e4",
+          "year": 1971,
+          "approx": false,
+          "title": "英特尔发布首款商用微处理器4004",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#0284C7",
+            "bg2": "#0369A1",
+            "icon": "💾",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e5",
+          "year": 2022,
+          "approx": false,
+          "title": "3纳米先进制程芯片迈入大规模量产",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#2563EB",
+            "bg2": "#0D9488",
+            "icon": "🚀",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "从2300个到千亿个晶体管",
+        "body": "1971年的英特尔4004采用10微米工艺，仅含约2300个晶体管；半个世纪后，3纳米级旗舰芯片已能在指甲盖大小的面积上集成上千亿个晶体管。"
+      }
+    },
+    {
+      "id": "semiconductor-chips-3-knockout",
+      "type": "knockout",
+      "title": "微观尺度大对决",
+      "prompt": "两轮二选一，选出更符合题目条件的芯片关键参数",
+      "rounds": [
+        {
+          "question": "哪一项的物理尺度更小？",
+          "left": {
+            "title": "EUV极紫外光波长",
+            "sub": "先进光刻机光源",
+            "metric": "13.5 纳米",
+            "art": {
+              "bg1": "#2563EB",
+              "bg2": "#4F46E5",
+              "icon": "🔦",
+              "motif": "waves"
+            }
+          },
+          "right": {
+            "title": "人类头发丝平均直径",
+            "sub": "常见微米级参照物",
+            "metric": "约 70,000 纳米",
+            "art": {
+              "bg1": "#64748B",
+              "bg2": "#334155",
+              "icon": "🧬",
+              "motif": "waves"
+            }
+          },
+          "winner": "left",
+          "explain": "EUV光刻机使用的13.5纳米极紫外光，波长比一根约70微米粗的头发丝细5000多倍。"
+        },
+        {
+          "question": "哪种主流硅晶圆的单片直径更大？",
+          "left": {
+            "title": "8英寸晶圆",
+            "sub": "成熟制程常用尺寸",
+            "metric": "200 毫米",
+            "art": {
+              "bg1": "#60A5FA",
+              "bg2": "#2563EB",
+              "icon": "⚪",
+              "motif": "dots"
+            }
+          },
+          "right": {
+            "title": "12英寸晶圆",
+            "sub": "先进制程主流尺寸",
+            "metric": "300 毫米",
+            "art": {
+              "bg1": "#0284C7",
+              "bg2": "#0D9488",
+              "icon": "💿",
+              "motif": "dots"
+            }
+          },
+          "winner": "right",
+          "explain": "300毫米（12英寸）晶圆的可用面积是200毫米（8英寸）晶圆的2.25倍，能显著降低单颗芯片成本。"
+        }
+      ],
+      "fact": {
+        "title": "“3纳米”并非实际物理线宽",
+        "body": "早期制程数字对应晶体管栅极长度，但进入22纳米之后，“3纳米”已成为行业世代代号，芯片内部的实际金属间距和栅极宽度均大于3纳米。"
+      }
+    },
+    {
+      "id": "semiconductor-chips-4-links",
+      "type": "links",
+      "title": "芯片词云连连看",
+      "prompt": "将9个芯片核心术语分成3组，找出它们背后的共同主题",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "晶体管三维演进结构",
+          "color": "var(--blue)",
+          "items": [
+            "平面MOSFET",
+            "FinFET鳍式结构",
+            "GAA环绕栅极"
+          ]
+        },
+        {
+          "title": "芯片产业链核心环节",
+          "color": "var(--teal)",
+          "items": [
+            "EDA设计软件",
+            "晶圆代工",
+            "光刻机制造"
+          ]
+        },
+        {
+          "title": "主流芯片功能类别",
+          "color": "var(--purple)",
+          "items": [
+            "CPU中央处理器",
+            "GPU图形处理器",
+            "DRAM动态内存"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "每秒精准击中液态锡滴5万次",
+        "body": "EUV光刻机产生13.5纳米极紫外光的方式极其精密：高功率激光每秒轰击5万颗高速下落的微米级液态锡滴，瞬间气化成等离子体发光。"
+      }
+    },
+    {
+      "id": "semiconductor-chips-5-hindsight",
+      "type": "hindsight",
+      "title": "穿越回晶体管诞生现场",
+      "prompt": "根据线索判断这一改变世界的半导体发明发生在哪一年与何地",
+      "sceneArt": {
+        "bg1": "#1E3A8A",
+        "bg2": "#0284C7",
+        "icon": "⚡",
+        "motif": "dots"
+      },
+      "sceneCaption": "一块巴掌大小、由锗晶体与金箔弹簧触点搭成的简陋装置，正式撬开了信息时代的大门。",
+      "clues": [
+        "巴丁、布拉顿与肖克利团队用固态半导体材料取代了笨重易烧毁的玻璃真空管。",
+        "这项里程碑发明诞生于美国新泽西州默里山的贝尔实验室，后来赢得1956年诺贝尔物理学奖。",
+        "它正是今天所有智能手机、超级计算机与AI芯片最底层的微观开关鼻祖。"
+      ],
+      "yearRange": {
+        "min": 1920,
+        "max": 1980,
+        "step": 1,
+        "answer": 1947
+      },
+      "regions": [
+        {
+          "id": "us-nj",
+          "label": "美国新泽西州",
+          "icon": "🇺🇸"
+        },
+        {
+          "id": "nl-veldhoven",
+          "label": "荷兰费尔德霍芬",
+          "icon": "🇳🇱"
+        },
+        {
+          "id": "jp-tokyo",
+          "label": "日本东京",
+          "icon": "🇯🇵"
+        },
+        {
+          "id": "uk-cambridge",
+          "label": "英国剑桥",
+          "icon": "🇬🇧"
+        }
+      ],
+      "answerRegion": "us-nj",
+      "fact": {
+        "title": "Transistor（晶体管）名字的由来",
+        "body": "该词由“Transfer（传输）”与“Resistor（电阻）”拼接而成，由贝尔实验室工程师约翰·皮尔斯于1948年定名，概括了它调控电流传输的特性。"
+      },
+      "imageUrl": "images/semiconductor-chips/hindsight.jpg"
+    }
+  ]
+}

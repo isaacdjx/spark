@@ -1,0 +1,330 @@
+{
+  "id": "dna-double-helix",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "生命科学",
+  "categoryIcon": "🧬",
+  "color": "var(--green)",
+  "heroBg": "linear-gradient(135deg, #BBF7D0 0%, #86EFAC 100%)",
+  "title": "DNA双螺旋与生命的密码本",
+  "subtitle": "从四个碱基字母到人类基因组，破译演化写就的生命说明书",
+  "art": {
+    "bg1": "#15803D",
+    "bg2": "#22C55E",
+    "icon": "🧬",
+    "motif": "waves",
+    "imageUrl": "images/dna-double-helix/cover.jpg"
+  },
+  "puzzles": [
+    {
+      "id": "dna-double-helix-1-tot",
+      "type": "thisOrThat",
+      "title": "DNA vs RNA",
+      "prompt": "把下列分子特征归入对应的核酸阵营。",
+      "buckets": [
+        {
+          "id": "dna",
+          "title": "DNA（脱氧核糖核酸）",
+          "sub": "稳定储存遗传蓝图",
+          "icon": "🧬",
+          "color": "var(--green)"
+        },
+        {
+          "id": "rna",
+          "title": "RNA（核糖核酸）",
+          "sub": "传递指令与合成蛋白",
+          "icon": "📨",
+          "color": "var(--teal)"
+        }
+      ],
+      "items": [
+        {
+          "title": "含有胸腺嘧啶 (T)",
+          "clue": "与腺嘌呤A精准配对的标志性碱基",
+          "answer": "dna",
+          "explain": "DNA使用A、T、C、G四种碱基，其中胸腺嘧啶（T）在RNA中会被尿嘧啶（U）取代。",
+          "art": {
+            "bg1": "#15803D",
+            "bg2": "#22C55E",
+            "icon": "🔑",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "含有尿嘧啶 (U)",
+          "clue": "负责把基因信息从细胞核带往核糖体时常见",
+          "answer": "rna",
+          "explain": "RNA的四种碱基是A、U、C、G，尿嘧啶（U）是区分RNA与DNA的重要化学标志。",
+          "art": {
+            "bg1": "#0F766E",
+            "bg2": "#14B8A6",
+            "icon": "✉️",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "通常呈双链螺旋结构",
+          "clue": "像一条扭转的梯子，两条链互补缠绕",
+          "answer": "dna",
+          "explain": "双螺旋结构配合碱基互补配对，让DNA在细胞分裂时能高保真地完成自我复制。",
+          "art": {
+            "bg1": "#166534",
+            "bg2": "#4ADE80",
+            "icon": "🪜",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "title": "多为单链且寿命较短",
+          "clue": "比如信使mRNA，完成翻译任务后很快降解",
+          "answer": "rna",
+          "explain": "大多数RNA呈单链形态，结构灵活但化学稳定性不如DNA，适合作为临时信使与功能分子。",
+          "art": {
+            "bg1": "#115E59",
+            "bg2": "#2DD4BF",
+            "icon": "⏳",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "分子生物学的中心法则",
+        "body": "遗传信息通常由DNA转录为RNA，再由RNA翻译成蛋白质，这套精密流水线支撑起地球上几乎所有细胞生命。"
+      }
+    },
+    {
+      "id": "dna-double-helix-2-chrono",
+      "type": "chrono",
+      "title": "遗传学与基因技术时间轴",
+      "prompt": "按时间从早到晚排列生命密码破译史的5个关键节点。",
+      "anchorIds": [
+        "dna-e1",
+        "dna-e5"
+      ],
+      "events": [
+        {
+          "id": "dna-e1",
+          "year": 1866,
+          "title": "孟德尔发表豌豆遗传定律",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#14532D",
+            "bg2": "#16A34A",
+            "icon": "🌱",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "dna-e2",
+          "year": 1953,
+          "title": "DNA双螺旋结构论文发表",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#0F766E",
+            "bg2": "#14B8A6",
+            "icon": "🧬",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "dna-e3",
+          "year": 1983,
+          "title": "PCR聚合酶链式反应发明",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#1E3A8A",
+            "bg2": "#3B82F6",
+            "icon": "🧪",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "dna-e4",
+          "year": 2003,
+          "title": "人类基因组计划宣告完成",
+          "color": "var(--indigo)",
+          "art": {
+            "bg1": "#312E81",
+            "bg2": "#6366F1",
+            "icon": "📖",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "dna-e5",
+          "year": 2012,
+          "title": "CRISPR-Cas9基因编辑突破",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#15803D",
+            "bg2": "#22C55E",
+            "icon": "✂️",
+            "motif": "dots"
+          }
+        }
+      ],
+      "fact": {
+        "title": "照片51号的无名功臣",
+        "body": "1952年罗莎琳德·富兰克林与学生拍摄的X射线衍射“照片51号”，为次年DNA双螺旋结构的确立提供了决定性证据。"
+      }
+    },
+    {
+      "id": "dna-double-helix-3-knockout",
+      "type": "knockout",
+      "title": "基因组数据两两对决",
+      "prompt": "猜猜哪一方的数字更大！",
+      "rounds": [
+        {
+          "question": "哪种生物的单倍体基因组碱基对数量更多？",
+          "left": {
+            "title": "人类",
+            "sub": "真核哺乳动物",
+            "metric": "约30亿对碱基",
+            "art": {
+              "bg1": "#15803D",
+              "bg2": "#22C55E",
+              "icon": "🧑",
+              "motif": "waves"
+            }
+          },
+          "right": {
+            "title": "大肠杆菌",
+            "sub": "常见原核模式生物",
+            "metric": "约460万对碱基",
+            "art": {
+              "bg1": "#0F766E",
+              "bg2": "#14B8A6",
+              "icon": "🦠",
+              "motif": "dots"
+            }
+          },
+          "winner": "left",
+          "explain": "人类单倍体基因组约含30亿个碱基对，是大肠杆菌（约460万对）的600多倍。"
+        },
+        {
+          "question": "在人体单个正常体细胞中，哪项数字更大？",
+          "left": {
+            "title": "染色体总数",
+            "sub": "共23对染色体",
+            "metric": "46 条",
+            "art": {
+              "bg1": "#166534",
+              "bg2": "#16A34A",
+              "icon": "✖️",
+              "motif": "pyramids"
+            }
+          },
+          "right": {
+            "title": "编码蛋白质的基因数",
+            "sub": "人类基因组测序结果",
+            "metric": "约20,000 个",
+            "art": {
+              "bg1": "#047857",
+              "bg2": "#10B981",
+              "icon": "🧬",
+              "motif": "stars"
+            }
+          },
+          "winner": "right",
+          "explain": "人体体细胞有23对共46条染色体，而这些染色体上共分布着大约2万个编码蛋白质的基因。"
+        }
+      ],
+      "fact": {
+        "title": "基因组大小≠生物复杂度",
+        "body": "洋葱的基因组竟是人类的约5倍！因为许多生物的DNA中含有大量非编码重复序列，科学界将此现象称为“C值悖论”。"
+      }
+    },
+    {
+      "id": "dna-double-helix-4-links",
+      "type": "links",
+      "title": "基因词典：找出 3 组隐藏关联",
+      "prompt": "每次选中 3 个共享同一主题的分子生物学词汇。",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "DNA的碱基成员",
+          "color": "var(--green)",
+          "items": [
+            "腺嘌呤",
+            "胸腺嘧啶",
+            "胞嘧啶"
+          ]
+        },
+        {
+          "title": "遗传信息传递过程",
+          "color": "var(--teal)",
+          "items": [
+            "DNA复制",
+            "基因转录",
+            "蛋白翻译"
+          ]
+        },
+        {
+          "title": "现代基因技术工具",
+          "color": "var(--blue)",
+          "items": [
+            "基因测序",
+            "基因编辑",
+            "聚合酶链式反应"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "A配T、C配G的铁律",
+        "body": "在DNA双链中，腺嘌呤（A）总是与胸腺嘧啶（T）配对，胞嘧啶（C）总是与鸟嘌呤（G）配对，知道一条链就能推算出另一条。"
+      }
+    },
+    {
+      "id": "dna-double-helix-5-hindsight",
+      "type": "hindsight",
+      "title": "时空侦探：老鹰酒吧里的世纪宣言",
+      "prompt": "猜猜DNA双螺旋结构在《自然》杂志公布的年份与城市！",
+      "sceneArt": {
+        "bg1": "#166534",
+        "bg2": "#16A34A",
+        "icon": "🔬",
+        "motif": "dots",
+        "imageUrl": "images/dna-double-helix/hindsight.jpg"
+      },
+      "sceneCaption": "一页多长的《自然》论文，揭开了生命代代相传的分子奥秘",
+      "clues": [
+        "两位年轻科学家在剑桥大学卡文迪许实验室用金属板和铁丝搭出了双螺旋模型",
+        "他们随后走进附近的“老鹰酒吧”，向众人宣布“我们发现了生命的秘密”",
+        "这篇发表于《自然》杂志的论文仅有约900字，却开启了分子生物学时代"
+      ],
+      "yearRange": {
+        "min": 1930,
+        "max": 1980,
+        "step": 1,
+        "answer": 1953
+      },
+      "regions": [
+        {
+          "id": "cambridge",
+          "label": "英国剑桥",
+          "icon": "🏰"
+        },
+        {
+          "id": "boston",
+          "label": "美国波士顿",
+          "icon": "🗽"
+        },
+        {
+          "id": "tokyo",
+          "label": "日本东京",
+          "icon": "🗼"
+        },
+        {
+          "id": "berlin",
+          "label": "德国柏林",
+          "icon": "🏛️"
+        }
+      ],
+      "answerRegion": "cambridge",
+      "fact": {
+        "title": "跨学科的世纪发现",
+        "body": "1962年，沃森、克里克与威尔金斯共同获得诺贝尔生理学或医学奖，而遗憾的是富兰克林已在1958年病逝。"
+      }
+    }
+  ]
+}

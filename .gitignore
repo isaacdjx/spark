@@ -1,9 +1,7 @@
-# 默认忽略所有应用代码与本地文件，仅向 GitHub 同步题库与配图
+# 默认忽略所有应用代码、APK 与本地图片（图片统一托管在 Cloudflare R2）
+# 仅向 GitHub 同步轻量题库 JSON
 *
 !data/
 !data/catalog.json
 !data/packs/
 !data/packs/*.json
-!data/images/
-!data/images/*/
-!data/images/*/*

@@ -1,0 +1,330 @@
+{
+  "id": "impressionism-light",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "艺术建筑",
+  "categoryIcon": "🎨",
+  "color": "var(--red)",
+  "heroBg": "linear-gradient(135deg, #FECACA 0%, #FDBA74 100%)",
+  "title": "印象派：捕捉转瞬即逝的光影",
+  "subtitle": "走出画室拥抱户外阳光，看叛逆画家如何重塑西方绘画史",
+  "art": {
+    "bg1": "#B91C1C",
+    "bg2": "#F97316",
+    "icon": "🎨",
+    "motif": "waves",
+    "imageUrl": "images/impressionism-light/cover.jpg"
+  },
+  "puzzles": [
+    {
+      "id": "impressionism-light-1-tot",
+      "type": "thisOrThat",
+      "title": "画派辨真伪",
+      "prompt": "判断下列绘画特点属于印象派还是传统学院派",
+      "buckets": [
+        {
+          "id": "impressionism",
+          "title": "印象派画作",
+          "sub": "户外写生、破碎笔触与瞬时光影",
+          "icon": "☀️",
+          "color": "var(--red)"
+        },
+        {
+          "id": "academic",
+          "title": "传统学院派",
+          "sub": "画室精描、平滑笔法与历史神话",
+          "icon": "🏛️",
+          "color": "var(--amber)"
+        }
+      ],
+      "items": [
+        {
+          "title": "画布上直接并置纯色短笔触",
+          "clue": "远看色彩在人眼中自然混合，光感闪烁",
+          "answer": "impressionism",
+          "explain": "印象派画家摒弃在调色盘上反复混出灰暗色调的做法，用并置色点让观众视觉自动混合色彩。",
+          "art": {
+            "bg1": "#C2410C",
+            "bg2": "#FB923C",
+            "icon": "🖌️",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "追求如镜面般光滑无痕的画面",
+          "clue": "严格遵循素描轮廓与层层罩染技法",
+          "answer": "academic",
+          "explain": "19世纪法国学院派看重细腻的线条、光洁的肌理和严谨构图，认为可见笔触是“未完成”的草稿。",
+          "art": {
+            "bg1": "#92400E",
+            "bg2": "#D97706",
+            "icon": "🖼️",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "title": "不同时段反复画同一座干草堆",
+          "clue": "记录清晨、正午与黄昏截然不同的色彩",
+          "answer": "impressionism",
+          "explain": "莫奈曾围绕干草堆、鲁昂大教堂创作系列画作，只为捕捉光线和大气随时间流逝的微妙变化。",
+          "art": {
+            "bg1": "#B91C1C",
+            "bg2": "#F97316",
+            "icon": "🌾",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "偏爱古希腊神话与宏大历史题材",
+          "clue": "人物姿态庄严典雅，多在室内靠模特完成",
+          "answer": "academic",
+          "explain": "官方沙龙将历史画与神话画奉为最高等级，而印象派则转向咖啡馆、火车站与郊游等现代日常生活。",
+          "art": {
+            "bg1": "#78350F",
+            "bg2": "#B45309",
+            "icon": "🏺",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "锡管颜料解放了画家",
+        "body": "1841年可挤压金属锡管颜料的发明，让画家不必再困于画室现磨颜料，真正实现了拎起画箱去户外写生。"
+      }
+    },
+    {
+      "id": "impressionism-light-2-chrono",
+      "type": "chrono",
+      "title": "光影革命时间轴",
+      "prompt": "按时间先后排列印象派发展史上的五个关键节点",
+      "anchorIds": [
+        "imp-e1",
+        "imp-e5"
+      ],
+      "events": [
+        {
+          "id": "imp-e1",
+          "year": 1863,
+          "title": "马奈《草地上的午餐》引发沙龙震动",
+          "color": "var(--amber)",
+          "art": {
+            "bg1": "#92400E",
+            "bg2": "#F59E0B",
+            "icon": "🧺",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "imp-e2",
+          "year": 1872,
+          "title": "莫奈绘成《印象·日出》",
+          "color": "var(--red)",
+          "art": {
+            "bg1": "#B91C1C",
+            "bg2": "#F97316",
+            "icon": "🌅",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "imp-e3",
+          "year": 1874,
+          "title": "首届印象派画展在巴黎举办",
+          "color": "var(--red)",
+          "art": {
+            "bg1": "#991B1B",
+            "bg2": "#EF4444",
+            "icon": "🖼️",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "imp-e4",
+          "year": 1886,
+          "title": "第八届即最后一届印象派画展落幕",
+          "color": "var(--purple)",
+          "art": {
+            "bg1": "#6B21A8",
+            "bg2": "#A855F7",
+            "icon": "🎭",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "imp-e5",
+          "year": 1899,
+          "title": "莫奈开启吉维尼《睡莲》系列创作",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#0F766E",
+            "bg2": "#2DD4BF",
+            "icon": "🪷",
+            "motif": "waves"
+          }
+        }
+      ],
+      "fact": {
+        "title": "原本是个讽刺的绰号",
+        "body": "1874年首展后，评论家路易·勒鲁瓦借莫奈的《印象·日出》嘲讽他们只画出了模糊“印象”，没想到画家们干脆接下了这个名字。"
+      }
+    },
+    {
+      "id": "impressionism-light-3-knockout",
+      "type": "knockout",
+      "title": "印象派数字对决",
+      "prompt": "两轮二选一，选出数值更大的一项",
+      "rounds": [
+        {
+          "question": "哪位印象派大师的寿命更长？",
+          "left": {
+            "title": "克劳德·莫奈",
+            "sub": "1840年—1926年",
+            "metric": "86 岁",
+            "art": {
+              "bg1": "#B91C1C",
+              "bg2": "#F97316",
+              "icon": "🪷",
+              "motif": "waves"
+            }
+          },
+          "right": {
+            "title": "奥古斯特·雷诺阿",
+            "sub": "1841年—1919年",
+            "metric": "78 岁",
+            "art": {
+              "bg1": "#9A3412",
+              "bg2": "#FB923C",
+              "icon": "💃",
+              "motif": "dots"
+            }
+          },
+          "winner": "left",
+          "explain": "莫奈活到了86岁，晚年即便饱受白内障困扰仍在吉维尼花园创作巨幅《睡莲》；雷诺阿则于78岁辞世。"
+        },
+        {
+          "question": "以下哪项关于印象派的数字更大？",
+          "left": {
+            "title": "印象派团体官方联展次数",
+            "sub": "1874年至1886年间举办",
+            "metric": "8 届",
+            "art": {
+              "bg1": "#991B1B",
+              "bg2": "#EF4444",
+              "icon": "🏛️",
+              "motif": "pyramids"
+            }
+          },
+          "right": {
+            "title": "莫奈《鲁昂大教堂》系列画作",
+            "sub": "捕捉不同时刻光影下的教堂立面",
+            "metric": "30 余幅",
+            "art": {
+              "bg1": "#C2410C",
+              "bg2": "#F59E0B",
+              "icon": "⛪",
+              "motif": "stars"
+            }
+          },
+          "winner": "right",
+          "explain": "印象派画家在1874至1886年间共举办了8届联展，而莫奈仅围绕鲁昂大教堂立面就创作了30多幅系列油画。"
+        }
+      ],
+      "fact": {
+        "title": "阴影里也有蓝色和紫色",
+        "body": "印象派打破了“阴影只能用黑色和褐色画”的传统，他们敏锐地观察到户外阴影常映照着天空的蓝紫冷色调。"
+      }
+    },
+    {
+      "id": "impressionism-light-4-links",
+      "type": "links",
+      "title": "印象派关键词分组",
+      "prompt": "将这9个艺术词汇分成3组，每组3个相互关联的概念",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "印象派代表画家",
+          "color": "var(--red)",
+          "items": [
+            "莫奈",
+            "雷诺阿",
+            "德加"
+          ]
+        },
+        {
+          "title": "印象派经典名作",
+          "color": "var(--amber)",
+          "items": [
+            "印象·日出",
+            "煎饼磨坊的舞会",
+            "舞蹈课"
+          ]
+        },
+        {
+          "title": "印象派绘画特征",
+          "color": "var(--teal)",
+          "items": [
+            "户外写生",
+            "色彩并置",
+            "瞬时光影"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "德加其实不太爱去户外",
+        "body": "虽然埃德加·德加是印象派联展的核心组织者之一，但他偏爱室内剧场灯光下的芭蕾舞者，构图深受摄影与日本浮世绘影响。"
+      }
+    },
+    {
+      "id": "impressionism-light-5-hindsight",
+      "type": "hindsight",
+      "title": "时空定位：首展之夜",
+      "prompt": "根据线索，猜出这场改写艺术史的独立画展发生的年份与城市",
+      "sceneArt": {
+        "bg1": "#991B1B",
+        "bg2": "#EA580C",
+        "icon": "🌅",
+        "motif": "stars"
+      },
+      "sceneCaption": "一场借用摄影师工作室举办的独立画展，宣告现代艺术破壳而出",
+      "clues": [
+        "30位遭到官方沙龙冷落的年轻画家凑钱租下了著名摄影师纳达尔的旧工作室",
+        "莫奈、雷诺阿、毕沙罗、德加与塞尚等人的165件作品首次独立面向公众展出",
+        "画展上展出的《印象·日出》引来讽刺评论，却意外赋予了整个流派响亮的名字"
+      ],
+      "yearRange": {
+        "min": 1850,
+        "max": 1910,
+        "step": 1,
+        "answer": 1874
+      },
+      "regions": [
+        {
+          "id": "paris",
+          "label": "法国巴黎",
+          "icon": "🗼"
+        },
+        {
+          "id": "london",
+          "label": "英国伦敦",
+          "icon": "🎡"
+        },
+        {
+          "id": "florence",
+          "label": "意大利佛罗伦萨",
+          "icon": "🏛️"
+        },
+        {
+          "id": "amsterdam",
+          "label": "荷兰阿姆斯特丹",
+          "icon": "🌷"
+        }
+      ],
+      "answerRegion": "paris",
+      "fact": {
+        "title": "从群嘲到镇馆之宝",
+        "body": "1874年首展时不少观众边笑边看，画作几乎无人问津；如今奥赛博物馆与橘园美术馆里的印象派真迹已成为全球艺术迷的朝圣地。"
+      },
+      "imageUrl": "images/impressionism-light/hindsight.jpg"
+    }
+  ]
+}

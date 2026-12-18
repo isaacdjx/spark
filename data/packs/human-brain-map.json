@@ -1,0 +1,335 @@
+{
+  "id": "human-brain-map",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "生命科学",
+  "categoryIcon": "🧠",
+  "color": "var(--green)",
+  "heroBg": "linear-gradient(135deg, #BBF7D0 0%, #A7F3D0 100%)",
+  "title": "大脑地图：860亿神经元的交响",
+  "subtitle": "仅占体重2%却消耗20%能量，探索大脑如何编织记忆、情感与意识。",
+  "art": {
+    "bg1": "#10B981",
+    "bg2": "#059669",
+    "icon": "🧠",
+    "motif": "waves",
+    "imageUrl": "images/human-brain-map/cover.jpg"
+  },
+  "puzzles": [
+    {
+      "id": "human-brain-map-1-tot",
+      "type": "thisOrThat",
+      "title": "表层还是深层？",
+      "prompt": "判断这些大脑关键结构属于大脑皮层脑叶还是深层皮层下结构",
+      "buckets": [
+        {
+          "id": "cortex",
+          "title": "大脑皮层脑叶",
+          "sub": "高级认知·语言·视觉",
+          "icon": "🧩",
+          "color": "var(--green)"
+        },
+        {
+          "id": "subcortex",
+          "title": "深层皮层下结构",
+          "sub": "记忆编码·情绪·本能",
+          "icon": "⚡",
+          "color": "var(--teal)"
+        }
+      ],
+      "items": [
+        {
+          "title": "前额叶皮层",
+          "clue": "位于大脑最前端，掌管长远规划、工作记忆与冲动克制。",
+          "answer": "cortex",
+          "explain": "前额叶属于大脑额叶皮层，是人类理性决策与高级执行功能的核心区域。",
+          "art": {
+            "bg1": "#10B981",
+            "bg2": "#047857",
+            "icon": "🎯",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "海马体",
+          "clue": "深藏于颞叶内侧、外形酷似海马，负责将短期经历巩固为长期记忆。",
+          "answer": "subcortex",
+          "explain": "海马体属于深层边缘系统，受损后患者往往难以形成新的情景记忆。",
+          "art": {
+            "bg1": "#0D9488",
+            "bg2": "#115E59",
+            "icon": "🌊",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "枕叶",
+          "clue": "位于大脑后部，接收来自视网膜的神经信号并解析形状、颜色与运动。",
+          "answer": "cortex",
+          "explain": "枕叶是大脑皮层四大脑叶之一，初级视觉皮层就坐落于此。",
+          "art": {
+            "bg1": "#22C55E",
+            "bg2": "#15803D",
+            "icon": "👁️",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "杏仁核",
+          "clue": "一对杏仁状的深层核团，负责快速拉响恐惧、警觉与强烈情绪警报。",
+          "answer": "subcortex",
+          "explain": "杏仁核位于皮层下边缘系统，能在理性意识察觉威胁前率先触发“战或逃”反应。",
+          "art": {
+            "bg1": "#14B8A6",
+            "bg2": "#0F766E",
+            "icon": "🚨",
+            "motif": "dots"
+          }
+        }
+      ],
+      "fact": {
+        "title": "860亿神经元大多数在小脑",
+        "body": "神经科学家苏珊娜·赫库兰诺-霍泽尔测得成年人脑约有860亿个神经元，其中约690亿个竟密集分布在体积只占全脑10%的小脑里。"
+      }
+    },
+    {
+      "id": "human-brain-map-2-chrono",
+      "type": "chrono",
+      "title": "神经科学大事记",
+      "prompt": "按时间先后排列人类解码大脑奥秘的五个关键年份",
+      "anchorIds": [
+        "e1",
+        "e5"
+      ],
+      "events": [
+        {
+          "id": "e1",
+          "year": 1861,
+          "approx": false,
+          "title": "保罗·布罗卡发现大脑左额叶语言运动中枢",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#059669",
+            "bg2": "#065F46",
+            "icon": "🗣️",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "e2",
+          "year": 1906,
+          "approx": false,
+          "title": "卡哈尔因确立“神经元学说”获诺贝尔奖",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#0D9488",
+            "bg2": "#115E59",
+            "icon": "🔬",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e3",
+          "year": 1924,
+          "approx": false,
+          "title": "汉斯·伯格首次记录人类头皮脑电图（EEG）",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#10B981",
+            "bg2": "#047857",
+            "icon": "〰️",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "e4",
+          "year": 1990,
+          "approx": false,
+          "title": "小川诚二发现BOLD信号奠定fMRI基础",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#14B8A6",
+            "bg2": "#0F766E",
+            "icon": "🧲",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "e5",
+          "year": 2024,
+          "approx": false,
+          "title": "科学家发布首张成年果蝇全脑13.9万神经元图谱",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#22C55E",
+            "bg2": "#15803D",
+            "icon": "🗺️",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "大脑本身没有痛觉感受器",
+        "body": "尽管大脑负责处理全身所有疼痛信号，但脑组织本身缺乏痛觉神经末梢，因此部分开颅手术可在患者局部麻醉且保持清醒的状态下进行。"
+      }
+    },
+    {
+      "id": "human-brain-map-3-knockout",
+      "type": "knockout",
+      "title": "大脑极限指标战",
+      "prompt": "两轮二选一，选出数值更高的大脑生理与神经指标",
+      "rounds": [
+        {
+          "question": "哪一项在大脑中占用的生理比例更高？",
+          "left": {
+            "title": "大脑重量占成人体重比例",
+            "sub": "约1.3—1.4千克",
+            "metric": "约 2%",
+            "art": {
+              "bg1": "#6EE7B7",
+              "bg2": "#059669",
+              "icon": "⚖️",
+              "motif": "dots"
+            }
+          },
+          "right": {
+            "title": "大脑静息耗能占全身比例",
+            "sub": "约20瓦生物功率",
+            "metric": "约 20%",
+            "art": {
+              "bg1": "#10B981",
+              "bg2": "#047857",
+              "icon": "🔋",
+              "motif": "waves"
+            }
+          },
+          "winner": "right",
+          "explain": "成年人脑仅重约1.4千克（占体重约2%），却消耗了全身约20%的氧气和葡萄糖，是名副其实的高能耗器官。"
+        },
+        {
+          "question": "哪种神经纤维的电信号传导速度更快？",
+          "left": {
+            "title": "有髓鞘粗神经纤维",
+            "sub": "跳跃式传导",
+            "metric": "可达 120 米/秒",
+            "art": {
+              "bg1": "#0D9488",
+              "bg2": "#065F46",
+              "icon": "⚡",
+              "motif": "waves"
+            }
+          },
+          "right": {
+            "title": "无髓鞘细痛觉纤维",
+            "sub": "连续式传导",
+            "metric": "约 0.5—2 米/秒",
+            "art": {
+              "bg1": "#34D399",
+              "bg2": "#059669",
+              "icon": "🐌",
+              "motif": "waves"
+            }
+          },
+          "winner": "left",
+          "explain": "髓鞘如同绝缘层包裹轴突，使动作电位在郎飞结间“跳跃”传递，速度比无髓纤维快数十倍。"
+        }
+      ],
+      "fact": {
+        "title": "“人脑只开发了10%”是常见误区",
+        "body": "现代脑成像证明，无论思考还是睡眠，大脑绝大部分区域都在轮流活跃协作；自然选择不会保留一个耗能20%却90%闲置的器官。"
+      }
+    },
+    {
+      "id": "human-brain-map-4-links",
+      "type": "links",
+      "title": "脑科学概念归类",
+      "prompt": "将9个大脑相关词汇分成3组，揭开每组共同的科学分类",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "关键神经递质",
+          "color": "var(--green)",
+          "items": [
+            "多巴胺",
+            "血清素",
+            "乙酰胆碱"
+          ]
+        },
+        {
+          "title": "大脑皮层四大脑叶",
+          "color": "var(--teal)",
+          "items": [
+            "额叶",
+            "顶叶",
+            "颞叶"
+          ]
+        },
+        {
+          "title": "脑成像与监测技术",
+          "color": "var(--blue)",
+          "items": [
+            "脑电图EEG",
+            "功能磁共振fMRI",
+            "正电子发射断层PET"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "睡眠是大脑的夜间“大扫除”",
+        "body": "深度睡眠期间，脑细胞间隙会微微扩张，脑脊液通过“类淋巴系统”加速冲走清醒时积累的β-淀粉样蛋白等代谢废物。"
+      }
+    },
+    {
+      "id": "human-brain-map-5-hindsight",
+      "type": "hindsight",
+      "title": "医学史上的奇迹生还",
+      "prompt": "根据线索判断这场改写脑科学认知的著名事故发生在哪一年与何地",
+      "sceneArt": {
+        "bg1": "#065F46",
+        "bg2": "#0D9488",
+        "icon": "🧠",
+        "motif": "waves",
+        "imageUrl": "images/human-brain-map/hindsight.jpg"
+      },
+      "sceneCaption": "一名铁路工头在爆破事故中被铁棒贯穿左前额叶却奇迹生还，彻底改写了人类对人格与脑区定位的认知。",
+      "clues": [
+        "一根长约1.1米的铁捣固棒从他左颊穿入、经颅顶飞出，他几分钟后竟能清醒行走并开口交谈。",
+        "伤愈后，原本沉稳可靠的他一度变得暴躁冲动，首次向医学界揭示了前额叶与性格、社交决策的关联。",
+        "事故发生在美国佛蒙特州卡文迪许的铁路工地，他的头骨与铁棒至今保存在哈佛医学院博物馆。"
+      ],
+      "yearRange": {
+        "min": 1800,
+        "max": 1920,
+        "step": 1,
+        "answer": 1848
+      },
+      "regions": [
+        {
+          "id": "us-vt",
+          "label": "美国佛蒙特州",
+          "icon": "🇺🇸"
+        },
+        {
+          "id": "fr-paris",
+          "label": "法国巴黎",
+          "icon": "🇫🇷"
+        },
+        {
+          "id": "de-jena",
+          "label": "德国耶拿",
+          "icon": "🇩🇪"
+        },
+        {
+          "id": "es-madrid",
+          "label": "西班牙马德里",
+          "icon": "🇪🇸"
+        }
+      ],
+      "answerRegion": "us-vt",
+      "fact": {
+        "title": "神经可塑性的早期见证",
+        "body": "后续史料考证发现，菲尼亚斯·盖奇后来在智利担任多年长途马车夫，重新恢复了较强的社交与工作能力，成为大脑可塑性代偿的早期经典案例。"
+      }
+    }
+  ]
+}

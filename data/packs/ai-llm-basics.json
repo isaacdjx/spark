@@ -1,0 +1,330 @@
+{
+  "id": "ai-llm-basics",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "前沿科技",
+  "categoryIcon": "⚡",
+  "color": "var(--teal)",
+  "heroBg": "linear-gradient(135deg, #99F6E4 0%, #5EEAD4 100%)",
+  "title": "大语言模型是如何思考的",
+  "subtitle": "拆解Transformer、词元与注意力机制，看懂AI的语言魔法",
+  "art": {
+    "bg1": "#0F766E",
+    "bg2": "#14B8A6",
+    "icon": "⚡",
+    "motif": "dots"
+  },
+  "puzzles": [
+    {
+      "id": "ai-llm-basics-1-tot",
+      "type": "thisOrThat",
+      "title": "预训练 vs 后训练对齐",
+      "prompt": "把大模型诞生的关键步骤分入对应的训练阶段。",
+      "buckets": [
+        {
+          "id": "pretrain",
+          "title": "预训练阶段",
+          "sub": "海量语料学语言规律",
+          "icon": "📚",
+          "color": "var(--teal)"
+        },
+        {
+          "id": "posttrain",
+          "title": "后训练与对齐",
+          "sub": "学会听懂指令与安全回答",
+          "icon": "🎯",
+          "color": "var(--indigo)"
+        }
+      ],
+      "items": [
+        {
+          "title": "预测下一个词元",
+          "clue": "阅读万亿级网页和书籍，反复练习文字接龙",
+          "answer": "pretrain",
+          "explain": "预训练的核心任务就是自回归预测下一个词元（Token），模型借此掌握语法、事实与推理规律。",
+          "art": {
+            "bg1": "#0F766E",
+            "bg2": "#2DD4BF",
+            "icon": "🔤",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "人类反馈强化学习 (RLHF)",
+          "clue": "人类标注员给回答排序，教模型更礼貌、更有帮助",
+          "answer": "posttrain",
+          "explain": "RLHF属于后训练对齐阶段，通过奖励模型引导大语言模型输出更符合人类偏好的回答。",
+          "art": {
+            "bg1": "#3730A3",
+            "bg2": "#6366F1",
+            "icon": "👍",
+            "motif": "stars"
+          }
+        },
+        {
+          "title": "压缩海量世界知识",
+          "clue": "把历史、科学和代码规律浓缩进数十亿参数里",
+          "answer": "pretrain",
+          "explain": "模型绝大多数的语言能力和背景知识都是在预训练阶段从海量无标注文本中学到的。",
+          "art": {
+            "bg1": "#115E59",
+            "bg2": "#14B8A6",
+            "icon": "🌐",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "监督指令微调 (SFT)",
+          "clue": "用精选问答对示范，让模型从续写变成对话助手",
+          "answer": "posttrain",
+          "explain": "监督微调（SFT）在预训练完成后进行，教会模型遵循人类指令并按对话格式作答。",
+          "art": {
+            "bg1": "#4338CA",
+            "bg2": "#818CF8",
+            "icon": "💬",
+            "motif": "pyramids"
+          }
+        }
+      ],
+      "fact": {
+        "title": "大模型的“文字接龙”本质",
+        "body": "无论回答多么像人类思考，大语言模型在底层都是通过计算概率分布，逐个生成最可能的下一个词元（Token）。"
+      }
+    },
+    {
+      "id": "ai-llm-basics-2-chrono",
+      "type": "chrono",
+      "title": "大语言模型演进时间轴",
+      "prompt": "把人工智能语言理解史上的关键节点按时间从早到晚排好。",
+      "anchorIds": [
+        "ai-e1",
+        "ai-e5"
+      ],
+      "events": [
+        {
+          "id": "ai-e1",
+          "year": 1950,
+          "title": "图灵提出“图灵测试”",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#134E4A",
+            "bg2": "#0F766E",
+            "icon": "🤖",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "ai-e2",
+          "year": 1997,
+          "title": "LSTM长短期记忆网络问世",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#1E3A8A",
+            "bg2": "#3B82F6",
+            "icon": "🔗",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "ai-e3",
+          "year": 2013,
+          "title": "Word2Vec将词语化为向量",
+          "color": "var(--indigo)",
+          "art": {
+            "bg1": "#312E81",
+            "bg2": "#6366F1",
+            "icon": "🧭",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "ai-e4",
+          "year": 2017,
+          "title": "Transformer架构论文发表",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#0F766E",
+            "bg2": "#14B8A6",
+            "icon": "⚡",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "ai-e5",
+          "year": 2022,
+          "title": "ChatGPT引爆生成式AI浪潮",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#065F46",
+            "bg2": "#10B981",
+            "icon": "🚀",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "Attention Is All You Need",
+        "body": "2017年Google团队发表的这篇论文彻底抛弃了循环神经网络，用自注意力机制让并行训练超大语言模型成为可能。"
+      }
+    },
+    {
+      "id": "ai-llm-basics-3-knockout",
+      "type": "knockout",
+      "title": "大模型规模两两对决",
+      "prompt": "猜猜哪一方的数值更大！",
+      "rounds": [
+        {
+          "question": "哪款里程碑模型的参数量更大？",
+          "left": {
+            "title": "GPT-2",
+            "sub": "2019年OpenAI发布",
+            "metric": "15亿参数",
+            "art": {
+              "bg1": "#115E59",
+              "bg2": "#0D9488",
+              "icon": "🧩",
+              "motif": "dots"
+            }
+          },
+          "right": {
+            "title": "GPT-3",
+            "sub": "2020年OpenAI发布",
+            "metric": "1750亿参数",
+            "art": {
+              "bg1": "#0F766E",
+              "bg2": "#14B8A6",
+              "icon": "🧠",
+              "motif": "stars"
+            }
+          },
+          "winner": "right",
+          "explain": "GPT-3的参数量达到1750亿，是GPT-2最大版本（15亿）的100倍以上，展现出惊人的少样本学习能力。"
+        },
+        {
+          "question": "哪款模型的单次上下文窗口更长？",
+          "left": {
+            "title": "原始BERT模型",
+            "sub": "2018年Google发布",
+            "metric": "512 词元",
+            "art": {
+              "bg1": "#1E40AF",
+              "bg2": "#3B82F6",
+              "icon": "📄",
+              "motif": "waves"
+            }
+          },
+          "right": {
+            "title": "GPT-4 Turbo",
+            "sub": "2023年OpenAI发布",
+            "metric": "128,000 词元",
+            "art": {
+              "bg1": "#047857",
+              "bg2": "#10B981",
+              "icon": "📚",
+              "motif": "pyramids"
+            }
+          },
+          "winner": "right",
+          "explain": "原始BERT最多一次处理512个词元，而2023年的GPT-4 Turbo将上下文窗口扩展至128K词元，相当于一本中长篇小说。"
+        }
+      ],
+      "fact": {
+        "title": "缩放定律的魔力",
+        "body": "研究发现，当模型参数量、训练数据量和算力同步扩大时，大语言模型的性能往往呈现出可预测的持续提升。"
+      }
+    },
+    {
+      "id": "ai-llm-basics-4-links",
+      "type": "links",
+      "title": "大模型词典：找出 3 组隐藏关联",
+      "prompt": "每次选中 3 个共享同一主题的AI核心术语。",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "Transformer核心组件",
+          "color": "var(--teal)",
+          "items": [
+            "自注意力机制",
+            "位置编码",
+            "前馈神经网络"
+          ]
+        },
+        {
+          "title": "文本切分与采样参数",
+          "color": "var(--blue)",
+          "items": [
+            "词元化",
+            "温度系数",
+            "上下文窗口"
+          ]
+        },
+        {
+          "title": "常见局限与增强手段",
+          "color": "var(--indigo)",
+          "items": [
+            "模型幻觉",
+            "检索增强生成",
+            "思维链提示"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "温度系数控制“想象力”",
+        "body": "温度（Temperature）越低，模型越倾向于选择概率最高的词，回答更稳定；温度越高，选词越发散，更具创意但也更易出错。"
+      }
+    },
+    {
+      "id": "ai-llm-basics-5-hindsight",
+      "type": "hindsight",
+      "title": "时空侦探：改变AI历史的八人论文",
+      "prompt": "猜猜Transformer架构论文正式亮相的年份与大洲！",
+      "sceneArt": {
+        "bg1": "#115E59",
+        "bg2": "#0D9488",
+        "icon": "🧠",
+        "motif": "waves",
+        "imageUrl": "images/ai-llm-basics/hindsight.jpg"
+      },
+      "sceneCaption": "一篇仅有8位作者的论文，彻底改写了人工智能的底层架构",
+      "clues": [
+        "8位来自Google的研究人员合作发表了题为《Attention Is All You Need》的论文",
+        "论文提出完全基于自注意力机制的新架构，不再依赖传统的循环或卷积网络",
+        "这篇论文在加州长滩举行的神经信息处理系统大会（NeurIPS）上正式亮相"
+      ],
+      "yearRange": {
+        "min": 2005,
+        "max": 2025,
+        "step": 1,
+        "answer": 2017
+      },
+      "regions": [
+        {
+          "id": "na",
+          "label": "北美洲",
+          "icon": "🌎"
+        },
+        {
+          "id": "eu",
+          "label": "欧洲",
+          "icon": "🏰"
+        },
+        {
+          "id": "as",
+          "label": "亚洲",
+          "icon": "🏯"
+        },
+        {
+          "id": "oc",
+          "label": "大洋洲",
+          "icon": "🦘"
+        }
+      ],
+      "answerRegion": "na",
+      "fact": {
+        "title": "GPT里的T就是它",
+        "body": "如今几乎所有主流大模型都建立在2017年这篇论文的基础上，就连GPT全称中的最后一个字母T，代表的正是Transformer。"
+      }
+    }
+  ],
+  "imageUrl": "images/ai-llm-basics/cover.jpg"
+}

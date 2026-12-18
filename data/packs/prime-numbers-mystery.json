@@ -1,0 +1,332 @@
+{
+  "id": "prime-numbers-mystery",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "数理逻辑",
+  "categoryIcon": "📐",
+  "color": "var(--purple)",
+  "heroBg": "linear-gradient(135deg, #DDD6FE 0%, #C4B5FD 100%)",
+  "title": "质数：数学世界里的原子",
+  "subtitle": "从欧几里得到现代密码学，探索不可分割的数字奥秘",
+  "art": {
+    "bg1": "#5B21B6",
+    "bg2": "#8B5CF6",
+    "icon": "🔢",
+    "motif": "dots"
+  },
+  "puzzles": [
+    {
+      "id": "prime-numbers-mystery-1-tot",
+      "type": "thisOrThat",
+      "title": "质数还是合数？",
+      "prompt": "将下面这些容易看走眼的数字分进正确的阵营",
+      "buckets": [
+        {
+          "id": "prime",
+          "title": "质数",
+          "sub": "只能被 1 和自身整除",
+          "icon": "💎",
+          "color": "#7C3AED"
+        },
+        {
+          "id": "composite",
+          "title": "合数",
+          "sub": "可分解为更小的质因数",
+          "icon": "🧱",
+          "color": "#2563EB"
+        }
+      ],
+      "items": [
+        {
+          "title": "57",
+          "clue": "常被戏称为「格罗滕迪克质数」，乍一看很像质数",
+          "answer": "composite",
+          "explain": "57 = 3 × 19，其实是个合数！数学大师格罗滕迪克曾在讲座中随口举 57 当质数例子，成了数学界著名笑谈。",
+          "art": {
+            "bg1": "#1D4ED8",
+            "bg2": "#3B82F6",
+            "icon": "🎭",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "2",
+          "clue": "唯一的偶数成员，常让人误以为偶数都不是质数",
+          "answer": "prime",
+          "explain": "2 是最小的质数，也是所有质数中唯一的偶数；其他大于 2 的偶数都能被 2 整除。",
+          "art": {
+            "bg1": "#6D28D9",
+            "bg2": "#8B5CF6",
+            "icon": "✨",
+            "motif": "stars"
+          }
+        },
+        {
+          "title": "91",
+          "clue": "百以内最容易被误认为质数的两位数之一",
+          "answer": "composite",
+          "explain": "91 = 7 × 13，它不是质数。因为 7 和 13 的倍数不太容易一眼看出，很多人会看走眼。",
+          "art": {
+            "bg1": "#0369A1",
+            "bg2": "#0EA5E9",
+            "icon": "🔍",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "title": "97",
+          "clue": "100 以内最后一位登场的质数候选者",
+          "answer": "prime",
+          "explain": "97 无法被 2、3、5、7 整除（√97 < 10），是 100 以内最大的质数。",
+          "art": {
+            "bg1": "#7C3AED",
+            "bg2": "#A78BFA",
+            "icon": "👑",
+            "motif": "waves"
+          }
+        }
+      ],
+      "fact": {
+        "title": "为什么 1 不是质数？",
+        "body": "按照算术基本定理，每个大于 1 的自然数都能唯一分解为质数的乘积。如果把 1 算作质数，6 就能写成 2×3、1×2×3、1×1×2×3……唯一分解就会失效。"
+      }
+    },
+    {
+      "id": "prime-numbers-mystery-2-chrono",
+      "type": "chrono",
+      "title": "质数探索大事记",
+      "prompt": "将质数研究史上的 5 个里程碑按时间先后排序",
+      "anchorIds": [
+        "e1",
+        "e5"
+      ],
+      "events": [
+        {
+          "id": "e1",
+          "year": -300,
+          "approx": true,
+          "title": "欧几里得在《几何原本》中证明质数有无穷多个",
+          "color": "#7C3AED",
+          "art": {
+            "bg1": "#4C1D95",
+            "bg2": "#7C3AED",
+            "icon": "📜",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "e2",
+          "year": -240,
+          "approx": true,
+          "title": "埃拉托斯特尼发明筛选质数的「埃氏筛法」",
+          "color": "#2563EB",
+          "art": {
+            "bg1": "#1E3A8A",
+            "bg2": "#3B82F6",
+            "icon": "🧮",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e3",
+          "year": 1742,
+          "title": "哥德巴赫在致欧拉的信中提出哥德巴赫猜想",
+          "color": "#DB2777",
+          "art": {
+            "bg1": "#831843",
+            "bg2": "#EC4899",
+            "icon": "✉️",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "e4",
+          "year": 1859,
+          "title": "黎曼发表论文提出著名的黎曼猜想",
+          "color": "#059669",
+          "art": {
+            "bg1": "#064E3B",
+            "bg2": "#10B981",
+            "icon": "📈",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "e5",
+          "year": 1977,
+          "title": "RSA 公钥加密算法诞生，质数守护互联网安全",
+          "color": "#D97706",
+          "art": {
+            "bg1": "#78350F",
+            "bg2": "#F59E0B",
+            "icon": "🔐",
+            "motif": "dots"
+          }
+        }
+      ],
+      "fact": {
+        "title": "从纯粹数学到数字锁钥",
+        "body": "英国数学家哈代曾断言数论「毫无实际用途」，但仅仅几十年后，大质数分解的困难性就成了 RSA 加密的基石，每天保护着全球网银与通信安全。"
+      }
+    },
+    {
+      "id": "prime-numbers-mystery-3-knockout",
+      "type": "knockout",
+      "title": "质数数字大比拼",
+      "prompt": "两轮对决，选出数值更大的一项",
+      "rounds": [
+        {
+          "question": "哪一个区间里的质数数量更多？",
+          "left": {
+            "title": "1 到 100 之间的质数",
+            "sub": "最密集的起点区间",
+            "metric": "25 个",
+            "art": {
+              "bg1": "#5B21B6",
+              "bg2": "#8B5CF6",
+              "icon": "📊",
+              "motif": "dots"
+            }
+          },
+          "right": {
+            "title": "101 到 200 之间的质数",
+            "sub": "进入三位数之后",
+            "metric": "21 个",
+            "art": {
+              "bg1": "#1E40AF",
+              "bg2": "#3B82F6",
+              "icon": "📉",
+              "motif": "waves"
+            }
+          },
+          "winner": "left",
+          "explain": "1 到 100 共有 25 个质数，而 101 到 200 降为 21 个。随着数字增大，质数的分布会越来越稀疏。"
+        },
+        {
+          "question": "哪一个与质数相关的著名数值更大？",
+          "left": {
+            "title": "1000 以内的质数总数",
+            "sub": "质数计数函数 π(1000)",
+            "metric": "168 个",
+            "art": {
+              "bg1": "#6D28D9",
+              "bg2": "#A855F7",
+              "icon": "🔢",
+              "motif": "stars"
+            }
+          },
+          "right": {
+            "title": "100 以内最大孪生质数之和",
+            "sub": "相差为 2 的一对质数",
+            "metric": "144（71 + 73）",
+            "art": {
+              "bg1": "#0F766E",
+              "bg2": "#14B8A6",
+              "icon": "👯",
+              "motif": "pyramids"
+            }
+          },
+          "winner": "left",
+          "explain": "1000 以内共有 168 个质数；而 100 以内最大的一对孪生质数是 71 和 73，两者之和为 144。"
+        }
+      ],
+      "fact": {
+        "title": "越来越稀疏却永不枯竭",
+        "body": "根据质数定理，在自然数 N 附近，质数出现的概率大约是 1 / ln(N)。虽然它们越往后越稀少，却永远不会终结。"
+      }
+    },
+    {
+      "id": "prime-numbers-mystery-4-links",
+      "type": "links",
+      "title": "质数家族连连看",
+      "prompt": "将 9 个数学名词分成 3 组，每组 3 个",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "特殊质数家族",
+          "color": "#7C3AED",
+          "items": [
+            "梅森质数",
+            "孪生质数",
+            "费马质数"
+          ]
+        },
+        {
+          "title": "质数未解猜想",
+          "color": "#DB2777",
+          "items": [
+            "哥德巴赫猜想",
+            "黎曼猜想",
+            "勒让德猜想"
+          ]
+        },
+        {
+          "title": "质数工具与定理",
+          "color": "#059669",
+          "items": [
+            "埃氏筛法",
+            "乌拉姆螺旋",
+            "算术基本定理"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "梅森质数与全球算力接力",
+        "body": "形如 2^p - 1 的梅森质数是人类寻找超大质数的主战场。志愿者项目 GIMPS 借助全球联网电脑，发现了绝大多数人类已知的最大质数。"
+      }
+    },
+    {
+      "id": "prime-numbers-mystery-5-hindsight",
+      "type": "hindsight",
+      "title": "草稿纸上的质数星图",
+      "prompt": "根据线索，判断这一数学奇观诞生的年份与地区",
+      "sceneArt": {
+        "bg1": "#312E81",
+        "bg2": "#6D28D9",
+        "icon": "🌀",
+        "motif": "dots",
+        "imageUrl": "images/prime-numbers-mystery/hindsight.jpg"
+      },
+      "sceneCaption": "一场枯燥的学术会议上，草稿纸上的涂鸦揭开了质数隐藏的几何秩序",
+      "clues": [
+        "一位波兰裔数学家在听冗长报告时感到无聊，开始在方格纸上从中心向外螺旋写下连续正整数。",
+        "当他顺手圈出所有质数时，惊讶地发现这些看似随机的点竟然排成了一条条清晰的对角斜线。",
+        "这一图形后来登上《科学美国人》封面，被命名为「乌拉姆螺旋」，展示了二次多项式密集产出质数的奇观。"
+      ],
+      "yearRange": {
+        "min": 1900,
+        "max": 2000,
+        "step": 1,
+        "answer": 1963
+      },
+      "regions": [
+        {
+          "id": "europe",
+          "label": "欧洲",
+          "icon": "🏰"
+        },
+        {
+          "id": "north-america",
+          "label": "北美",
+          "icon": "🗽"
+        },
+        {
+          "id": "asia",
+          "label": "亚洲",
+          "icon": "🏯"
+        },
+        {
+          "id": "south-america",
+          "label": "南美",
+          "icon": "⛰️"
+        }
+      ],
+      "answerRegion": "north-america",
+      "fact": {
+        "title": "无聊催生的数学奇观",
+        "body": "1963 年，斯坦尼斯瓦夫·乌拉姆在美国一场学术会议上的随手涂鸦，揭示了诸如 n² + n + 41 等二次多项式会沿对角线密集生成质数，至今仍是数论可视化最经典的图像。"
+      }
+    }
+  ],
+  "imageUrl": "images/prime-numbers-mystery/cover.jpg"
+}

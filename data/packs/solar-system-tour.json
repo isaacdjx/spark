@@ -1,0 +1,335 @@
+{
+  "id": "solar-system-tour",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "太空探索",
+  "categoryIcon": "🪐",
+  "color": "var(--purple)",
+  "heroBg": "linear-gradient(135deg, #C7D2FE 0%, #DDD6FE 100%)",
+  "title": "太阳系八大行星全景游",
+  "subtitle": "从炙热的水星到冰蓝的海王星，跨越45亿公里丈量太阳系八大行星。",
+  "art": {
+    "bg1": "#4F46E5",
+    "bg2": "#7C3AED",
+    "icon": "🪐",
+    "motif": "stars",
+    "imageUrl": "images/solar-system-tour/cover.jpg"
+  },
+  "puzzles": [
+    {
+      "id": "solar-system-tour-1-tot",
+      "type": "thisOrThat",
+      "title": "类地行星 vs 巨行星",
+      "prompt": "把太阳系行星归入对应的内/外行星阵营。",
+      "buckets": [
+        {
+          "id": "terrestrial",
+          "title": "类地岩石行星",
+          "sub": "内太阳系·固体岩壳",
+          "icon": "🪨",
+          "color": "var(--orange)"
+        },
+        {
+          "id": "giant",
+          "title": "气态/冰巨行星",
+          "sub": "外太阳系·巨型流体",
+          "icon": "🌀",
+          "color": "var(--purple)"
+        }
+      ],
+      "items": [
+        {
+          "title": "金星",
+          "clue": "被浓密二氧化碳大气与硫酸云笼罩，温室效应使其表面比水星更炙热。",
+          "answer": "terrestrial",
+          "explain": "金星是内太阳系类地行星，拥有硅酸盐岩石地壳，表面平均温度高达约465℃。",
+          "art": {
+            "bg1": "#F59E0B",
+            "bg2": "#B45309",
+            "icon": "🟡",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "海王星",
+          "clue": "距离太阳最远的行星，大气甲烷赋予其深蓝色泽，风暴时速可达2100公里。",
+          "answer": "giant",
+          "explain": "海王星属于外太阳系冰巨行星，内部主要由水、氨与甲烷的高压流体构成。",
+          "art": {
+            "bg1": "#2563EB",
+            "bg2": "#1E3A8A",
+            "icon": "🔵",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "火星",
+          "clue": "因地表富含氧化铁而呈锈红色，拥有太阳系最高的盾状火山奥林帕斯山。",
+          "answer": "terrestrial",
+          "explain": "火星是距离太阳第四近的行星，属典型类地岩石行星，直径约为地球的一半。",
+          "art": {
+            "bg1": "#DC2626",
+            "bg2": "#991B1B",
+            "icon": "🔴",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "土星",
+          "clue": "以壮观的冰晶光环闻名太阳系，整体平均密度比液态水还要低。",
+          "answer": "giant",
+          "explain": "土星是主要由氢和氦组成的气态巨行星，平均密度仅约0.687克/立方厘米。",
+          "art": {
+            "bg1": "#D97706",
+            "bg2": "#78350F",
+            "icon": "🪐",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "金星的一天比一年更长",
+        "body": "金星自转极慢且方向与多数行星相反，恒星自转周期约243个地球日，超过了它绕太阳公转一圈的225个地球日。"
+      }
+    },
+    {
+      "id": "solar-system-tour-2-chrono",
+      "type": "chrono",
+      "title": "太阳系探索时间轴",
+      "prompt": "按时间从早到晚排列人类认识太阳系的5个里程碑。",
+      "anchorIds": [
+        "e1",
+        "e5"
+      ],
+      "events": [
+        {
+          "id": "e1",
+          "year": 1610,
+          "approx": false,
+          "title": "伽利略用望远镜发现木星四颗大卫星",
+          "color": "var(--purple)",
+          "art": {
+            "bg1": "#4F46E5",
+            "bg2": "#312E81",
+            "icon": "🔭",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "e2",
+          "year": 1781,
+          "approx": false,
+          "title": "赫歇尔发现太阳系第七颗行星天王星",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#06B6D4",
+            "bg2": "#0E7490",
+            "icon": "🧊",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "e3",
+          "year": 1846,
+          "approx": false,
+          "title": "天文学家依靠数学推算定位海王星",
+          "color": "var(--purple)",
+          "art": {
+            "bg1": "#2563EB",
+            "bg2": "#1D4ED8",
+            "icon": "📐",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "e4",
+          "year": 1977,
+          "approx": false,
+          "title": "旅行者1号与2号探测器相继发射",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#7C3AED",
+            "bg2": "#4C1D95",
+            "icon": "🛰️",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "e5",
+          "year": 2006,
+          "approx": false,
+          "title": "国际天文学联合会重定义行星，冥王星归为矮行星",
+          "color": "var(--purple)",
+          "art": {
+            "bg1": "#6366F1",
+            "bg2": "#3730A3",
+            "icon": "🪐",
+            "motif": "dots"
+          }
+        }
+      ],
+      "fact": {
+        "title": "在笔尖上发现的行星",
+        "body": "1846年，勒威耶和亚当斯通过天王星轨道的微小异常，用万有引力算出海王星方位；柏林天文台当晚就在预测位置1度范围内找到了它。"
+      }
+    },
+    {
+      "id": "solar-system-tour-3-knockout",
+      "type": "knockout",
+      "title": "行星尺度两两对决",
+      "prompt": "猜猜哪一方的尺寸更大！",
+      "rounds": [
+        {
+          "question": "哪颗行星的赤道直径更大？",
+          "left": {
+            "title": "地球",
+            "sub": "蓝色岩石行星",
+            "metric": "约 12,756 公里",
+            "art": {
+              "bg1": "#2563EB",
+              "bg2": "#059669",
+              "icon": "🌍",
+              "motif": "waves"
+            }
+          },
+          "right": {
+            "title": "木星",
+            "sub": "太阳系最大气态巨行星",
+            "metric": "约 142,984 公里",
+            "art": {
+              "bg1": "#D97706",
+              "bg2": "#92400E",
+              "icon": "🟠",
+              "motif": "waves"
+            }
+          },
+          "winner": "right",
+          "explain": "木星赤道直径约为地球的11.2倍，体积可容纳1300多个地球，质量超过其余七大行星总和的2.5倍。"
+        },
+        {
+          "question": "哪座山峰从基底到顶峰的高度更高？",
+          "left": {
+            "title": "火星奥林帕斯山",
+            "sub": "太阳系最高盾状火山",
+            "metric": "约 21.9 公里",
+            "art": {
+              "bg1": "#DC2626",
+              "bg2": "#7F1D1D",
+              "icon": "🌋",
+              "motif": "pyramids"
+            }
+          },
+          "right": {
+            "title": "地球珠穆朗玛峰",
+            "sub": "喜马拉雅山脉最高峰",
+            "metric": "8.849 公里",
+            "art": {
+              "bg1": "#3B82F6",
+              "bg2": "#1E3A8A",
+              "icon": "🏔️",
+              "motif": "pyramids"
+            }
+          },
+          "winner": "left",
+          "explain": "火星表面重力仅为地球的38%且缺乏板块漂移，熔岩在同一热点反复堆积，造就了高约21.9公里的奥林帕斯山。"
+        }
+      ],
+      "fact": {
+        "title": "太阳独占99.86%的太阳系质量",
+        "body": "太阳系总质量的99.86%集中在太阳本身；其余0.14%主要由木星和土星瓜分，地球的质量占比仅有约0.0003%。"
+      }
+    },
+    {
+      "id": "solar-system-tour-4-links",
+      "type": "links",
+      "title": "深空图谱：找出 3 组隐藏关联",
+      "prompt": "每次选中 3 个共享同一主题的太阳系名词。",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "木星伽利略卫星",
+          "color": "var(--purple)",
+          "items": [
+            "木卫一伊奥",
+            "木卫二欧罗巴",
+            "木卫三盖尼米得"
+          ]
+        },
+        {
+          "title": "行星标志性奇观",
+          "color": "var(--orange)",
+          "items": [
+            "大红斑",
+            "卡西尼环缝",
+            "奥林帕斯山"
+          ]
+        },
+        {
+          "title": "经典深空探测器",
+          "color": "var(--blue)",
+          "items": [
+            "旅行者2号",
+            "卡西尼号",
+            "好奇号"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "木卫二冰壳下的巨型海洋",
+        "body": "木卫二（欧罗巴）的冰封外壳下隐藏着深达约100公里的液态咸水海洋，总水量估计超过地球全部海洋的两倍，是寻找地外生命的焦点。"
+      }
+    },
+    {
+      "id": "solar-system-tour-5-hindsight",
+      "type": "hindsight",
+      "title": "时空侦探：《暗淡蓝点》回望地球",
+      "prompt": "猜猜旅行者1号拍下《暗淡蓝点》的年份与所在深空位置！",
+      "sceneArt": {
+        "bg1": "#0F172A",
+        "bg2": "#312E81",
+        "icon": "🔵",
+        "motif": "stars",
+        "imageUrl": "images/solar-system-tour/hindsight.jpg"
+      },
+      "sceneCaption": "一道太阳散射光束里，一颗仅占0.12个像素的暗淡蓝点，正是承载全人类文明的地球。",
+      "clues": [
+        "在天文学家卡尔·萨根的推动下，即将关闭相机的探测器最后一次调转镜头回望太阳系。",
+        "拍摄点位于距地球约60亿公里之外的寒冷深空，已经越过海王星轨道。",
+        "这张被称为《暗淡蓝点》的传奇影像，成为航天史上最具哲思的地球肖像。"
+      ],
+      "yearRange": {
+        "min": 1969,
+        "max": 2020,
+        "step": 1,
+        "answer": 1990
+      },
+      "regions": [
+        {
+          "id": "outer-solar",
+          "label": "海王星轨道外深空",
+          "icon": "🌌"
+        },
+        {
+          "id": "lunar-orbit",
+          "label": "月球轨道",
+          "icon": "🌙"
+        },
+        {
+          "id": "mars-orbit",
+          "label": "火星轨道",
+          "icon": "🔴"
+        },
+        {
+          "id": "jupiter-orbit",
+          "label": "木星轨道",
+          "icon": "🪐"
+        }
+      ],
+      "answerRegion": "outer-solar",
+      "fact": {
+        "title": "悬浮在阳光中的一粒微尘",
+        "body": "1990年2月14日，旅行者1号在距太阳约40个天文单位处拍下这张照片；卡尔·萨根感叹：“我们所爱与所知的每一个人，都曾生活在这粒尘埃上。”"
+      }
+    }
+  ]
+}

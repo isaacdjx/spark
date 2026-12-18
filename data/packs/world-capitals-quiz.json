@@ -1,0 +1,330 @@
+{
+  "id": "world-capitals-quiz",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "地理奇观",
+  "categoryIcon": "🗺️",
+  "color": "var(--green)",
+  "heroBg": "linear-gradient(135deg, #A7F3D0 0%, #6EE7B7 100%)",
+  "title": "那些容易搞错的各国首都",
+  "subtitle": "悉尼不是澳洲首都？拆穿全球最让人混淆的首都冷知识",
+  "art": {
+    "bg1": "#047857",
+    "bg2": "#10B981",
+    "icon": "🗺️",
+    "motif": "pyramids"
+  },
+  "puzzles": [
+    {
+      "id": "world-capitals-quiz-1-tot",
+      "type": "thisOrThat",
+      "title": "真假首都大辨别",
+      "prompt": "判断下列世界名城究竟是不是所在国家的真正首都",
+      "buckets": [
+        {
+          "id": "capital",
+          "title": "真正的首都",
+          "sub": "国家法定行政中心",
+          "icon": "🏛️",
+          "color": "var(--green)"
+        },
+        {
+          "id": "not_capital",
+          "title": "不是首都",
+          "sub": "常被误认的经济或文化名城",
+          "icon": "🌆",
+          "color": "var(--amber)"
+        }
+      ],
+      "items": [
+        {
+          "title": "堪培拉（澳大利亚）",
+          "clue": "1908年为调和两大城市之争而专门选址兴建",
+          "answer": "capital",
+          "explain": "堪培拉才是澳大利亚首都，而名气更大的悉尼和墨尔本都不是。",
+          "art": {
+            "bg1": "#047857",
+            "bg2": "#10B981",
+            "icon": "🦘",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "title": "伊斯坦布尔（土耳其）",
+          "clue": "横跨欧亚两洲、人口最多的历史名城",
+          "answer": "not_capital",
+          "explain": "伊斯坦布尔虽曾是奥斯曼帝国都城，但1923年土耳其共和国成立后将首都定在了安卡拉。",
+          "art": {
+            "bg1": "#B45309",
+            "bg2": "#F59E0B",
+            "icon": "🕌",
+            "motif": "waves"
+          }
+        },
+        {
+          "title": "渥太华（加拿大）",
+          "clue": "位于安大略省与魁北克省交界处，英法双语并存",
+          "answer": "capital",
+          "explain": "加拿大首都是渥太华，而不是经济中心多伦多或人气极高的温哥华。",
+          "art": {
+            "bg1": "#065F46",
+            "bg2": "#34D399",
+            "icon": "🍁",
+            "motif": "dots"
+          }
+        },
+        {
+          "title": "里约热内卢（巴西）",
+          "clue": "以基督像、狂欢节和海滩闻名的海滨大都市",
+          "answer": "not_capital",
+          "explain": "巴西1960年将首都从里约热内卢迁往内陆新建的巴西利亚，圣保罗则是其最大城市。",
+          "art": {
+            "bg1": "#92400E",
+            "bg2": "#FBBF24",
+            "icon": "🏖️",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "为什么首都常不是最大城市？",
+        "body": "许多国家为了平衡地区发展、调和城市竞争或出于国防安全考量，会刻意把首都建在地理中心或专门规划的新城。"
+      }
+    },
+    {
+      "id": "world-capitals-quiz-2-chrono",
+      "type": "chrono",
+      "title": "全球定都与迁都史",
+      "prompt": "按时间先后排列这五次著名的定都或迁都事件",
+      "anchorIds": [
+        "cap-e1",
+        "cap-e5"
+      ],
+      "events": [
+        {
+          "id": "cap-e1",
+          "year": 1790,
+          "title": "美国国会确定建都华盛顿特区",
+          "color": "var(--blue)",
+          "art": {
+            "bg1": "#1E3A8A",
+            "bg2": "#3B82F6",
+            "icon": "🏛️",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "cap-e2",
+          "year": 1857,
+          "title": "维多利亚女王选定渥太华为加拿大首都",
+          "color": "var(--red)",
+          "art": {
+            "bg1": "#991B1B",
+            "bg2": "#EF4444",
+            "icon": "🍁",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "cap-e3",
+          "year": 1923,
+          "title": "土耳其宣布将首都定为安卡拉",
+          "color": "var(--amber)",
+          "art": {
+            "bg1": "#92400E",
+            "bg2": "#F59E0B",
+            "icon": "🌙",
+            "motif": "stars"
+          }
+        },
+        {
+          "id": "cap-e4",
+          "year": 1960,
+          "title": "巴西正式迁都巴西利亚",
+          "color": "var(--green)",
+          "art": {
+            "bg1": "#065F46",
+            "bg2": "#10B981",
+            "icon": "✈️",
+            "motif": "waves"
+          }
+        },
+        {
+          "id": "cap-e5",
+          "year": 1997,
+          "title": "哈萨克斯坦迁都阿斯塔纳",
+          "color": "var(--teal)",
+          "art": {
+            "bg1": "#115E59",
+            "bg2": "#14B8A6",
+            "icon": "🏙️",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "从零画出来的首都",
+        "body": "堪培拉、巴西利亚和伊斯兰堡都是20世纪专门为当首都而从零规划建造的城市，巴西利亚俯瞰甚至酷似一架飞机。"
+      }
+    },
+    {
+      "id": "world-capitals-quiz-3-knockout",
+      "type": "knockout",
+      "title": "首都之最擂台赛",
+      "prompt": "两轮二选一，选出更符合题干条件的首都城市",
+      "rounds": [
+        {
+          "question": "哪座首都城市的市区海拔更高？",
+          "left": {
+            "title": "拉巴斯",
+            "sub": "玻利维亚行政首都",
+            "metric": "约3,640 米",
+            "art": {
+              "bg1": "#065F46",
+              "bg2": "#10B981",
+              "icon": "🏔️",
+              "motif": "pyramids"
+            }
+          },
+          "right": {
+            "title": "伯尔尼",
+            "sub": "瑞士联邦城市（事实首都）",
+            "metric": "约540 米",
+            "art": {
+              "bg1": "#15803D",
+              "bg2": "#4ADE80",
+              "icon": "⛰️",
+              "motif": "waves"
+            }
+          },
+          "winner": "left",
+          "explain": "拉巴斯海拔约3640米，是全球海拔最高的国家行政首都（玻利维亚法定首都为苏克雷），远高于海拔约540米的伯尔尼。"
+        },
+        {
+          "question": "哪座真正首都的城市人口更少（更小巧）？",
+          "left": {
+            "title": "堪培拉",
+            "sub": "澳大利亚首都",
+            "metric": "约47 万人",
+            "art": {
+              "bg1": "#047857",
+              "bg2": "#34D399",
+              "icon": "🌳",
+              "motif": "dots"
+            }
+          },
+          "right": {
+            "title": "安卡拉",
+            "sub": "土耳其首都",
+            "metric": "约580 万人",
+            "art": {
+              "bg1": "#0F766E",
+              "bg2": "#2DD4BF",
+              "icon": "🏙️",
+              "motif": "stars"
+            }
+          },
+          "winner": "left",
+          "explain": "安卡拉人口超过580万，是土耳其第二大城市；而澳大利亚首都堪培拉人口不足50万，不到悉尼的十分之一。"
+        }
+      ],
+      "fact": {
+        "title": "南非竟然有三座首都",
+        "body": "为了实现三权分立与地区平衡，南非将行政首都设在比勒陀利亚，立法首都设在开普敦，司法首都设在布隆方丹。"
+      }
+    },
+    {
+      "id": "world-capitals-quiz-4-links",
+      "type": "links",
+      "title": "首都迷雾分类挑战",
+      "prompt": "将这9座世界城市分成3组，每组3座存在共同首都身份的城",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "常被误认的“假首都”",
+          "color": "var(--amber)",
+          "items": [
+            "悉尼",
+            "多伦多",
+            "卡萨布兰卡"
+          ]
+        },
+        {
+          "title": "对应的真正首都",
+          "color": "var(--green)",
+          "items": [
+            "堪培拉",
+            "渥太华",
+            "拉巴特"
+          ]
+        },
+        {
+          "title": "南非的三座首都",
+          "color": "var(--teal)",
+          "items": [
+            "比勒陀利亚",
+            "开普敦",
+            "布隆方丹"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "摩洛哥首都不是卡萨布兰卡",
+        "body": "经典电影《卡萨布兰卡》让这座港口城市享誉全球，但摩洛哥真正的首都是位于大西洋沿岸、历史悠久的拉巴特。"
+      }
+    },
+    {
+      "id": "world-capitals-quiz-5-hindsight",
+      "type": "hindsight",
+      "title": "时空定位：荒原飞机城",
+      "prompt": "根据线索，猜出这座平地起高楼的现代主义首都正式落成的年份与大洲",
+      "sceneArt": {
+        "bg1": "#065F46",
+        "bg2": "#059669",
+        "icon": "✈️",
+        "motif": "pyramids",
+        "imageUrl": "images/world-capitals-quiz/hindsight.jpg"
+      },
+      "sceneCaption": "仅用41个月在荒原上建起一座“飞机形”现代主义首都",
+      "clues": [
+        "建筑大师奥斯卡·尼迈耶与规划师卢西奥·科斯塔联手在中部高原从零设计新城",
+        "从空中俯瞰，整座城市的街道与功能区布局宛如一架展翅的飞机",
+        "它正式取代海滨名城里约热内卢成为国家新首都，后来还入选了世界文化遗产"
+      ],
+      "yearRange": {
+        "min": 1930,
+        "max": 1990,
+        "step": 1,
+        "answer": 1960
+      },
+      "regions": [
+        {
+          "id": "sa",
+          "label": "南美洲",
+          "icon": "🌎"
+        },
+        {
+          "id": "oc",
+          "label": "大洋洲",
+          "icon": "🦘"
+        },
+        {
+          "id": "as",
+          "label": "亚洲",
+          "icon": "🏯"
+        },
+        {
+          "id": "af",
+          "label": "非洲",
+          "icon": "🦁"
+        }
+      ],
+      "answerRegion": "sa",
+      "fact": {
+        "title": "最年轻的世界文化遗产之一",
+        "body": "1960年落成的巴西利亚在1987年就被联合国教科文组织列入世界遗产名录，成为少数凭借现代主义城市规划入选的遗产地。"
+      }
+    }
+  ],
+  "imageUrl": "images/world-capitals-quiz/cover.jpg"
+}

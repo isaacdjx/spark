@@ -1,42 +1,542 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-18T05:51:01Z",
-  "latestAppVersion": "1.0.0",
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T09:58:32Z",
+  "latestAppVersion": "1.0.2",
+  "imageBaseUrl": "https://records-55j.pages.dev/api/images/spark",
   "packs": [
+    {
+      "id": "ai-llm-basics",
+      "title": "大语言模型是如何思考的",
+      "subtitle": "拆解Transformer、词元与注意力机制，看懂AI的语言魔法",
+      "category": "前沿科技",
+      "categoryIcon": "⚡",
+      "color": "var(--teal)",
+      "heroBg": "linear-gradient(135deg, #99F6E4 0%, #5EEAD4 100%)",
+      "art": {
+        "bg1": "#0F766E",
+        "bg2": "#14B8A6",
+        "icon": "⚡",
+        "motif": "dots"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "ai-llm-basics-1-tot",
+        "ai-llm-basics-2-chrono",
+        "ai-llm-basics-3-knockout",
+        "ai-llm-basics-4-links",
+        "ai-llm-basics-5-hindsight"
+      ],
+      "file": "packs/ai-llm-basics.json"
+    },
+    {
+      "id": "ancient-egypt-pyramids",
+      "title": "古埃及金字塔与法老时代",
+      "subtitle": "从尼罗河畔的阶梯金字塔到图坦卡蒙黄金面具，穿越三千年法老王朝。",
+      "category": "历史文明",
+      "categoryIcon": "🏛️",
+      "color": "var(--yellow)",
+      "heroBg": "linear-gradient(135deg, #FEF08A 0%, #FDBA74 100%)",
+      "art": {
+        "bg1": "#F59E0B",
+        "bg2": "#B45309",
+        "icon": "🏛️",
+        "motif": "pyramids",
+        "imageUrl": "images/ancient-egypt-pyramids/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "ancient-egypt-pyramids-1-tot",
+        "ancient-egypt-pyramids-2-chrono",
+        "ancient-egypt-pyramids-3-knockout",
+        "ancient-egypt-pyramids-4-links",
+        "ancient-egypt-pyramids-5-hindsight"
+      ],
+      "file": "packs/ancient-egypt-pyramids.json"
+    },
+    {
+      "id": "cognitive-biases-top",
+      "title": "大脑的捷径：十大经典认知偏差",
+      "subtitle": "看穿直觉设下的思维陷阱，理解人类为何常常非理性",
+      "category": "人文百科",
+      "categoryIcon": "🧠",
+      "color": "var(--yellow)",
+      "heroBg": "linear-gradient(135deg, #FDE68A 0%, #FCD34D 100%)",
+      "art": {
+        "bg1": "#B45309",
+        "bg2": "#F59E0B",
+        "icon": "🧠",
+        "motif": "waves",
+        "imageUrl": "images/cognitive-biases-top/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "cognitive-biases-top-1-tot",
+        "cognitive-biases-top-2-chrono",
+        "cognitive-biases-top-3-knockout",
+        "cognitive-biases-top-4-links",
+        "cognitive-biases-top-5-hindsight"
+      ],
+      "file": "packs/cognitive-biases-top.json"
+    },
+    {
+      "id": "coral-reefs",
+      "title": "珊瑚礁：海洋中的热带雨林",
+      "subtitle": "不到千分之一的海洋面积，却养活了四分之一的海洋生命",
+      "category": "海洋自然",
+      "categoryIcon": "🪸",
+      "color": "var(--blue)",
+      "heroBg": "linear-gradient(135deg, #BAE6FD 0%, #67E8F9 100%)",
+      "art": {
+        "bg1": "#0369A1",
+        "bg2": "#06B6D4",
+        "icon": "🪸",
+        "motif": "waves",
+        "imageUrl": "images/coral-reefs/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "coral-reefs-1-tot",
+        "coral-reefs-2-chrono",
+        "coral-reefs-3-knockout",
+        "coral-reefs-4-links",
+        "coral-reefs-5-hindsight"
+      ],
+      "file": "packs/coral-reefs.json"
+    },
+    {
+      "id": "dna-double-helix",
+      "title": "DNA双螺旋与生命的密码本",
+      "subtitle": "从四个碱基字母到人类基因组，破译演化写就的生命说明书",
+      "category": "生命科学",
+      "categoryIcon": "🧬",
+      "color": "var(--green)",
+      "heroBg": "linear-gradient(135deg, #BBF7D0 0%, #86EFAC 100%)",
+      "art": {
+        "bg1": "#15803D",
+        "bg2": "#22C55E",
+        "icon": "🧬",
+        "motif": "waves",
+        "imageUrl": "images/dna-double-helix/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "dna-double-helix-1-tot",
+        "dna-double-helix-2-chrono",
+        "dna-double-helix-3-knockout",
+        "dna-double-helix-4-links",
+        "dna-double-helix-5-hindsight"
+      ],
+      "file": "packs/dna-double-helix.json"
+    },
+    {
+      "id": "fibonacci-golden",
+      "title": "斐波那契数列与自然界的螺旋",
+      "subtitle": "从兔子繁殖谜题到向日葵花盘，发现藏在万物里的黄金密码",
+      "category": "数理逻辑",
+      "categoryIcon": "🐚",
+      "color": "var(--purple)",
+      "heroBg": "linear-gradient(135deg, #E9D5FF 0%, #FDE68A 100%)",
+      "art": {
+        "bg1": "#581C87",
+        "bg2": "#F59E0B",
+        "icon": "🐚",
+        "motif": "dots",
+        "imageUrl": "images/fibonacci-golden/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "fibonacci-golden-1-tot",
+        "fibonacci-golden-2-chrono",
+        "fibonacci-golden-3-knockout",
+        "fibonacci-golden-4-links",
+        "fibonacci-golden-5-hindsight"
+      ],
+      "file": "packs/fibonacci-golden.json"
+    },
+    {
+      "id": "human-brain-map",
+      "title": "大脑地图：860亿神经元的交响",
+      "subtitle": "仅占体重2%却消耗20%能量，探索大脑如何编织记忆、情感与意识。",
+      "category": "生命科学",
+      "categoryIcon": "🧠",
+      "color": "var(--green)",
+      "heroBg": "linear-gradient(135deg, #BBF7D0 0%, #A7F3D0 100%)",
+      "art": {
+        "bg1": "#10B981",
+        "bg2": "#059669",
+        "icon": "🧠",
+        "motif": "waves",
+        "imageUrl": "images/human-brain-map/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "human-brain-map-1-tot",
+        "human-brain-map-2-chrono",
+        "human-brain-map-3-knockout",
+        "human-brain-map-4-links",
+        "human-brain-map-5-hindsight"
+      ],
+      "file": "packs/human-brain-map.json"
+    },
+    {
+      "id": "impressionism-light",
+      "title": "印象派：捕捉转瞬即逝的光影",
+      "subtitle": "走出画室拥抱户外阳光，看叛逆画家如何重塑西方绘画史",
+      "category": "艺术建筑",
+      "categoryIcon": "🎨",
+      "color": "var(--red)",
+      "heroBg": "linear-gradient(135deg, #FECACA 0%, #FDBA74 100%)",
+      "art": {
+        "bg1": "#B91C1C",
+        "bg2": "#F97316",
+        "icon": "🎨",
+        "motif": "waves",
+        "imageUrl": "images/impressionism-light/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "impressionism-light-1-tot",
+        "impressionism-light-2-chrono",
+        "impressionism-light-3-knockout",
+        "impressionism-light-4-links",
+        "impressionism-light-5-hindsight"
+      ],
+      "file": "packs/impressionism-light.json"
+    },
+    {
+      "id": "map-projections",
+      "title": "世界地图都在骗你：投影变形之谜",
+      "subtitle": "把橘子皮压平必有撕裂，揭开世界地图面积与形状的视觉错觉",
+      "category": "地理奇观",
+      "categoryIcon": "🌍",
+      "color": "var(--green)",
+      "heroBg": "linear-gradient(135deg, #A7F3D0 0%, #93C5FD 100%)",
+      "art": {
+        "bg1": "#065F46",
+        "bg2": "#3B82F6",
+        "icon": "🌍",
+        "motif": "waves",
+        "imageUrl": "images/map-projections/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "map-projections-1-tot",
+        "map-projections-2-chrono",
+        "map-projections-3-knockout",
+        "map-projections-4-links",
+        "map-projections-5-hindsight"
+      ],
+      "file": "packs/map-projections.json"
+    },
+    {
+      "id": "prime-numbers-mystery",
+      "title": "质数：数学世界里的原子",
+      "subtitle": "从欧几里得到现代密码学，探索不可分割的数字奥秘",
+      "category": "数理逻辑",
+      "categoryIcon": "📐",
+      "color": "var(--purple)",
+      "heroBg": "linear-gradient(135deg, #DDD6FE 0%, #C4B5FD 100%)",
+      "art": {
+        "bg1": "#5B21B6",
+        "bg2": "#8B5CF6",
+        "icon": "🔢",
+        "motif": "dots"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "prime-numbers-mystery-1-tot",
+        "prime-numbers-mystery-2-chrono",
+        "prime-numbers-mystery-3-knockout",
+        "prime-numbers-mystery-4-links",
+        "prime-numbers-mystery-5-hindsight"
+      ],
+      "file": "packs/prime-numbers-mystery.json"
+    },
+    {
+      "id": "semiconductor-chips",
+      "title": "一粒沙如何变成3纳米芯片",
+      "subtitle": "从高纯度石英砂到极紫外光刻机，拆解人类最精密的微观制造奇迹。",
+      "category": "前沿科技",
+      "categoryIcon": "💾",
+      "color": "var(--blue)",
+      "heroBg": "linear-gradient(135deg, #BFDBFE 0%, #99F6E4 100%)",
+      "art": {
+        "bg1": "#2563EB",
+        "bg2": "#0D9488",
+        "icon": "💾",
+        "motif": "dots",
+        "imageUrl": "images/semiconductor-chips/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "semiconductor-chips-1-tot",
+        "semiconductor-chips-2-chrono",
+        "semiconductor-chips-3-knockout",
+        "semiconductor-chips-4-links",
+        "semiconductor-chips-5-hindsight"
+      ],
+      "file": "packs/semiconductor-chips.json"
+    },
+    {
+      "id": "solar-system-tour",
+      "title": "太阳系八大行星全景游",
+      "subtitle": "从炙热的水星到冰蓝的海王星，跨越45亿公里丈量太阳系八大行星。",
+      "category": "太空探索",
+      "categoryIcon": "🪐",
+      "color": "var(--purple)",
+      "heroBg": "linear-gradient(135deg, #C7D2FE 0%, #DDD6FE 100%)",
+      "art": {
+        "bg1": "#4F46E5",
+        "bg2": "#7C3AED",
+        "icon": "🪐",
+        "motif": "stars",
+        "imageUrl": "images/solar-system-tour/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "solar-system-tour-1-tot",
+        "solar-system-tour-2-chrono",
+        "solar-system-tour-3-knockout",
+        "solar-system-tour-4-links",
+        "solar-system-tour-5-hindsight"
+      ],
+      "file": "packs/solar-system-tour.json"
+    },
+    {
+      "id": "system1-system2",
+      "title": "快思考与慢思考：双系统决策模型",
+      "subtitle": "直觉飞快却易中招，理性可靠却很费电，看懂大脑的两套操作系统",
+      "category": "人文百科",
+      "categoryIcon": "⚡",
+      "color": "var(--yellow)",
+      "heroBg": "linear-gradient(135deg, #FDE68A 0%, #FDBA74 100%)",
+      "art": {
+        "bg1": "#B45309",
+        "bg2": "#FBBF24",
+        "icon": "⚡",
+        "motif": "pyramids"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "system1-system2-1-tot",
+        "system1-system2-2-chrono",
+        "system1-system2-3-knockout",
+        "system1-system2-4-links",
+        "system1-system2-5-hindsight"
+      ],
+      "file": "packs/system1-system2.json"
+    },
+    {
+      "id": "tea-civilization",
+      "title": "一片茶叶的千年旅程",
+      "subtitle": "从西南山谷的野生茶树，到风靡全球六大洲的东方树叶",
+      "category": "美食文化",
+      "categoryIcon": "🍵",
+      "color": "var(--green)",
+      "heroBg": "linear-gradient(135deg, #D9F99D 0%, #86EFAC 100%)",
+      "art": {
+        "bg1": "#166534",
+        "bg2": "#22C55E",
+        "icon": "🍵",
+        "motif": "waves"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "tea-civilization-1-tot",
+        "tea-civilization-2-chrono",
+        "tea-civilization-3-knockout",
+        "tea-civilization-4-links",
+        "tea-civilization-5-hindsight"
+      ],
+      "file": "packs/tea-civilization.json"
+    },
+    {
+      "id": "van-gogh-starry",
+      "title": "梵高：燃烧的笔触与色彩漩涡",
+      "subtitle": "从暗沉土豆到耀眼星空，走进梵高炽热的色彩世界",
+      "category": "艺术建筑",
+      "categoryIcon": "🌻",
+      "color": "var(--orange)",
+      "heroBg": "linear-gradient(135deg, #FDE047 0%, #93C5FD 100%)",
+      "art": {
+        "bg1": "#1E3A8A",
+        "bg2": "#F59E0B",
+        "icon": "🌻",
+        "motif": "stars",
+        "imageUrl": "images/van-gogh-starry/cover.jpg"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "van-gogh-starry-1-tot",
+        "van-gogh-starry-2-chrono",
+        "van-gogh-starry-3-knockout",
+        "van-gogh-starry-4-links",
+        "van-gogh-starry-5-hindsight"
+      ],
+      "file": "packs/van-gogh-starry.json"
+    },
+    {
+      "id": "world-capitals-quiz",
+      "title": "那些容易搞错的各国首都",
+      "subtitle": "悉尼不是澳洲首都？拆穿全球最让人混淆的首都冷知识",
+      "category": "地理奇观",
+      "categoryIcon": "🗺️",
+      "color": "var(--green)",
+      "heroBg": "linear-gradient(135deg, #A7F3D0 0%, #6EE7B7 100%)",
+      "art": {
+        "bg1": "#047857",
+        "bg2": "#10B981",
+        "icon": "🗺️",
+        "motif": "pyramids"
+      },
+      "version": 1,
+      "releaseDate": "2026-12-18",
+      "puzzleCount": 5,
+      "puzzleIds": [
+        "world-capitals-quiz-1-tot",
+        "world-capitals-quiz-2-chrono",
+        "world-capitals-quiz-3-knockout",
+        "world-capitals-quiz-4-links",
+        "world-capitals-quiz-5-hindsight"
+      ],
+      "file": "packs/world-capitals-quiz.json"
+    },
     {
       "id": "coffee-journey",
       "title": "咖啡的环球旅行",
+      "subtitle": "从埃塞俄比亚高原到意式浓缩，5 关解锁这杯提神饮品如何重塑世界。",
       "category": "美食文化",
+      "categoryIcon": "☕",
+      "color": "var(--orange)",
+      "heroBg": "linear-gradient(135deg, #FDBA74 0%, #FDE047 100%)",
+      "art": {
+        "bg1": "#92400E",
+        "bg2": "#F59E0B",
+        "icon": "☕",
+        "motif": "dots",
+        "imageUrl": "images/coffee-journey/cover.jpg"
+      },
       "version": 2,
       "releaseDate": "2026-12-17",
       "puzzleCount": 5,
+      "puzzleIds": [
+        "coffee-1-tot",
+        "coffee-2-chrono",
+        "coffee-3-knockout",
+        "coffee-4-links",
+        "coffee-5-hindsight"
+      ],
       "file": "packs/coffee-journey.json"
     },
     {
       "id": "ocean-wonders",
       "title": "蔚蓝深海奇观",
+      "subtitle": "从古苏美尔的“七海”到马里亚纳海沟，5 关解锁地球最神秘的蓝色疆域。",
       "category": "海洋自然",
+      "categoryIcon": "🌊",
+      "color": "var(--blue)",
+      "heroBg": "linear-gradient(135deg, #BAE6FD 0%, #DDD6FE 100%)",
+      "art": {
+        "bg1": "#38BDF8",
+        "bg2": "#6366F1",
+        "icon": "🐋",
+        "motif": "waves",
+        "imageUrl": "images/ocean-wonders/cover.jpg"
+      },
       "version": 2,
       "releaseDate": "2026-12-16",
       "puzzleCount": 5,
+      "puzzleIds": [
+        "ocean-1-tot",
+        "ocean-2-chrono",
+        "ocean-3-knockout",
+        "ocean-4-links",
+        "ocean-5-hindsight"
+      ],
       "file": "packs/ocean-wonders.json"
     },
     {
       "id": "ancient-world",
       "title": "古代文明密码",
+      "subtitle": "穿越尼罗河、雅典卫城与丝绸之路，在时间轴与对决中重温古代奇迹。",
       "category": "古代历史",
+      "categoryIcon": "🏛️",
+      "color": "var(--yellow)",
+      "heroBg": "linear-gradient(135deg, #FEF08A 0%, #FDBA74 100%)",
+      "art": {
+        "bg1": "#F59E0B",
+        "bg2": "#EA580C",
+        "icon": "🏛️",
+        "motif": "pyramids",
+        "imageUrl": "images/ancient-world/cover.jpg"
+      },
       "version": 2,
       "releaseDate": "2026-12-15",
       "puzzleCount": 5,
+      "puzzleIds": [
+        "anc-1-tot",
+        "anc-2-chrono",
+        "anc-3-knockout",
+        "anc-4-links",
+        "anc-5-hindsight"
+      ],
       "file": "packs/ancient-world.json"
     },
     {
       "id": "cosmic-odyssey",
       "title": "浩瀚宇宙漫游",
+      "subtitle": "从太阳系行星到人类登月与韦伯望远镜，5 关丈量星辰大海。",
       "category": "太空探索",
+      "categoryIcon": "🚀",
+      "color": "var(--purple)",
+      "heroBg": "linear-gradient(135deg, #C4B5FD 0%, #93C5FD 100%)",
+      "art": {
+        "bg1": "#4F46E5",
+        "bg2": "#9333EA",
+        "icon": "🪐",
+        "motif": "stars",
+        "imageUrl": "images/cosmic-odyssey/cover.png"
+      },
       "version": 2,
       "releaseDate": "2026-12-14",
       "puzzleCount": 5,
+      "puzzleIds": [
+        "space-1-tot",
+        "space-2-chrono",
+        "space-3-knockout",
+        "space-4-links",
+        "space-5-hindsight"
+      ],
       "file": "packs/cosmic-odyssey.json"
     }
   ]

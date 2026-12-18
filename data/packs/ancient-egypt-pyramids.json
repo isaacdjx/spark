@@ -1,0 +1,335 @@
+{
+  "id": "ancient-egypt-pyramids",
+  "version": 1,
+  "releaseDate": "2026-12-18",
+  "category": "历史文明",
+  "categoryIcon": "🏛️",
+  "color": "var(--yellow)",
+  "heroBg": "linear-gradient(135deg, #FEF08A 0%, #FDBA74 100%)",
+  "title": "古埃及金字塔与法老时代",
+  "subtitle": "从尼罗河畔的阶梯金字塔到图坦卡蒙黄金面具，穿越三千年法老王朝。",
+  "art": {
+    "bg1": "#F59E0B",
+    "bg2": "#B45309",
+    "icon": "🏛️",
+    "motif": "pyramids",
+    "imageUrl": "images/ancient-egypt-pyramids/cover.jpg"
+  },
+  "puzzles": [
+    {
+      "id": "ancient-egypt-pyramids-1-tot",
+      "type": "thisOrThat",
+      "title": "古王国 vs 新王国",
+      "prompt": "把下列古埃及建筑奇观归入对应的王朝时代。",
+      "buckets": [
+        {
+          "id": "old",
+          "title": "古王国时期",
+          "sub": "约前2686—前2181年",
+          "icon": "🔺",
+          "color": "var(--yellow)"
+        },
+        {
+          "id": "new",
+          "title": "新王国时期",
+          "sub": "约前1550—前1069年",
+          "icon": "👑",
+          "color": "var(--orange)"
+        }
+      ],
+      "items": [
+        {
+          "title": "胡夫大金字塔",
+          "clue": "矗立于吉萨高原，曾保持世界最高人造建筑纪录长达3800余年。",
+          "answer": "old",
+          "explain": "胡夫大金字塔建于约公元前2560年的第四王朝，是古王国“金字塔时代”的工程巅峰。",
+          "art": {
+            "bg1": "#F59E0B",
+            "bg2": "#D97706",
+            "icon": "🔺",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "title": "帝王谷岩墓",
+          "clue": "法老不再建造显眼的金字塔，而是将陵墓深藏在卢克索西岸山谷岩壁中。",
+          "answer": "new",
+          "explain": "新王国第18至20王朝的法老多葬于帝王谷以防盗掘，图坦卡蒙陵墓即位于此。",
+          "art": {
+            "bg1": "#EA580C",
+            "bg2": "#9A3412",
+            "icon": "⛰️",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "title": "佐塞尔阶梯金字塔",
+          "clue": "由建筑师印和阗设计，是人类历史上第一座大型石砌金字塔。",
+          "answer": "old",
+          "explain": "建于约公元前2670年的第三王朝，由六层马斯塔巴叠建而成，开启古王国石构建筑传统。",
+          "art": {
+            "bg1": "#EAB308",
+            "bg2": "#A16207",
+            "icon": "🧱",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "title": "阿布辛贝勒神庙",
+          "clue": "拉美西斯二世在尼罗河畔岩壁开凿的巨型神庙，门前矗立四尊20米坐像。",
+          "answer": "new",
+          "explain": "建于公元前13世纪第19王朝，属新王国鼎盛时期；1960年代为避开阿斯旺水库被整体切割搬迁。",
+          "art": {
+            "bg1": "#D97706",
+            "bg2": "#78350F",
+            "icon": "🗿",
+            "motif": "pyramids"
+          }
+        }
+      ],
+      "fact": {
+        "title": "金字塔并非由奴隶建成",
+        "body": "吉萨工人村遗址与莎草纸账本证实，大金字塔的建造主力是领取口粮、啤酒和医疗保障的埃及专业工匠与农闲征召民工，而非奴隶。"
+      }
+    },
+    {
+      "id": "ancient-egypt-pyramids-2-chrono",
+      "type": "chrono",
+      "title": "古埃及文明时间轴",
+      "prompt": "把法老时代与埃及学史上的关键节点按时间从早到晚排序。",
+      "anchorIds": [
+        "e1",
+        "e5"
+      ],
+      "events": [
+        {
+          "id": "e1",
+          "year": -2670,
+          "approx": true,
+          "title": "印和阗建成佐塞尔阶梯金字塔",
+          "color": "var(--yellow)",
+          "art": {
+            "bg1": "#EAB308",
+            "bg2": "#A16207",
+            "icon": "🧱",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "e2",
+          "year": -2560,
+          "approx": true,
+          "title": "胡夫大金字塔在吉萨高原竣工",
+          "color": "var(--orange)",
+          "art": {
+            "bg1": "#F59E0B",
+            "bg2": "#B45309",
+            "icon": "🔺",
+            "motif": "pyramids"
+          }
+        },
+        {
+          "id": "e3",
+          "year": -1323,
+          "approx": true,
+          "title": "少年法老图坦卡蒙下葬帝王谷",
+          "color": "var(--yellow)",
+          "art": {
+            "bg1": "#D97706",
+            "bg2": "#92400E",
+            "icon": "🎭",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e4",
+          "year": -196,
+          "approx": false,
+          "title": "罗塞塔石碑以三种文字刻成",
+          "color": "var(--orange)",
+          "art": {
+            "bg1": "#78350F",
+            "bg2": "#451A03",
+            "icon": "🪨",
+            "motif": "dots"
+          }
+        },
+        {
+          "id": "e5",
+          "year": 1922,
+          "approx": false,
+          "title": "霍华德·卡特发现图坦卡蒙陵墓",
+          "color": "var(--yellow)",
+          "art": {
+            "bg1": "#CA8A04",
+            "bg2": "#854D0E",
+            "icon": "🔦",
+            "motif": "stars"
+          }
+        }
+      ],
+      "fact": {
+        "title": "克利奥帕特拉离登月更近",
+        "body": "胡夫大金字塔建于约公元前2560年，克利奥帕特拉七世逝于公元前30年，两者相隔约2530年；而她距1969年阿波罗登月仅隔1999年。"
+      }
+    },
+    {
+      "id": "ancient-egypt-pyramids-3-knockout",
+      "type": "knockout",
+      "title": "法老时代数据对决",
+      "prompt": "猜猜哪一方的数值更大！",
+      "rounds": [
+        {
+          "question": "哪座吉萨古迹的原始高度更高？",
+          "left": {
+            "title": "胡夫大金字塔",
+            "sub": "吉萨高原·约前2560年",
+            "metric": "146.6 米",
+            "art": {
+              "bg1": "#F59E0B",
+              "bg2": "#B45309",
+              "icon": "🔺",
+              "motif": "pyramids"
+            }
+          },
+          "right": {
+            "title": "吉萨狮身人面像",
+            "sub": "卡夫拉金字塔前",
+            "metric": "20 米",
+            "art": {
+              "bg1": "#D97706",
+              "bg2": "#78350F",
+              "icon": "🦁",
+              "motif": "pyramids"
+            }
+          },
+          "winner": "left",
+          "explain": "胡夫大金字塔原始高度达146.6米（因风化现存约138.5米），是高约20米的狮身人面像的7倍多。"
+        },
+        {
+          "question": "哪位著名法老的在位时间更长？",
+          "left": {
+            "title": "图坦卡蒙",
+            "sub": "第18王朝少年法老",
+            "metric": "约 9 年",
+            "art": {
+              "bg1": "#EAB308",
+              "bg2": "#A16207",
+              "icon": "🎭",
+              "motif": "dots"
+            }
+          },
+          "right": {
+            "title": "拉美西斯二世",
+            "sub": "第19王朝“大帝”",
+            "metric": "约 66 年",
+            "art": {
+              "bg1": "#EA580C",
+              "bg2": "#9A3412",
+              "icon": "👑",
+              "motif": "stars"
+            }
+          },
+          "winner": "right",
+          "explain": "拉美西斯二世统治埃及约66年（约前1279—前1213年），享年约90岁；图坦卡蒙约9岁登基，18岁左右早逝。"
+        }
+      ],
+      "fact": {
+        "title": "230万块巨石的精密方位",
+        "body": "胡夫大金字塔由约230万块平均重2.5吨的巨石垒砌而成，四条底边对准正东西南北的偏差不超过0.067度。"
+      }
+    },
+    {
+      "id": "ancient-egypt-pyramids-4-links",
+      "type": "links",
+      "title": "尼罗河密码：找出 3 组隐藏关联",
+      "prompt": "每次选中 3 个共享同一主题的古埃及词汇。",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "吉萨三大金字塔法老",
+          "color": "var(--yellow)",
+          "items": [
+            "胡夫",
+            "卡夫拉",
+            "孟卡拉"
+          ]
+        },
+        {
+          "title": "古埃及神话主神",
+          "color": "var(--orange)",
+          "items": [
+            "阿努比斯",
+            "拉神",
+            "欧西里斯"
+          ]
+        },
+        {
+          "title": "木乃伊与陵墓器物",
+          "color": "var(--blue)",
+          "items": [
+            "卡诺匹斯罐",
+            "亡灵书",
+            "黄金面具"
+          ]
+        }
+      ],
+      "fact": {
+        "title": "为何心脏被留在木乃伊体内",
+        "body": "古埃及人认为大脑无关紧要而将其移除，却把心脏留在胸腔，因为在冥界“称心仪式”上，阿努比斯要用真理羽毛称量心脏重量。"
+      }
+    },
+    {
+      "id": "ancient-egypt-pyramids-5-hindsight",
+      "type": "hindsight",
+      "title": "时空侦探：三语石碑重见天日",
+      "prompt": "猜猜罗塞塔石碑被远征军士兵意外挖出的年份与地点！",
+      "sceneArt": {
+        "bg1": "#78350F",
+        "bg2": "#D97706",
+        "icon": "🪨",
+        "motif": "pyramids"
+      },
+      "sceneCaption": "一块刻有圣书体、世俗体与古希腊文三种文字的黑色花岗闪长岩残碑，成为破译古埃及文明的钥匙。",
+      "clues": [
+        "拿破仑远征军士兵在加固拉希德港（罗塞塔）堡垒墙基时意外挖出这块石碑。",
+        "碑文刻录了公元前196年托勒密五世的诏书，三种文字内容彼此对照。",
+        "23年后，法国学者商博良借助它成功破译了失传千余年的古埃及象形文字。"
+      ],
+      "yearRange": {
+        "min": 1700,
+        "max": 1950,
+        "step": 1,
+        "answer": 1799
+      },
+      "regions": [
+        {
+          "id": "egypt",
+          "label": "埃及尼罗河三角洲",
+          "icon": "🇪🇬"
+        },
+        {
+          "id": "mesopotamia",
+          "label": "两河流域",
+          "icon": "🏺"
+        },
+        {
+          "id": "greece",
+          "label": "希腊雅典",
+          "icon": "🏛️"
+        },
+        {
+          "id": "rome",
+          "label": "意大利罗马",
+          "icon": "🏟️"
+        }
+      ],
+      "answerRegion": "egypt",
+      "fact": {
+        "title": "现代埃及学的诞生钥匙",
+        "body": "1822年，让-弗朗索瓦·商博良比对罗塞塔石碑上的王名圈，证明古埃及圣书体兼具表意与表音功能，让沉睡千年的神庙铭文重获声音。"
+      },
+      "imageUrl": "images/ancient-egypt-pyramids/hindsight.jpg"
+    }
+  ]
+}
