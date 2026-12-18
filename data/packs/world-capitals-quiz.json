@@ -12,7 +12,8 @@
     "bg1": "#047857",
     "bg2": "#10B981",
     "icon": "🗺️",
-    "motif": "pyramids"
+    "motif": "pyramids",
+    "imageUrl": "images/world-capitals-quiz/cover.jpg"
   },
   "puzzles": [
     {
@@ -325,6 +326,5 @@
         "body": "1960年落成的巴西利亚在1987年就被联合国教科文组织列入世界遗产名录，成为少数凭借现代主义城市规划入选的遗产地。"
       }
     }
-  ],
-  "imageUrl": "images/world-capitals-quiz/cover.jpg"
+  ]
 }

@@ -12,7 +12,8 @@
     "bg1": "#166534",
     "bg2": "#22C55E",
     "icon": "🍵",
-    "motif": "waves"
+    "motif": "waves",
+    "imageUrl": "images/tea-civilization/cover.jpg"
   },
   "puzzles": [
     {
@@ -326,6 +327,5 @@
         "body": "1773 年波士顿倾茶事件后，喝茶在北美一度被视为效忠英国的象征，反而推动咖啡取代茶叶成为美国人的日常首选饮品。"
       }
     }
-  ],
-  "imageUrl": "images/tea-civilization/cover.jpg"
+  ]
 }

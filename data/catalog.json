@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T09:58:32Z",
+  "generatedAt": "2026-12-18T10:17:21Z",
   "latestAppVersion": "1.0.2",
   "imageBaseUrl": "https://records-55j.pages.dev/api/images/spark",
   "packs": [
@@ -16,7 +16,8 @@
         "bg1": "#0F766E",
         "bg2": "#14B8A6",
         "icon": "⚡",
-        "motif": "dots"
+        "motif": "dots",
+        "imageUrl": "images/ai-llm-basics/cover.jpg"
       },
       "version": 1,
       "releaseDate": "2026-12-18",
@@ -258,7 +259,8 @@
         "bg1": "#5B21B6",
         "bg2": "#8B5CF6",
         "icon": "🔢",
-        "motif": "dots"
+        "motif": "dots",
+        "imageUrl": "images/prime-numbers-mystery/cover.jpg"
       },
       "version": 1,
       "releaseDate": "2026-12-18",
@@ -338,7 +340,8 @@
         "bg1": "#B45309",
         "bg2": "#FBBF24",
         "icon": "⚡",
-        "motif": "pyramids"
+        "motif": "pyramids",
+        "imageUrl": "images/system1-system2/cover.jpg"
       },
       "version": 1,
       "releaseDate": "2026-12-18",
@@ -364,7 +367,8 @@
         "bg1": "#166534",
         "bg2": "#22C55E",
         "icon": "🍵",
-        "motif": "waves"
+        "motif": "waves",
+        "imageUrl": "images/tea-civilization/cover.jpg"
       },
       "version": 1,
       "releaseDate": "2026-12-18",
@@ -417,7 +421,8 @@
         "bg1": "#047857",
         "bg2": "#10B981",
         "icon": "🗺️",
-        "motif": "pyramids"
+        "motif": "pyramids",
+        "imageUrl": "images/world-capitals-quiz/cover.jpg"
       },
       "version": 1,
       "releaseDate": "2026-12-18",

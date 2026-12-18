@@ -12,7 +12,8 @@
     "bg1": "#0F766E",
     "bg2": "#14B8A6",
     "icon": "⚡",
-    "motif": "dots"
+    "motif": "dots",
+    "imageUrl": "images/ai-llm-basics/cover.jpg"
   },
   "puzzles": [
     {
@@ -325,6 +326,5 @@
         "body": "如今几乎所有主流大模型都建立在2017年这篇论文的基础上，就连GPT全称中的最后一个字母T，代表的正是Transformer。"
       }
     }
-  ],
-  "imageUrl": "images/ai-llm-basics/cover.jpg"
+  ]
 }

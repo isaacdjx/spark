@@ -12,7 +12,8 @@
     "bg1": "#B45309",
     "bg2": "#FBBF24",
     "icon": "⚡",
-    "motif": "pyramids"
+    "motif": "pyramids",
+    "imageUrl": "images/system1-system2/cover.jpg"
   },
   "puzzles": [
     {
@@ -325,6 +326,5 @@
         "body": "2002年诺贝尔经济学奖在瑞典斯德哥尔摩颁发，由丹尼尔·卡尼曼与实验经济学先驱弗农·史密斯共享，标志着行为与实验经济学正式成为主流。"
       }
     }
-  ],
-  "imageUrl": "images/system1-system2/cover.jpg"
+  ]
 }

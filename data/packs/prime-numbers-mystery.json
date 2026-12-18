@@ -12,7 +12,8 @@
     "bg1": "#5B21B6",
     "bg2": "#8B5CF6",
     "icon": "🔢",
-    "motif": "dots"
+    "motif": "dots",
+    "imageUrl": "images/prime-numbers-mystery/cover.jpg"
   },
   "puzzles": [
     {
@@ -327,6 +328,5 @@
         "body": "1963 年，斯坦尼斯瓦夫·乌拉姆在美国一场学术会议上的随手涂鸦，揭示了诸如 n² + n + 41 等二次多项式会沿对角线密集生成质数，至今仍是数论可视化最经典的图像。"
       }
     }
-  ],
-  "imageUrl": "images/prime-numbers-mystery/cover.jpg"
+  ]
 }
