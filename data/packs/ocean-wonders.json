@@ -1,0 +1,184 @@
+{
+  "id": "ocean-wonders",
+  "version": 1,
+  "releaseDate": "2026-12-16",
+  "category": "海洋自然",
+  "categoryIcon": "🌊",
+  "color": "var(--blue)",
+  "heroBg": "linear-gradient(135deg, #BAE6FD 0%, #DDD6FE 100%)",
+  "title": "蔚蓝深海奇观",
+  "subtitle": "从古苏美尔的“七海”到马里亚纳海沟，5 关解锁地球最神秘的蓝色疆域。",
+  "art": { "bg1": "#38BDF8", "bg2": "#6366F1", "icon": "🐋", "motif": "waves" },
+  "puzzles": [
+    {
+      "id": "ocean-1-tot",
+      "type": "thisOrThat",
+      "title": "浅海珊瑚礁 vs 深海无光带",
+      "prompt": "判断这些海洋生物主要生活在阳光充足的浅海，还是漆黑高压的深海？",
+      "buckets": [
+        { "id": "shallow", "title": "浅海珊瑚礁", "sub": "水深 < 200 米", "icon": "☀️", "color": "var(--yellow)" },
+        { "id": "deep", "title": "深海无光带", "sub": "水深 > 1000 米", "icon": "🌑", "color": "var(--purple)" }
+      ],
+      "items": [
+        {
+          "title": "小丑鱼",
+          "clue": "与海葵共生，体表黏液能免疫毒刺",
+          "answer": "shallow",
+          "explain": "小丑鱼栖息在热带浅海珊瑚礁的海葵触手间，依赖阳光维持珊瑚生态。",
+          "art": { "bg1": "#FB923C", "bg2": "#FDE047", "icon": "🐠", "motif": "waves" }
+        },
+        {
+          "title": "鮟鱇鱼（灯笼鱼）",
+          "clue": "头顶长有发光“钓竿”，吸引猎物靠近",
+          "answer": "deep",
+          "explain": "深海鮟鱇鱼利用发光细菌在漆黑的深海中诱捕猎物，是典型深海居民。",
+          "art": { "bg1": "#312E81", "bg2": "#6D28D9", "icon": "🏮", "motif": "stars" }
+        },
+        {
+          "title": "水滴鱼",
+          "clue": "离开深海高压后会变成软塌塌的“忧伤表情”",
+          "answer": "deep",
+          "explain": "水滴鱼生活在 600～1200 米深海，体内凝胶状组织靠高压才维持正常鱼形。",
+          "art": { "bg1": "#F472B6", "bg2": "#818CF8", "icon": "🐡", "motif": "waves" }
+        },
+        {
+          "title": "海马",
+          "clue": "尾巴能卷住海草，由雄性负责育儿",
+          "answer": "shallow",
+          "explain": "海马主要生活在浅海海草床和红树林中，依靠保护色隐藏自己。",
+          "art": { "bg1": "#34D399", "bg2": "#38BDF8", "icon": "🪸", "motif": "waves" }
+        },
+        {
+          "title": "大王乌贼",
+          "clue": "眼睛大如餐盘，是抹香鲸的宿敌",
+          "answer": "deep",
+          "explain": "大王乌贼常栖息在 300～1000 米以上的深海，巨大的眼睛专为捕捉微弱生物荧光。",
+          "art": { "bg1": "#1E3A8A", "bg2": "#7C3AED", "icon": "🦑", "motif": "waves" }
+        }
+      ],
+      "fact": {
+        "title": "90% 以上的海洋，其实终年不见阳光",
+        "body": "阳光在海水中最多只能穿透约 200 米（透光层）。超过 1000 米后进入彻底黑暗的“午夜带”，这里的生物演化出了生物荧光、超高耐压蛋白和极低代谢率，构成了地球上最大的生存空间。"
+      }
+    },
+    {
+      "id": "ocean-2-chrono",
+      "type": "chrono",
+      "title": "人类探索海洋的时间轴",
+      "prompt": "把海洋史上的里程碑事件按时间从早到晚排好顺序。",
+      "anchorIds": ["seven-seas", "world-oceans-day"],
+      "events": [
+        {
+          "id": "seven-seas",
+          "year": -2300,
+          "approx": true,
+          "title": "“七海”一词最早见于苏美尔赞美诗",
+          "color": "var(--purple)",
+          "art": { "bg1": "#D8B4FE", "bg2": "#A78BFA", "icon": "📜", "motif": "pyramids" }
+        },
+        {
+          "id": "challenger-deep",
+          "year": 1960,
+          "title": "人类首次乘深潜器抵达“挑战者深渊”",
+          "color": "var(--yellow)",
+          "art": { "bg1": "#FDE047", "bg2": "#38BDF8", "icon": "🤿", "motif": "waves" }
+        },
+        {
+          "id": "underwater-hotel",
+          "year": 1986,
+          "title": "世界首家水下酒店在佛罗里达开业",
+          "color": "var(--green)",
+          "art": { "bg1": "#86EFAC", "bg2": "#2DD4BF", "icon": "🏨", "motif": "waves" }
+        },
+        {
+          "id": "bath-toys",
+          "year": 1992,
+          "title": "2.8 万只塑料小黄鸭落海开启全球洋流漂流",
+          "color": "var(--orange)",
+          "art": { "bg1": "#FDBA74", "bg2": "#FDE047", "icon": "🦆", "motif": "waves" }
+        },
+        {
+          "id": "world-oceans-day",
+          "year": 2008,
+          "title": "联合国正式确立每年 6 月 8 日为“世界海洋日”",
+          "color": "var(--pink)",
+          "art": { "bg1": "#FDA4AF", "bg2": "#7DD3FC", "icon": "🌍", "motif": "waves" }
+        }
+      ],
+      "fact": {
+        "title": "意外帮海洋学家画洋流图的“小黄鸭舰队”",
+        "body": "1992 年 1 月，一艘货轮在太平洋风暴中掉落装有 28,800 只洗澡玩具的集装箱。此后十几年里，这些小黄鸭陆续冲上阿拉斯加、夏威夷、日本甚至苏格兰海岸，意外为科学家提供了珍贵的表层洋流漂移数据。"
+      }
+    },
+    {
+      "id": "ocean-3-knockout",
+      "type": "knockout",
+      "title": "海洋之最：两两对决",
+      "prompt": "每一轮选出数值更大或更深的一方，看看哪些常识会出乎意料！",
+      "rounds": [
+        {
+          "question": "哪一个垂直落差更大？",
+          "left": { "title": "马里亚纳海沟最深处", "sub": "挑战者深渊", "metric": "约 10,984 米", "art": { "bg1": "#0284C7", "bg2": "#1E3A8A", "icon": "🌊", "motif": "waves" } },
+          "right": { "title": "珠穆朗玛峰海拔", "sub": "世界第一高峰", "metric": "8,848.86 米", "art": { "bg1": "#94A3B8", "bg2": "#E2E8F0", "icon": "🏔️", "motif": "pyramids" } },
+          "winner": "left",
+          "explain": "把珠穆朗玛峰倒放进马里亚纳海沟，峰顶距离海面还有 2000 多米！"
+        },
+        {
+          "question": "哪一种海洋动物的心脏更重？",
+          "left": { "title": "蓝鲸", "sub": "地球已知最大动物", "metric": "约 180 公斤", "art": { "bg1": "#38BDF8", "bg2": "#6366F1", "icon": "🐋", "motif": "waves" } },
+          "right": { "title": "大白鲨", "sub": "顶级海洋掠食者", "metric": "约 2～3 公斤", "art": { "bg1": "#64748B", "bg2": "#0EA5E9", "icon": "🦈", "motif": "waves" } },
+          "winner": "left",
+          "explain": "蓝鲸的心脏重约 180 公斤，相当于一辆微型摩托车的重量，心跳声在水下数公里都能探测到。"
+        },
+        {
+          "question": "哪一个含盐度更高？",
+          "left": { "title": "红海", "sub": "世界最咸的开放海域之一", "metric": "约 4.1%", "art": { "bg1": "#FB7185", "bg2": "#F97316", "icon": "🪸", "motif": "waves" } },
+          "right": { "title": "大西洋平均海面", "sub": "四大洋中最咸的大洋", "metric": "约 3.5%", "art": { "bg1": "#60A5FA", "bg2": "#2563EB", "icon": "⛵", "motif": "waves" } },
+          "winner": "left",
+          "explain": "红海地处干旱地区、蒸发强烈且几乎没有大河注入，盐度高达 4.1%，远超全球海洋平均值。"
+        }
+      ],
+      "fact": {
+        "title": "海洋里藏着比陆地更长的山脉",
+        "body": "地球上最长的山系并不是安第斯山脉或喜马拉雅山脉，而是蜿蜒在各大洋底部的“大洋中脊”，总长度超过 65,000 公里，其中超过 90% 都藏在海面之下。"
+      }
+    },
+    {
+      "id": "ocean-4-links",
+      "type": "links",
+      "title": "海洋密码：找出 3 组隐藏关联",
+      "prompt": "每次选中 3 个具有共同主题的词条并提交。",
+      "groupSize": 3,
+      "groups": [
+        { "title": "著名海峡", "color": "var(--yellow)", "items": ["直布罗陀", "马六甲", "霍尔木兹"] },
+        { "title": "用颜色命名的海域", "color": "var(--blue)", "items": ["红海", "黑海", "黄海"] },
+        { "title": "海洋哺乳动物（不是鱼！）", "color": "var(--green)", "items": ["虎鲸", "海牛", "海獭"] }
+      ],
+      "fact": {
+        "title": "为什么有些海用颜色命名？",
+        "body": "黄海得名于黄河入海口携带的大量泥沙；红海会周期性爆发红褐色束毛藻；而黑海则因深层水缺氧富含硫化氢，以及冬季阴沉风暴频发而被古希腊人称为“暗海”。"
+      }
+    },
+    {
+      "id": "ocean-5-hindsight",
+      "type": "hindsight",
+      "title": "时空侦探：第一次触底万米深渊",
+      "prompt": "结合画面和线索，猜出这张历史瞬间发生在哪一年、哪个海域！",
+      "sceneArt": { "bg1": "#0F172A", "bg2": "#0284C7", "icon": "🛸", "motif": "waves" },
+      "sceneCaption": "一艘名为“的里雅斯特号”的白色深海载人潜艇正准备垂降入墨蓝色的海面……",
+      "clues": ["两位探险家雅克·皮卡德与唐·沃尔什", "下潜耗时近 5 小时", "在 10,916 米深处看到了比目鱼类生物"],
+      "yearRange": { "min": 1930, "max": 2015, "step": 1, "answer": 1960 },
+      "regions": [
+        { "id": "pacific", "label": "西太平洋（马里亚纳海沟）", "icon": "🌊" },
+        { "id": "atlantic", "label": "北大西洋（泰坦尼克海域）", "icon": "🧊" },
+        { "id": "indian", "label": "印度洋（爪哇海沟）", "icon": "🏝️" },
+        { "id": "arctic", "label": "北冰洋（北极点冰下）", "icon": "❄️" }
+      ],
+      "answerRegion": "pacific",
+      "fact": {
+        "title": "1960 年的万米深潜：窗户裂开后依然坚持到底",
+        "body": "1960 年 1 月 23 日，“的里雅斯特号”在西太平洋关岛附近的马里亚纳海沟下潜至约 10,916 米。下潜到 9000 米时外层有机玻璃观察窗曾发出巨响并裂开，但两人依然安全触底停留 20 分钟，完成了人类首次万米深渊之旅。"
+      }
+    }
+  ]
+}

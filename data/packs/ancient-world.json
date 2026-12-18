@@ -1,0 +1,138 @@
+{
+  "id": "ancient-world",
+  "version": 1,
+  "releaseDate": "2026-12-15",
+  "category": "古代历史",
+  "categoryIcon": "🏛️",
+  "color": "var(--yellow)",
+  "heroBg": "linear-gradient(135deg, #FEF08A 0%, #FDBA74 100%)",
+  "title": "古代文明密码",
+  "subtitle": "穿越尼罗河、雅典卫城与丝绸之路，在时间轴与对决中重温古代奇迹。",
+  "art": { "bg1": "#F59E0B", "bg2": "#EA580C", "icon": "🏛️", "motif": "pyramids" },
+  "puzzles": [
+    {
+      "id": "anc-1-tot",
+      "type": "thisOrThat",
+      "title": "古埃及 vs 古希腊",
+      "prompt": "把这些文化符号归入正确的古代文明阵营。",
+      "buckets": [
+        { "id": "egypt", "title": "古埃及文明", "sub": "尼罗河畔", "icon": "🔺", "color": "var(--yellow)" },
+        { "id": "greece", "title": "古希腊文明", "sub": "爱琴海畔", "icon": "🏛️", "color": "var(--blue)" }
+      ],
+      "items": [
+        {
+          "title": "莎草纸",
+          "clue": "用尼罗河沼泽植物压制而成的早期书写载体",
+          "answer": "egypt",
+          "explain": "古埃及人早在约公元前 3000 年就用纸莎草制作卷轴，成为地中海世界的主要纸张。",
+          "art": { "bg1": "#FDE047", "bg2": "#D97706", "icon": "📜", "motif": "pyramids" }
+        },
+        {
+          "title": "奥林匹克运动会",
+          "clue": "每隔四年举行，期间各城邦实行神圣休战",
+          "answer": "greece",
+          "explain": "古代奥运会始于公元前 776 年的希腊奥林匹亚，是祭祀宙斯的盛大庆典。",
+          "art": { "bg1": "#38BDF8", "bg2": "#818CF8", "icon": "🏅", "motif": "dots" }
+        },
+        {
+          "title": "阿努比斯",
+          "clue": "胡狼头人身，负责在来世称量亡者心脏",
+          "answer": "egypt",
+          "explain": "阿努比斯是古埃及神话中的木乃伊与冥界守护神。",
+          "art": { "bg1": "#F59E0B", "bg2": "#78350F", "icon": "🐺", "motif": "pyramids" }
+        },
+        {
+          "title": "帕特农神庙",
+          "clue": "矗立在雅典卫城之巅的多立克柱式大理石建筑",
+          "answer": "greece",
+          "explain": "帕特农神庙建于公元前 5 世纪，用于供奉雅典保护神雅典娜。",
+          "art": { "bg1": "#93C5FD", "bg2": "#6366F1", "icon": "🏛️", "motif": "dots" }
+        }
+      ],
+      "fact": {
+        "title": "克利奥帕特拉离 iPhone 比离金字塔更近",
+        "body": "吉萨大金字塔建于约公元前 2560 年，而埃及艳后克利奥帕特拉生活在公元前 69～30 年——她距离大金字塔落成约 2500 年，距离现代智能手机的诞生却只有约 2000 年。"
+      }
+    },
+    {
+      "id": "anc-2-chrono",
+      "type": "chrono",
+      "title": "人类文明的四大里程碑",
+      "prompt": "把这些改变人类历史的发明与地标按时间排序。",
+      "anchorIds": ["giza", "printing"],
+      "events": [
+        { "id": "giza", "year": -2560, "approx": true, "title": "胡夫大金字塔在吉萨落成", "color": "var(--yellow)", "art": { "bg1": "#FDE047", "bg2": "#F97316", "icon": "🔺", "motif": "pyramids" } },
+        { "id": "terracotta", "year": -210, "approx": true, "title": "秦始皇兵马俑坑完工", "color": "var(--orange)", "art": { "bg1": "#FDBA74", "bg2": "#B45309", "icon": "🏺", "motif": "pyramids" } },
+        { "id": "colosseum", "year": 80, "title": "罗马斗兽场正式揭幕", "color": "var(--pink)", "art": { "bg1": "#FDA4AF", "bg2": "#E11D48", "icon": "🏟️", "motif": "dots" } },
+        { "id": "printing", "year": 1041, "approx": true, "title": "毕昇发明泥活字印刷术", "color": "var(--green)", "art": { "bg1": "#86EFAC", "bg2": "#059669", "icon": "🪵", "motif": "dots" } }
+      ],
+      "fact": {
+        "title": "罗马斗兽场曾经真的能“放水演海战”",
+        "body": "公元 80 年罗马斗兽场揭幕时，在地下机械结构尚未加建之前，古罗马工程师曾引水灌满竞技场，举行过模拟古代海战的壮观表演（Naumachia）。"
+      }
+    },
+    {
+      "id": "anc-3-knockout",
+      "type": "knockout",
+      "title": "古文明冷知识对决",
+      "prompt": "猜猜哪一个出现得更早或规模更大！",
+      "rounds": [
+        {
+          "question": "哪一个诞生时间更早？",
+          "left": { "title": "牛津大学开始授课", "sub": "英语世界最古老大学", "metric": "约 1096 年", "art": { "bg1": "#60A5FA", "bg2": "#3B82F6", "icon": "🎓", "motif": "dots" } },
+          "right": { "title": "阿兹特克帝国建立特诺奇蒂特兰", "sub": "墨西哥城前身", "metric": "约 1325 年", "art": { "bg1": "#34D399", "bg2": "#059669", "icon": "🦅", "motif": "pyramids" } },
+          "winner": "left",
+          "explain": "牛津大学早在 1096 年就已有教学记录，比阿兹特克帝国建城早了 200 多年！"
+        },
+        {
+          "question": "哪一座古代建筑原本更高？",
+          "left": { "title": "吉萨胡夫大金字塔", "sub": "原高记录保持 3800 年", "metric": "原高约 146.6 米", "art": { "bg1": "#FBBF24", "bg2": "#D97706", "icon": "🔺", "motif": "pyramids" } },
+          "right": { "title": "亚历山大灯塔", "sub": "世界七大奇迹之一", "metric": "约 100～115 米", "art": { "bg1": "#38BDF8", "bg2": "#0284C7", "icon": "🗼", "motif": "waves" } },
+          "winner": "left",
+          "explain": "胡夫大金字塔原高约 146.6 米，直到 1311 年英国林肯大教堂建成才打破它的最高建筑纪录。"
+        }
+      ],
+      "fact": {
+        "title": "时间错觉：历史上很多“不同时代”其实重叠过",
+        "body": "当吉萨大金字塔正在修建时，地球北方的弗兰格尔岛上竟然还有最后的猛犸象群活着；而牛津大学成立时，中国正处于北宋时期。"
+      }
+    },
+    {
+      "id": "anc-4-links",
+      "type": "links",
+      "title": "古文明线索：找出 3 组关联",
+      "prompt": "选出每组 3 个共享同一主题的古代词汇。",
+      "groupSize": 3,
+      "groups": [
+        { "title": "古代文字系统", "color": "var(--purple)", "items": ["甲骨文", "楔形文字", "圣书体"] },
+        { "title": "中国古代四大发明（节选）", "color": "var(--yellow)", "items": ["造纸术", "指南针", "火药"] },
+        { "title": "古希腊哲学三杰", "color": "var(--blue)", "items": ["苏格拉底", "柏拉图", "亚里士多德"] }
+      ],
+      "fact": {
+        "title": "人类独立发明文字的源头非常罕见",
+        "body": "考古学界普遍认为，人类历史上完全独立起源的古文字系统屈指可数：两河流域的楔形文字、古埃及圣书体、中国的甲骨文以及中美洲的玛雅文字。"
+      }
+    },
+    {
+      "id": "anc-5-hindsight",
+      "type": "hindsight",
+      "title": "时空侦探：破译古埃及文字的钥匙",
+      "prompt": "根据线索锁定这块改变考古史的石碑被发现的年份与地点！",
+      "sceneArt": { "bg1": "#334155", "bg2": "#94A3B8", "icon": "🪨", "motif": "pyramids" },
+      "sceneCaption": "一块残缺的黑色花岗闪长岩石碑，上面刻着三种不同文字写成的同一份诏书……",
+      "clues": ["上面刻有圣书体、世俗体与古希腊文", "由拿破仑远征军的士兵在修筑堡垒时意外挖出", "后来由法国学者商博良成功破译"],
+      "yearRange": { "min": 1700, "max": 1920, "step": 1, "answer": 1799 },
+      "regions": [
+        { "id": "egypt", "label": "北非（埃及尼罗河三角洲）", "icon": "🔺" },
+        { "id": "greece", "label": "南欧（希腊雅典）", "icon": "🏛️" },
+        { "id": "iraq", "label": "西亚（两河流域）", "icon": "📜" },
+        { "id": "italy", "label": "南欧（意大利庞贝）", "icon": "🌋" }
+      ],
+      "answerRegion": "egypt",
+      "fact": {
+        "title": "罗塞塔石碑：一份“三语对照”的免税公告",
+        "body": "1799 年在埃及罗塞塔镇出土的罗塞塔石碑，刻着公元前 196 年法老托勒密五世的诏书。正因为有古希腊文对照，商博良在 1822 年成功破译了失传千年的古埃及象形文字。"
+      }
+    }
+  ]
+}

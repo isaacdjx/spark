@@ -1,0 +1,182 @@
+{
+  "id": "coffee-journey",
+  "version": 1,
+  "releaseDate": "2026-12-17",
+  "category": "美食文化",
+  "categoryIcon": "☕",
+  "color": "var(--orange)",
+  "heroBg": "linear-gradient(135deg, #FDBA74 0%, #FDE047 100%)",
+  "title": "咖啡的环球旅行",
+  "subtitle": "从埃塞俄比亚高原到意式浓缩，5 关解锁这杯提神饮品如何重塑世界。",
+  "art": { "bg1": "#92400E", "bg2": "#F59E0B", "icon": "☕", "motif": "dots" },
+  "puzzles": [
+    {
+      "id": "coffee-1-tot",
+      "type": "thisOrThat",
+      "title": "阿拉比卡 vs 罗布斯塔",
+      "prompt": "全球商业咖啡豆主要由这两大品种构成，把以下特征归入对应阵营。",
+      "buckets": [
+        { "id": "arabica", "title": "阿拉比卡 Arabica", "sub": "精品咖啡主力", "icon": "🌿", "color": "var(--green)" },
+        { "id": "robusta", "title": "罗布斯塔 Robusta", "sub": "高咖啡因耐旱种", "icon": "⚡", "color": "var(--orange)" }
+      ],
+      "items": [
+        {
+          "title": "咖啡因含量接近两倍",
+          "clue": "苦味更强、油脂更厚，常用于速溶与意式拼配",
+          "answer": "robusta",
+          "explain": "罗布斯塔咖啡因含量约 2.2%～2.7%，几乎是阿拉比卡的两倍，天然抗虫能力也更强。",
+          "art": { "bg1": "#EA580C", "bg2": "#78350F", "icon": "⚡", "motif": "dots" }
+        },
+        {
+          "title": "偏爱高海拔凉爽山地",
+          "clue": "风味偏花果酸甜，占全球产量约六成以上",
+          "answer": "arabica",
+          "explain": "阿拉比卡适合生长在海拔 800～2000 米的山区，糖分和芳香物质更丰富。",
+          "art": { "bg1": "#16A34A", "bg2": "#86EFAC", "icon": "⛰️", "motif": "pyramids" }
+        },
+        {
+          "title": "起源于埃塞俄比亚高原",
+          "clue": "流传着牧羊人发现山羊吃红果后兴奋跳舞的传说",
+          "answer": "arabica",
+          "explain": "野生阿拉比卡咖啡树原产于埃塞俄比亚西南部高原。",
+          "art": { "bg1": "#F59E0B", "bg2": "#FDE047", "icon": "🐐", "motif": "pyramids" }
+        },
+        {
+          "title": "越南是全球头号生产国",
+          "clue": "非常适合制作冰滴炼乳咖啡",
+          "answer": "robusta",
+          "explain": "越南是世界最大的罗布斯塔咖啡出口国，浓郁的苦香与炼乳堪称绝配。",
+          "art": { "bg1": "#B45309", "bg2": "#FDBA74", "icon": "🧊", "motif": "waves" }
+        }
+      ],
+      "fact": {
+        "title": "咖啡豆其实不是“豆”，而是水果的种子",
+        "body": "咖啡树结出的成熟果实叫“咖啡樱桃”（Coffee Cherry），呈鲜红色或黄色。我们烘焙研磨的咖啡豆，其实是剥去果皮果肉后晒干的果核种子。"
+      }
+    },
+    {
+      "id": "coffee-2-chrono",
+      "type": "chrono",
+      "title": "咖啡征服世界的时间轴",
+      "prompt": "把咖啡史上的关键节点按时间从早到晚排好顺序。",
+      "anchorIds": ["yemen-sufi", "starbucks"],
+      "events": [
+        {
+          "id": "yemen-sufi",
+          "year": 1450,
+          "approx": true,
+          "title": "也门苏菲派修士开始烘焙冲煮咖啡以通宵祈祷",
+          "color": "var(--yellow)",
+          "art": { "bg1": "#FDE047", "bg2": "#D97706", "icon": "🌙", "motif": "stars" }
+        },
+        {
+          "id": "london-cafe",
+          "year": 1652,
+          "title": "伦敦第一家咖啡馆开业，被称为“一便士大学”",
+          "color": "var(--purple)",
+          "art": { "bg1": "#C4B5FD", "bg2": "#6366F1", "icon": "🏛️", "motif": "dots" }
+        },
+        {
+          "id": "espresso-patent",
+          "year": 1884,
+          "title": "意大利人莫里翁多申请首台蒸汽浓缩咖啡机专利",
+          "color": "var(--orange)",
+          "art": { "bg1": "#FDBA74", "bg2": "#EA580C", "icon": "⚙️", "motif": "dots" }
+        },
+        {
+          "id": "filter-paper",
+          "year": 1908,
+          "title": "德国主妇梅丽塔用儿子作业吸墨纸发明手冲滤纸",
+          "color": "var(--green)",
+          "art": { "bg1": "#86EFAC", "bg2": "#059669", "icon": "📄", "motif": "dots" }
+        },
+        {
+          "id": "starbucks",
+          "year": 1971,
+          "title": "首家星巴克在西雅图派克市场开业",
+          "color": "var(--blue)",
+          "art": { "bg1": "#38BDF8", "bg2": "#059669", "icon": "🏪", "motif": "waves" }
+        }
+      ],
+      "fact": {
+        "title": "17 世纪伦敦咖啡馆为什么叫“一便士大学”？",
+        "body": "在 1650～1700 年代的伦敦，花一便士买一杯咖啡就能坐上一整天，听牛顿、胡克、船主和哲学家高谈阔论。著名的劳合社保险公司和伦敦证券交易所，最初都孵化自咖啡馆。"
+      }
+    },
+    {
+      "id": "coffee-3-knockout",
+      "type": "knockout",
+      "title": "咖啡冷知识两两对决",
+      "prompt": "猜猜哪一方的数值更高！",
+      "rounds": [
+        {
+          "question": "哪一个国家的人均年咖啡消费量更高？",
+          "left": { "title": "芬兰", "sub": "北欧长冬提神刚需", "metric": "约 12 公斤/人/年", "art": { "bg1": "#7DD3FC", "bg2": "#2563EB", "icon": "❄️", "motif": "stars" } },
+          "right": { "title": "意大利", "sub": "意式浓缩发源地", "metric": "约 5.9 公斤/人/年", "art": { "bg1": "#86EFAC", "bg2": "#EF4444", "icon": "🇮🇹", "motif": "dots" } },
+          "winner": "left",
+          "explain": "芬兰常年位居全球人均咖啡消费榜首，劳动法甚至明确保障员工每天享有固定的咖啡休息时间（Kahvitauko）！"
+        },
+        {
+          "question": "同样一杯标准出品，哪一个咖啡因含量通常更高？",
+          "left": { "title": "单份意式浓缩 (30ml)", "sub": "味道极浓", "metric": "约 60～75 毫克", "art": { "bg1": "#78350F", "bg2": "#B45309", "icon": "🥃", "motif": "dots" } },
+          "right": { "title": "中杯手冲滴滤 (240ml)", "sub": "口感清爽", "metric": "约 95～140 毫克", "art": { "bg1": "#F59E0B", "bg2": "#FDE047", "icon": "🫖", "motif": "waves" } },
+          "winner": "right",
+          "explain": "虽然浓缩咖啡单位浓度最高，但分量只有约 30 毫升；一杯 240 毫升的手冲咖啡用粉量更大、萃取时间更长，总咖啡因往往更高。"
+        }
+      ],
+      "fact": {
+        "title": "深烘咖啡其实并不比浅烘更“提神”",
+        "body": "很多人以为越苦越黑的深烘豆咖啡因越多，其实咖啡因非常耐高温，烘焙过程几乎不流失。按重量称粉时，深烘豆因为水分蒸发变轻、豆数更多，差异也微乎其微。"
+      }
+    },
+    {
+      "id": "coffee-4-links",
+      "type": "links",
+      "title": "咖啡词典：找出 3 组隐藏关联",
+      "prompt": "每次选中 3 个共享同一主题的咖啡词汇。",
+      "groupSize": 3,
+      "groups": [
+        {
+          "title": "世界著名咖啡产区",
+          "color": "var(--yellow)",
+          "items": ["耶加雪菲", "蓝山", "曼特宁"]
+        },
+        {
+          "title": "常见意式奶咖饮品",
+          "color": "var(--orange)",
+          "items": ["拿铁", "卡布奇诺", "澳白"]
+        },
+        {
+          "title": "咖啡冲煮器具",
+          "color": "var(--blue)",
+          "items": ["摩卡壶", "法压壶", "爱乐压"]
+        }
+      ],
+      "fact": {
+        "title": "卡布奇诺的名字竟然来自修道士的斗篷",
+        "body": "Cappuccino 源自意大利方济各会嘉布遣修士（Capuchin）身穿的深褐色连帽长袍——意式浓缩混合奶泡后呈现的暖棕色，正好与他们的袍子颜色相似。"
+      }
+    },
+    {
+      "id": "coffee-5-hindsight",
+      "type": "hindsight",
+      "title": "时空侦探：第一张手冲咖啡滤纸的诞生",
+      "prompt": "猜猜梅丽塔·本茨用黄铜杯底打孔加吸墨纸发明手冲滤杯的年份与地点！",
+      "sceneArt": { "bg1": "#78350F", "bg2": "#F59E0B", "icon": "🫖", "motif": "dots" },
+      "sceneCaption": "厨房餐桌上，一只被钉子敲出小孔的黄铜杯里铺着一张从作业本撕下的吸墨纸，滴落出清澈无渣的琥珀色咖啡……",
+      "clues": ["发明者梅丽塔·本茨讨厌杯底残留的苦涩咖啡渣", "她用家里孩子学校作业本里的吸墨纸做实验", "同年她获得帝国专利并创立了延续至今的滤纸品牌"],
+      "yearRange": { "min": 1850, "max": 1960, "step": 1, "answer": 1908 },
+      "regions": [
+        { "id": "germany", "label": "中欧（德国德累斯顿）", "icon": "🏰" },
+        { "id": "italy", "label": "南欧（意大利都灵）", "icon": "🏛️" },
+        { "id": "ethiopia", "label": "东非（埃塞俄比亚）", "icon": "🌿" },
+        { "id": "usa", "label": "北美（美国西雅图）", "icon": "🌲" }
+      ],
+      "answerRegion": "germany",
+      "fact": {
+        "title": "1908 年的厨房实验，改写了全球手冲咖啡史",
+        "body": "1908 年 6 月，35 岁的德国家庭主妇梅丽塔·本茨在德累斯顿取得了咖啡滤纸专利，并用仅有的 73 芬尼注册了公司。今天全世界咖啡馆里的滤杯与滤纸，都是那次厨房灵感的延续。"
+      }
+    }
+  ]
+}
